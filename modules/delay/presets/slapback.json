@@ -1,0 +1,14 @@
+{
+  "name": "Slapback",
+  "module": "lp.delay",
+  "version": 2,
+  "about": "One quick bounce right behind the note, like an old rock and roll tape machine. Thickens plucks, basses and short leads.",
+  "wet": 0.3,
+  "source": {
+    "time": 0.1,
+    "feedback": 0.1,
+    "tone": 0.6,
+    "wobble": 0.15,
+    "ping_pong": 0
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Large Dark Hall",
+  "module": "lp.reverb",
+  "version": 2,
+  "about": "A huge stone hall with a long, warm tail. Slow pads, single notes and breakdowns sink into it without any hiss.",
+  "wet": 0.3,
+  "source": {
+    "size": 0.95,
+    "decay": 0.72,
+    "tone": 0.15,
+    "predelay": 0.16
+  }
+}

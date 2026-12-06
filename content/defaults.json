@@ -1,0 +1,226 @@
+{
+  "song_name": "Song",
+  "tempo_cbpm": 12000,
+  "key": {
+    "tonic": "c",
+    "scale": "major"
+  },
+  "bass": {
+    "name": "Bass",
+    "preset": "va/round-analog-bass",
+    "mix": {
+      "level_db": -3,
+      "pan": 0,
+      "sends": [
+        0.0,
+        0.0
+      ]
+    },
+    "low": 28,
+    "high": 52
+  },
+  "chords": {
+    "name": "Chords",
+    "preset": "fm/electric-piano",
+    "mix": {
+      "level_db": -6,
+      "pan": 0,
+      "sends": [
+        0.15,
+        0.05
+      ]
+    },
+    "part": {
+      "rhythm": "held",
+      "spread": "close",
+      "low": 53,
+      "high": 77
+    }
+  },
+  "lead": {
+    "name": "Lead",
+    "preset": "va/soft-square-lead",
+    "mix": {
+      "level_db": -5,
+      "pan": 0,
+      "sends": [
+        0.1,
+        0.1
+      ]
+    },
+    "low": 60,
+    "high": 84
+  },
+  "kit": {
+    "name": "Drums",
+    "mix": {
+      "level_db": 0,
+      "pan": 0,
+      "sends": [
+        0.0,
+        0.0
+      ]
+    },
+    "rows": [
+      {
+        "name": "Kick",
+        "preset": "drum/punchy-kick",
+        "mix": {
+          "level_db": 1,
+          "pan": 0,
+          "sends": [
+            0.0,
+            0.0
+          ]
+        },
+        "choke_group": null
+      },
+      {
+        "name": "Snare",
+        "preset": "drum/backbeat-snare",
+        "mix": {
+          "level_db": -1,
+          "pan": 0,
+          "sends": [
+            0.1,
+            0.0
+          ]
+        },
+        "choke_group": null
+      },
+      {
+        "name": "Clap",
+        "preset": "drum/hand-clap",
+        "mix": {
+          "level_db": -2,
+          "pan": 0,
+          "sends": [
+            0.15,
+            0.0
+          ]
+        },
+        "choke_group": null
+      },
+      {
+        "name": "Closed hat",
+        "preset": "drum/closed-hat",
+        "mix": {
+          "level_db": -6,
+          "pan": 10,
+          "sends": [
+            0.0,
+            0.0
+          ]
+        },
+        "choke_group": 1
+      },
+      {
+        "name": "Open hat",
+        "preset": "drum/open-hat",
+        "mix": {
+          "level_db": -6,
+          "pan": 10,
+          "sends": [
+            0.0,
+            0.0
+          ]
+        },
+        "choke_group": 1
+      },
+      {
+        "name": "Tom",
+        "preset": "drum/low-tom",
+        "mix": {
+          "level_db": -3,
+          "pan": -20,
+          "sends": [
+            0.1,
+            0.0
+          ]
+        },
+        "choke_group": null
+      },
+      {
+        "name": "Rim",
+        "preset": "drum/rim",
+        "mix": {
+          "level_db": -5,
+          "pan": -15,
+          "sends": [
+            0.1,
+            0.0
+          ]
+        },
+        "choke_group": null
+      },
+      {
+        "name": "Shaker",
+        "preset": "drum/shaker",
+        "mix": {
+          "level_db": -7,
+          "pan": 25,
+          "sends": [
+            0.0,
+            0.0
+          ]
+        },
+        "choke_group": null
+      }
+    ]
+  },
+  "mix": {
+    "buses": [
+      {
+        "inserts": [
+          {
+            "preset": "reverb/send-hall"
+          }
+        ],
+        "eq": [
+          {
+            "band": 0,
+            "frequency": 0.33,
+            "gain_db": -5.0
+          }
+        ]
+      },
+      {
+        "inserts": [
+          {
+            "preset": "delay/send-echo"
+          }
+        ],
+        "eq": [
+          {
+            "band": 0,
+            "frequency": 0.36,
+            "gain_db": -6.0
+          },
+          {
+            "band": 3,
+            "gain_db": -2.0
+          }
+        ]
+      }
+    ],
+    "master": {
+      "inserts": [],
+      "eq": [
+        {
+          "band": 0,
+          "frequency": 0.22,
+          "gain_db": 1.0
+        },
+        {
+          "band": 1,
+          "frequency": 0.37,
+          "gain_db": -1.0
+        },
+        {
+          "band": 3,
+          "gain_db": 1.5
+        }
+      ]
+    }
+  }
+}

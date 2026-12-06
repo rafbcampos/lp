@@ -1,0 +1,27 @@
+{
+  "name": "Synth Brass",
+  "module": "lp.pad",
+  "version": 1,
+  "purpose": "keys",
+  "about": "Stabs and chords: sawtooth stops with a filter that blares open on every note and settles.",
+  "source": {
+    "stops": 0.05,
+    "brightness": 0.75,
+    "ensemble": 0.35,
+    "motion": 0.3
+  },
+  "shell": {
+    "cutoff": 0.625,
+    "attack": 0.3993,
+    "decay": 0.7347,
+    "sustain": 0.85,
+    "release": 0.5387,
+    "level": 0.8084,
+    "resonance": 0.15,
+    "key_track": 0.5
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"shell": "cutoff"}, "params": {"attack": 0.4807, "decay": 0.6931, "sustain": 0.35, "release": 0.5387, "amount": 0.66}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.6889, "sync": 0.0, "amount": 0.51}}
+  ]
+}

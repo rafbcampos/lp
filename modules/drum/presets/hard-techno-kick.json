@@ -1,0 +1,23 @@
+{
+  "name": "Hard Techno Kick",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "kick",
+  "source": {
+    "model": 0.142857,
+    "tune": 0.5,
+    "decay": 0.45,
+    "tone": 0.6,
+    "snap": 0.6,
+    "pitch_drop": 0.0,
+    "grit": 0.1,
+    "drive": 0.3
+  },
+  "shell": {
+    "level": 0.79
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "drive"}, "params": {"attack": 0.0, "decay": 0.5, "sustain": 0.0, "release": 0.5, "amount": 0.6}},
+    {"kind": "lfo", "target": {"source": "snap"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.52}}
+  ]
+}

@@ -1,0 +1,24 @@
+[module]
+what = "Copies of the sound that drift slightly in pitch and time beside the original, so one part sounds like several."
+listen = "The sound grows wider and gently shimmers. More Amount swirls more, Speed sets how fast it sways, Mode picks a flavour from subtle to lush."
+when = "Pads, keys, clean leads and bass, for width and warmth. A little on many parts works better than a lot on one."
+
+[mode]
+what = "Which chorus you hear. I, II and I+II are the three settings of a famous early-eighties synth chorus; Ensemble is the thick, shimmering chorus of string machines."
+listen = "I is a slow, gentle sway. II moves faster and deeper. I+II runs both at once for a dense, wide sound. Ensemble adds three copies that wobble at two speeds, like a section of strings."
+when = "I on keys and chords you want warm but steady. II on pads and leads that should swim. I+II when one synth must fill both speakers. Ensemble on strings, organs and soft pads. A mono sound stays in the middle in Ensemble; the other three spread it wide."
+
+[amount]
+what = "How far the copies drift in pitch. At 100% each mode moves exactly as the original does; lower is subtler, higher is more seasick."
+listen = "Turn it down and the sound only gets a little wider and softer. Turn it up and the pitch audibly bends back and forth."
+when = "Around 100% for the classic sound. Lower on bass or on anything that must stay in tune with the rest. Higher for a deliberately wobbly, worn-out tape feel."
+
+[speed]
+what = "How fast the copies drift, from half to twice the speed each mode normally runs at. Ensemble keeps its own two speeds and ignores this."
+listen = "Slower turns the motion into a slow breathing; faster turns it into a quick shimmer and then a vibrato."
+when = "Leave it at 100% for the authentic sound. Slow it down for long pads and drones, speed it up for a lively lead."
+
+[tone]
+what = "How bright the copies are. The original sounds dark because of the filters around its delay chips; this lets you open them up."
+listen = "Low keeps the chorus soft and behind the sound; high lets its shimmer and hiss come forward."
+when = "Low to middle for warm keys and pads. Higher on dull sounds that need sparkle, or when the chorus disappears in a busy mix."

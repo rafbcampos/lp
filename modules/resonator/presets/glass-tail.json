@@ -1,0 +1,16 @@
+{
+  "name": "Glass Tail",
+  "module": "lp.resonator",
+  "version": 1,
+  "about": "High strings tuned to a major ninth that ring for a long time: a glassy halo under pads and keys.",
+  "wet": 0.5,
+  "source": {
+    "model": 0.5,
+    "note": 0.75,
+    "structure": 0.8,
+    "brightness": 0.9,
+    "damping": 1,
+    "position": 0.9,
+    "width": 1
+  }
+}

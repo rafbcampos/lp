@@ -1,0 +1,12 @@
+{
+  "name": "Master Tape Glue",
+  "module": "lp.drive",
+  "version": 2,
+  "about": "A touch of tape on the whole mix: the loudest moments round off and the parts sit closer together.",
+  "wet": 1,
+  "source": {
+    "type": 0,
+    "drive": 0.3,
+    "tone": 1.0
+  }
+}

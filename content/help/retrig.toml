@@ -1,0 +1,9 @@
+[hits]
+what = "How many times the step is struck, evenly spaced inside it."
+listen = "Two is a flam into the beat. Four or more is a roll."
+when = "A snare roll into a new section, a stuttered hat, a machine-gun bass note."
+
+[ramp]
+what = "Turned down, each hit is quieter than the last. Turned up, the hits grow to the written loudness."
+listen = "Down fades like a bouncing ball. Up builds into the next step."
+when = "Up for rolls that lead somewhere. Down for echoes."

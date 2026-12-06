@@ -1,0 +1,100 @@
+name = "Percussion"
+about = "Hand percussion with congas, bongo, agogo bells, claves, triangle, shaker and tambourine over a low mallet tom, for samba, bossa nova and other Latin grooves."
+
+[[row]]
+name = "Low tom (mallet)"
+purpose = "percussion"
+file = "low-tom-mallet.wav"
+hash = "f0443395d6ac3d7126fb4b246ecf97fb8553482cdd9f6e0524de6385f645d9a3"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Conga low"
+purpose = "percussion"
+file = "conga-low.wav"
+hash = "aaa93b0df2f857775a6c64ca61c8a3c92dda7cabd7032d0863599a9811484f5d"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Conga high"
+purpose = "percussion"
+file = "conga-high.wav"
+hash = "77e5b3d4839aef3b6a8b3cbaf12e9d604c0004c49efb2083760246348ca9a68c"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Conga muted"
+purpose = "percussion"
+file = "conga-muted.wav"
+hash = "cd19422933ced007e64abe5d253432229990a69e5932aff6bb80e89e18d1a136"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Bongo high"
+purpose = "percussion"
+file = "bongo-high.wav"
+hash = "df3f675aedf26e08a108855ff612948d102dc32572bf0de6f821630da7b87a09"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Shaker"
+purpose = "percussion"
+file = "shaker.wav"
+hash = "04af3edf52fa89d7c63df5d980b2b3f397a20dc1620d58255a7f0712b2c00201"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Tambourine"
+purpose = "percussion"
+file = "tambourine.wav"
+hash = "64a6613e1d811f9c1f6e99b4aff22fcc4e9e59e57a48f053ab5225e09978c296"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Agogo low"
+purpose = "percussion"
+file = "agogo-low.wav"
+hash = "68908cf7682ec92a27a9ede463fbcf3778f3bb5f8c453c5d31bcd7bfbe45bceb"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Agogo high"
+purpose = "percussion"
+file = "agogo-high.wav"
+hash = "d5987c3d2874126d619f9338f8719c92cfb40528c124dba720608c98e30f3817"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Claves"
+purpose = "percussion"
+file = "claves.wav"
+hash = "239d603b22dbcf8b60809e36f0f21ca59d46fe9b1a1dcd906b26155e995ee772"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Triangle open"
+purpose = "percussion"
+file = "triangle-open.wav"
+hash = "0648addef02ecb06cecd9ee0561de46a820a9711b500dc2c8921f572810170d0"
+level_db = 1.5
+pan = 0.0
+choke_group = 1
+
+[[row]]
+name = "Triangle muted"
+purpose = "percussion"
+file = "triangle-muted.wav"
+hash = "ec3a1302a7e2b3aff5409270103c05d26a3b2bc7da126ec698ca673f0f31a295"
+level_db = 0.0
+pan = 0.0
+choke_group = 1

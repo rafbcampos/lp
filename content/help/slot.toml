@@ -1,0 +1,14 @@
+[wet]
+what = "How much of the effect is mixed in with the sound that went into it."
+listen = "At zero it is gone, at a hundred only the effect is left."
+when = "Blend drive and compression in beside the clean sound. On a send bus leave it full up and use the sends."
+
+[bypass]
+what = "Switches the effect off without losing its settings."
+listen = "The part as it was before the effect."
+when = "To check that the effect earns its place, at the same loudness."
+
+[sidechain]
+what = "Which track the effect listens to when it decides how far to turn the sound down."
+listen = "Listening to the kick, the part dips on every hit and swells back between."
+when = "When the bass and the kick fight for the same space, or to make chords pump."

@@ -1,0 +1,39 @@
+[major]
+name = "Major"
+about = "Bright and settled."
+
+[natural_minor]
+name = "Natural minor"
+about = "Dark and serious, the usual choice for club music."
+
+[dorian]
+name = "Dorian"
+about = "Minor with one brighter note. Cool rather than sad."
+
+[phrygian]
+name = "Phrygian"
+about = "Minor with a tense second note that leans on the tonic."
+
+[lydian]
+name = "Lydian"
+about = "Major with a raised fourth. It floats."
+
+[mixolydian]
+name = "Mixolydian"
+about = "Major with a lowered seventh. Bluesy and unresolved."
+
+[harmonic_minor]
+name = "Harmonic minor"
+about = "Minor with a raised seventh that pulls hard towards home."
+
+[minor_pentatonic]
+name = "Minor pentatonic"
+about = "Five notes of minor. Hard to play a wrong one."
+
+[major_pentatonic]
+name = "Major pentatonic"
+about = "Five notes of major. Open and folk-like."
+
+[chromatic]
+name = "Chromatic"
+about = "All twelve notes, with no key to lean on."

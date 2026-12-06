@@ -1,0 +1,23 @@
+{
+  "name": "Hollow Wow",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "bass",
+  "about": "Bass. A square wave, a very resonant filter and a deep sweep: each note says 'wow'.",
+  "source": {
+    "cutoff": 0.0673,
+    "resonance": 0.8824,
+    "env_mod": 0.9,
+    "decay": 0.4771,
+    "accent": 0.9,
+    "waveform": 1.0
+  },
+  "shell": {
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.4, "amount": 0.5}},
+    {"kind": "lfo", "target": {"source": "cutoff"}, "params": {"shape": 0.0, "rate": 0.0, "sync": 0.0, "amount": 0.5}}
+  ]
+}

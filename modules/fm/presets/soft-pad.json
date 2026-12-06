@@ -1,0 +1,50 @@
+{
+  "name": "Soft Pad",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "pad",
+  "about": "A gentle, breathing pad. Its tone blooms slowly after each chord and drifts while held.",
+  "source": {
+    "ratio": 0.2273,
+    "amount": 0.15,
+    "width": 1.0,
+    "touch": 0.2
+  },
+  "shell": {
+    "cutoff": 0.8997,
+    "resonance": 0.0,
+    "key_track": 0.1,
+    "attack": 0.8324,
+    "decay": 0.9261,
+    "sustain": 0.9,
+    "release": 0.8176,
+    "level": 0.7567
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.88,
+        "decay": 0.8997,
+        "sustain": 0.5,
+        "release": 0.8176,
+        "amount": 0.6
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.2074,
+        "sync": 0.0,
+        "amount": 0.54
+      }
+    }
+  ]
+}

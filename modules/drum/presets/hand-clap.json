@@ -1,0 +1,23 @@
+{
+  "name": "Hand Clap",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "clap",
+  "source": {
+    "model": 0.857143,
+    "tune": 0.5,
+    "decay": 0.5,
+    "tone": 0.45,
+    "snap": 0.6,
+    "pitch_drop": 0.0,
+    "grit": 0,
+    "drive": 0
+  },
+  "shell": {
+    "level": 0.772
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "tone"}, "params": {"attack": 0.0, "decay": 0.55, "sustain": 0.0, "release": 0.55, "amount": 0.6}},
+    {"kind": "lfo", "target": {"source": "decay"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.54}}
+  ]
+}

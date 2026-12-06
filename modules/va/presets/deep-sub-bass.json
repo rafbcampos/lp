@@ -1,0 +1,58 @@
+{
+  "name": "Deep Sub Bass",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "bass",
+  "about": "A round, steady low end that sits under a kick. For house, garage and anything that needs weight without buzz.",
+  "source": {
+    "shape": 0.12,
+    "balance": 0.0,
+    "detune": 0.0,
+    "sub": 0.8,
+    "sub_tone": 0.1,
+    "spread": 0.0,
+    "drift": 0.05
+  },
+  "shell": {
+    "filter_mode": 1.0,
+    "cutoff": 0.3713,
+    "resonance": 0.1,
+    "key_track": 0.0,
+    "drive": 0.15,
+    "attack": 0.129,
+    "decay": 0.6344,
+    "sustain": 0.9,
+    "release": 0.4181,
+    "velocity": 0.7,
+    "glide": 0.03,
+    "voice_mode": 0.5,
+    "level": 0.7833
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.4601,
+        "sustain": 0.0,
+        "release": 0.3941,
+        "amount": 0.56
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.2074,
+        "sync": 0.0,
+        "amount": 0.51
+      }
+    }
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "name": "Nylon Guitar",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "Keys and chords: a warm, round pluck that fades within a couple of seconds.",
+  "source": {
+    "model": 0.0,
+    "material": 0.05,
+    "brightness": 0.48,
+    "decay": 0.62
+  },
+  "shell": {
+    "cutoff": 0.8257,
+    "key_track": 0.3,
+    "level": 0.8
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"shell": "cutoff"}, "params": {"attack": 0.0, "decay": 0.6667, "sustain": 0.0, "release": 0.5765, "amount": 0.59}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.2408, "sync": 0.0, "amount": 0.52}}
+  ]
+}

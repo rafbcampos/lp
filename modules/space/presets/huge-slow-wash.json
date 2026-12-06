@@ -1,0 +1,13 @@
+{
+  "name": "Huge Slow Wash",
+  "module": "lp.space",
+  "version": 1,
+  "about": "The largest, darkest wash: every note dissolves into a slow, endless cloud. For breakdowns and ambient chords.",
+  "wet": 0.74,
+  "source": {
+    "size": 1,
+    "sustain": 0.45,
+    "drift": 0.6,
+    "tone": 0.3
+  }
+}

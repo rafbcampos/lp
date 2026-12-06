@@ -1,0 +1,54 @@
+[ghost_notes]
+name = "Ghost notes"
+plain = "Very quiet snare hits between the loud ones. You feel them more than hear them, and they make a stiff beat swing."
+
+[ghost_notes.reasons]
+ghost_run_up = "Your {snare} lands on beat {beats}. A ghost one {grid} before each hit gives it a run-up, so the loud one arrives with weight."
+ghost_answer = "Your {snare} lands on beat {beats}. A ghost on the last {grid} before the next beat answers each hit, filling the gap without crowding it."
+ghost_both = "Your {snare} lands on beat {beats}. Ghosts just before and just after each hit wrap it in quiet motion: the beat keeps its shape and starts to roll."
+
+[hat_roll]
+name = "Hat roll"
+plain = "The hat rolls fast through the end of the bar, getting louder, to wind up into the next one. Written as a fill: it plays when the fill is on."
+
+[hat_roll.reasons]
+hat_roll_beat = "Your {hat} plays every {roll} of the last beat, louder on every hit, so the next bar arrives like a release."
+hat_roll_two = "Your {hat} plays every {roll} of the last two beats, rising all the way: a longer wind-up for the end of a section."
+
+[dropped_kick]
+name = "Dropped kick"
+plain = "Taking the kick out for a moment. The space makes the next downbeat hit harder."
+
+[dropped_kick.reasons]
+dropped_last_beat = "Your {kick} goes quiet for the last beat ({count} taken out). The gap pulls the ear forward, and the next downbeat lands like a door opening."
+dropped_half = "Your {kick} drops out for the second half of the last bar ({count} taken out). The beat floats on the other drums, then the kick comes back in."
+
+[snare_fill]
+name = "Snare fill"
+plain = "A run of snare hits at the end of the bar that tells the listener something is about to change. Written as a fill: it plays when the fill is on."
+
+[snare_fill.reasons]
+fill_last_beat = "Your {snare} plays every {roll} of the last beat, growing louder, and leads straight into the next bar's downbeat."
+fill_turnaround = "Your {snare} walks on every {pulse} of the second-last beat, then doubles to every {roll} on the last: a turnaround that speeds up into the downbeat."
+
+[kick_pickup]
+name = "Kick pickup"
+plain = "An extra soft kick just before the bar starts again, which pushes the loop round."
+
+[kick_pickup.reasons]
+pickup_sixteenth = "Your {kick} already starts the bar. A softer kick one {roll} before it leans in, so the loop pushes itself round."
+pickup_off_beat = "Your {kick} already starts the bar. A softer kick one {pulse} before it bounces in, a little hop before the downbeat."
+
+[open_hat_lift]
+name = "Open-hat lift"
+plain = "An open hat just before the bar ends, cut off by the next closed hat: a short breath in before the loop starts again."
+
+[open_hat_lift.reasons]
+open_lift = "Your {open} rings one {pulse} before the downbeat and your {hat} cuts it off there: the loop breathes in before it starts again."
+
+[half_time]
+name = "Half-time"
+plain = "The snare moves to the middle of the bar, so the same tempo feels half as fast and twice as heavy."
+
+[half_time.reasons]
+half_time_snare = "Your {snare} leaves beat {beats} and lands once, in the middle of the bar. The tempo stays, but the groove feels half as fast and much heavier."

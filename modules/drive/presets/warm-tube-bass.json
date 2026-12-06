@@ -1,0 +1,12 @@
+{
+  "name": "Warm Tube Bass",
+  "module": "lp.drive",
+  "version": 2,
+  "about": "A tube pushed further for a bass line: more harmonics so the bass is heard on small speakers, with the highs kept soft.",
+  "wet": 1,
+  "source": {
+    "type": 0.5,
+    "drive": 0.6,
+    "tone": 0.8
+  }
+}

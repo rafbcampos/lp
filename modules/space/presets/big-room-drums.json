@@ -1,0 +1,13 @@
+{
+  "name": "Big Room Drums",
+  "module": "lp.space",
+  "version": 1,
+  "about": "A small, dense space that gives a kit size and air without a long tail, so the groove stays tight.",
+  "wet": 0.54,
+  "source": {
+    "size": 0.1,
+    "sustain": 0.1,
+    "drift": 0.3,
+    "tone": 0.55
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "name": "Harp",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "Melody and arpeggios: a soft, long pluck that lets notes ring over each other.",
+  "source": {
+    "model": 0.0,
+    "material": 0.12,
+    "brightness": 0.5,
+    "decay": 0.8
+  },
+  "shell": {
+    "cutoff": 0.8844,
+    "level": 0.7833
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"shell": "cutoff"}, "params": {"attack": 0.0, "decay": 0.7934, "sustain": 0.0, "release": 0.6971, "amount": 0.55}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.1643, "sync": 0.0, "amount": 0.52}}
+  ]
+}

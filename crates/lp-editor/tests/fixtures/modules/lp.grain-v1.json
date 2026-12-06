@@ -1,0 +1,464 @@
+{
+  "schema_version": 2,
+  "project": {
+    "meta": {
+      "name": "Grain"
+    },
+    "tempo_cbpm": 12000,
+    "key": {
+      "tonic": "c",
+      "scale": "major"
+    },
+    "seed": 1,
+    "tracks": [
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      }
+    ],
+    "instruments": [],
+    "clips": [],
+    "patterns": [
+      {
+        "name": "A",
+        "meter": {
+          "numerator": 4,
+          "denominator": 4,
+          "grouping": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "bars": 1,
+        "swing": {
+          "interval": "sixteenth",
+          "delay_ticks": 0
+        },
+        "key": null,
+        "chords": [],
+        "clips": [
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "song": [
+      {
+        "pattern": 0,
+        "repeats": 1,
+        "muted_tracks": 0,
+        "transpose": 0,
+        "fill": false
+      }
+    ],
+    "buses": [
+      {
+        "inserts": [
+          {
+            "module": {
+              "module": "lp.reverb",
+              "version": 1,
+              "params": {
+                "0": 0.08,
+                "1": 0.65,
+                "2": 0.9,
+                "3": 0.55,
+                "4": 0.42,
+                "5": 0.5,
+                "7": 0.45
+              }
+            },
+            "bypass": false,
+            "wet": 1.0,
+            "sidechain": null
+          }
+        ],
+        "eq": {
+          "params": {
+            "0": 0.33,
+            "1": 0.3611111
+          }
+        }
+      },
+      {
+        "inserts": [
+          {
+            "module": {
+              "module": "lp.delay",
+              "version": 1,
+              "params": {
+                "0": 0.7,
+                "1": 0.42,
+                "2": 1.0,
+                "3": 0.6,
+                "4": 0.66,
+                "5": 0.2,
+                "6": 0.1
+              }
+            },
+            "bypass": false,
+            "wet": 1.0,
+            "sidechain": null
+          }
+        ],
+        "eq": {
+          "params": {
+            "0": 0.36,
+            "1": 0.33333334,
+            "10": 0.44444445
+          }
+        }
+      }
+    ],
+    "master": {
+      "inserts": [
+        {
+          "module": {
+            "module": "lp.grain",
+            "version": 1,
+            "params": {
+              "0": 0.4,
+              "1": 0.7,
+              "2": 0.85,
+              "3": 0.6,
+              "4": 0.75,
+              "5": 1.0,
+              "6": 0.9,
+              "7": 0.3,
+              "8": 0.5
+            }
+          },
+          "bypass": false,
+          "wet": 1.0,
+          "sidechain": null
+        }
+      ],
+      "eq": {
+        "params": {
+          "0": 0.22,
+          "1": 0.5277778,
+          "3": 0.37,
+          "4": 0.4722222,
+          "10": 0.5416667
+        }
+      }
+    },
+    "samples": []
+  }
+}

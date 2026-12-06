@@ -1,0 +1,57 @@
+genre = "synthwave"
+name = "Synthwave"
+tempo_range_cbpm = [9000, 11800]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "night-drive"
+name = "Night drive"
+kind = "basic"
+why = "Kick on one and three, a big snare on two and four and straight eighth hats: the plain rock beat of an eighties drum machine, leaving room for arpeggios and a long reverb."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.......9.......", "9.......9.7....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9.......9...", "....9.......9..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.4.5.4.5.4.5.4.", "5.4.5.4.5.4.5.4."]
+
+[[pattern]]
+id = "motor"
+name = "Motor"
+kind = "groove"
+why = "Four kicks and running sixteenth hats turn the same beat into a machine that never tires, the driving pulse under a lot of retro-futuristic music."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9.......9...", "....9.......9..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....6.......6...", "....6.......6..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5353535353535353", "5353535353535353"]
+
+[[pattern]]
+id = "tom-cascade"
+name = "Tom cascade"
+kind = "fill"
+why = "The second bar ends with a run of toms and snares, the big fill an eighties ballad drummer plays before the chorus."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.......9.......", "9.......9......."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9.......9...", "....9...8.8....."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.4.5.4.5.4.5.4.", "5.4.5.4........."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "............8888"]

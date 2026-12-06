@@ -1,0 +1,80 @@
+[workspace]
+resolver = "3"
+members = ["crates/*", "modules/*"]
+
+[workspace.package]
+version = "0.1.0"
+edition = "2024"
+license = "GPL-3.0-only"
+publish = false
+
+[workspace.dependencies]
+lp-module = { path = "crates/lp-module" }
+lp-dsp = { path = "crates/lp-dsp" }
+lp-engine = { path = "crates/lp-engine" }
+lp-model = { path = "crates/lp-model" }
+lp-editor = { path = "crates/lp-editor" }
+lp-theory = { path = "crates/lp-theory" }
+lp-analysis = { path = "crates/lp-analysis" }
+lp-mod-va = { path = "modules/va" }
+lp-mod-drum = { path = "modules/drum" }
+lp-mod-reverb = { path = "modules/reverb" }
+lp-mod-delay = { path = "modules/delay" }
+lp-mod-chorus = { path = "modules/chorus" }
+lp-mod-drive = { path = "modules/drive" }
+lp-mod-distortion = { path = "modules/distortion" }
+lp-mod-filter = { path = "modules/filter" }
+lp-mod-compressor = { path = "modules/compressor" }
+lp-mod-string = { path = "modules/string" }
+lp-mod-pad = { path = "modules/pad" }
+lp-mod-space = { path = "modules/space" }
+lp-mod-fm = { path = "modules/fm" }
+lp-mod-wavetable = { path = "modules/wavetable" }
+lp-mod-acid = { path = "modules/acid" }
+lp-mod-resonator = { path = "modules/resonator" }
+lp-mod-grain = { path = "modules/grain" }
+lp-mod-sampler = { path = "modules/sampler" }
+
+assert_no_alloc = { version = "1.1", default-features = false }
+blake3 = { version = "1.8", default-features = false }
+bytemuck = { version = "1.25", default-features = false, features = ["derive"] }
+criterion = "0.8"
+hound = "3.5"
+libm = "0.2"
+mi-plaits-dsp = { git = "https://github.com/sourcebox/mi-plaits-dsp-rs", rev = "d615458aab7239eee544811de8d76ae7ac6b07db" }
+rtrb = { version = "0.4", default-features = false }
+proptest = "1.12"
+realfft = "3.5"
+rubato = "5.1"
+schemars = "1.2"
+serde = { version = "1.0", features = ["derive"] }
+serde_json = "1.0"
+stats_alloc = "0.1"
+symphonia = { version = "0.6", default-features = false }
+toml = "1.2"
+ts-rs = "12.0"
+wasm-bindgen = "0.2.130"
+zip = { version = "9.8", default-features = false }
+
+[workspace.lints.rust]
+unsafe_op_in_unsafe_fn = "deny"
+
+[workspace.lints.clippy]
+all = { level = "warn", priority = -1 }
+pedantic = { level = "warn", priority = -1 }
+missing_errors_doc = "allow"
+missing_panics_doc = "allow"
+
+[profile.release]
+opt-level = 3
+lto = true
+codegen-units = 1
+
+[profile.dev.package.lp-analysis]
+opt-level = 3
+
+[profile.dev.package.rustfft]
+opt-level = 3
+
+[profile.dev.package.realfft]
+opt-level = 3

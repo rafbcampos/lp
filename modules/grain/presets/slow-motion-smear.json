@@ -1,0 +1,18 @@
+{
+  "name": "Slow-Motion Smear",
+  "module": "lp.grain",
+  "version": 1,
+  "about": "The longest grains, reaching far back, piling up into a slow blur of the last couple of bars.",
+  "wet": 0.45,
+  "source": {
+    "position": 0.7,
+    "size": 1.0,
+    "density": 0.8,
+    "texture": 0.65,
+    "pitch": 0.5,
+    "freeze": 0,
+    "spread": 0.6,
+    "feedback": 0.35,
+    "reverb": 0.4
+  }
+}

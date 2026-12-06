@@ -1,0 +1,13 @@
+{
+  "name": "Send Wash",
+  "module": "lp.space",
+  "version": 1,
+  "about": "Fully wet for a send bus: several parts can feed it a little at a time and share one ambient space.",
+  "wet": 1,
+  "source": {
+    "size": 0.85,
+    "sustain": 0.4,
+    "drift": 0.6,
+    "tone": 0.45
+  }
+}

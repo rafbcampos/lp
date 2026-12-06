@@ -1,0 +1,24 @@
+basic = "Basic"
+variation = "Variation"
+groove = "Groove"
+fill = "Fill"
+elsewhere = "Your pattern holds other parts in another meter, so this loop goes into a new pattern of its own."
+replaces = "A loop you take replaces the {hits} hits in your beat. Undo brings them back."
+replaced = "The loop took the place of the {hits} hits in your beat. Undo brings them back."
+
+[grid]
+eighth = "eighth"
+eighth_triplet = "eighth-note triplet"
+sixteenth = "sixteenth"
+sixteenth_triplet = "sixteenth-note triplet"
+thirty_second = "thirty-second"
+
+[meters]
+"2/4" = "In two: two beats to the bar"
+"3/4" = "In three: three beats to the bar"
+"4/4" = "In four: four beats to the bar"
+"5/4" = "In five: five beats, felt as three and two"
+"6/8" = "In six-eight: two beats, each split in three"
+"7/8" = "In seven-eight: two, two and three"
+"9/8" = "In nine-eight: three beats, each split in three"
+"12/8" = "In twelve-eight: four beats, each split in three"

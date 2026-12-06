@@ -1,0 +1,9 @@
+[chance]
+what = "How often this step plays, out of a hundred passes."
+listen = "At a hundred it is always there. Lower, and the part starts leaving gaps in different places each time round."
+when = "Ghost notes, extra hats and little answers that should not happen every bar. Keep the main hits at a hundred."
+
+[nudge]
+what = "Moves the step a little before or after its place on the grid, up to half a step either way."
+listen = "Late feels lazy and heavy. Early feels urgent. On the grid feels like a machine."
+when = "Drag a snare a touch late for weight, or push a hat early to hurry the bar along."

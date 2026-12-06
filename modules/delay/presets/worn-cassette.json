@@ -1,0 +1,14 @@
+{
+  "name": "Worn Cassette",
+  "module": "lp.delay",
+  "version": 2,
+  "about": "A tired old tape: muffled, wavering echoes that drift in and out of tune. For lo-fi keys and dreamy chords.",
+  "wet": 0.35,
+  "source": {
+    "time": 0.6,
+    "feedback": 0.5,
+    "tone": 0.1,
+    "wobble": 0.9,
+    "ping_pong": 0.2
+  }
+}

@@ -1,0 +1,52 @@
+{
+  "name": "Vocal Sweep",
+  "module": "lp.wavetable",
+  "version": 2,
+  "purpose": "lead",
+  "about": "A lead that opens like a mouth, from 'oo' towards 'ah', on every note.",
+  "source": {
+    "bank": 0.3333,
+    "row": 0.4286,
+    "position": 0.0,
+    "width": 0.3
+  },
+  "shell": {
+    "cutoff": 0.8844,
+    "resonance": 0.0,
+    "key_track": 0.3,
+    "attack": 0.3517,
+    "decay": 0.767,
+    "sustain": 0.85,
+    "release": 0.5765,
+    "level": 0.8,
+    "voice_mode": 1.0,
+    "glide": 0.07
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "position"
+      },
+      "params": {
+        "attack": 0.7035,
+        "decay": 0.7934,
+        "sustain": 0.6,
+        "release": 0.6059,
+        "amount": 0.75
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "row"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.2408,
+        "sync": 0.0,
+        "amount": 0.54
+      }
+    }
+  ]
+}

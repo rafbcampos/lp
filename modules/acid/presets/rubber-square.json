@@ -1,0 +1,24 @@
+{
+  "name": "Rubber Square",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "bass",
+  "about": "Bass. A rounder, bouncier line from the square wave with a short sweep; it sits under drums without fighting the kick.",
+  "source": {
+    "cutoff": 0.1432,
+    "resonance": 0.2941,
+    "env_mod": 0.35,
+    "decay": 0.1461,
+    "accent": 0.5,
+    "waveform": 1.0
+  },
+  "shell": {
+    "level": 0.8117,
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.4, "amount": 0.5}},
+    {"kind": "lfo", "target": {"source": "resonance"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.2857, "amount": 0.54}}
+  ]
+}

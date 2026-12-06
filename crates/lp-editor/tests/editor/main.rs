@@ -1,0 +1,34 @@
+#![forbid(unsafe_code)]
+
+mod agent;
+mod cancelling;
+mod chords;
+mod contracts;
+mod editing;
+mod effects;
+mod export;
+mod files;
+mod guide;
+mod hostile;
+mod kits;
+mod live;
+mod loops;
+mod modulation;
+mod module_versions;
+mod motion;
+mod offers;
+mod pacing;
+mod pads;
+mod persistence;
+mod playback;
+mod properties;
+mod protocol;
+mod recording;
+mod reload;
+mod samples;
+mod shaping;
+mod song;
+mod steps;
+mod support;
+mod take;
+mod wider_properties;

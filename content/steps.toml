@@ -1,0 +1,33 @@
+[condition]
+always = "Every loop"
+every = "1 in {of} loops"
+nth = "Loop {play} of every {of}"
+first = "First loop only"
+not_first = "Not the first loop"
+fill = "Only in a fill"
+not_fill = "Not in a fill"
+
+[help.condition]
+what = "Lets the step play on some passes of the pattern and rest on others, by counting, or only while a fill is on."
+listen = "A hit that turns up every fourth bar makes a four-bar phrase out of a one-bar loop."
+when = "Turnarounds, crashes on the first pass, extra kicks that belong to the fill."
+
+[help.gate]
+what = "How long the note rings, in steps of the grid. Drag a note's right edge, or press ] and [ on a note; hold Shift for quarter steps."
+listen = "Short notes bounce and leave room; long ones hold and join into a pad or a held bass."
+when = "Held chords and long bass notes, or very short stabs that let the drums through."
+
+[help.instrument]
+what = "Plays this step with a different sound from the rest of the track."
+listen = "One note in the line changes colour while the others stay as they were."
+when = "A single stab or answer inside a bass or melody line, without spending another track on it."
+
+[help.ramp]
+what = "Lets a locked value glide to the track's next lock of the same control instead of jumping there."
+listen = "The change is a sweep between the two steps, not a switch."
+when = "Filter sweeps and fades drawn with two locks, one at each end."
+
+[help.random]
+what = "Moves a locked value by a different amount, up to this far either way, each time the step plays."
+listen = "The step is recognisably the same and never quite identical."
+when = "A little on a hat's tone or a pan stops a loop sounding stamped out."

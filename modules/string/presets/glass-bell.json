@@ -1,0 +1,22 @@
+{
+  "name": "Glass Bell",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "Texture and melody: a thin, glassy bell whose overtones spread far apart.",
+  "source": {
+    "model": 1.0,
+    "material": 0.85,
+    "brightness": 0.72,
+    "decay": 0.78,
+    "position": 0.08
+  },
+  "shell": {
+    "cutoff": 0.9484,
+    "level": 0.8084
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "brightness"}, "params": {"attack": 0.0, "decay": 0.6344, "sustain": 0.0, "release": 0.5765, "amount": 0.56}},
+    {"kind": "lfo", "target": {"source": "material"}, "params": {"shape": 0.0, "rate": 0.131, "sync": 0.0, "amount": 0.51}}
+  ]
+}

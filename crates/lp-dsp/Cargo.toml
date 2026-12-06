@@ -1,0 +1,16 @@
+[package]
+name = "lp-dsp"
+description = "DSP primitives shared by modules and the engine."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+libm = { workspace = true }
+
+[features]
+program = []
+
+[lints]
+workspace = true

@@ -1,0 +1,8 @@
+{
+  "name": "Init",
+  "module": "lp.compressor",
+  "version": 2,
+  "about": "A gentle glue to start from: it holds the loudest moments a little and keeps the level steady.",
+  "wet": 1,
+  "source": {}
+}

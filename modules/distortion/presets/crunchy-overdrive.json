@@ -1,0 +1,12 @@
+{
+  "name": "Crunchy Overdrive",
+  "module": "lp.distortion",
+  "version": 3,
+  "about": "An amp pushed just past clean. Drums gain grit and bass and keys a growl, while the note stays clear.",
+  "wet": 1,
+  "source": {
+    "type": 0,
+    "amount": 0.35,
+    "tone": 0.7
+  }
+}

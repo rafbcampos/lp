@@ -1,0 +1,18 @@
+[package]
+name = "lp-mod-sampler"
+description = "Sampler: plays recorded audio pitched from a root note or in slices."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+lp-module = { workspace = true }
+lp-dsp = { workspace = true }
+
+[dev-dependencies]
+assert_no_alloc = { workspace = true }
+proptest = { workspace = true }
+
+[lints]
+workspace = true

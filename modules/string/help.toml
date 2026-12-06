@@ -1,0 +1,34 @@
+[module]
+what = "A model of a real string or a struck bar of wood or metal: the sound comes from something vibrating, not from an oscillator."
+listen = "Each note starts with a pluck or a knock and rings away on its own. Material moves from a soft string to a bell; Bow keeps it singing while a key is held."
+when = "Plucks, harps, marimbas, bells and kalimbas: lifelike tones that ring and fade by themselves."
+
+[model]
+what = "Chooses what is being played: a string, or a bar or bell."
+listen = "A string is plucked and rings like a guitar or harp. A bar or bell is struck and rings like a marimba, a vibraphone or a bell."
+when = "Pick the instrument family first, then shape it with the four main knobs."
+
+[material]
+what = "What the string or bar is made of, from soft to hard."
+listen = "A string goes from nylon to steel to stiff metal: its overtones drift out of tune with each other and it starts to clang. A bar goes from wood, through a string-like tone at about a third, to glass and bell metal, where the overtones spread far apart."
+when = "Low for warm plucks and marimbas, high for bells, metallic plucks and strange gongs."
+
+[brightness]
+what = "How hard and sharp the pluck or strike is."
+listen = "Low sounds like a thumb or a soft mallet: round and dark. High sounds like a pick or a hard mallet: bright and clicky."
+when = "Lower it for basses and gentle chords, raise it so a melody cuts through."
+
+[decay]
+what = "How long the string or bar keeps ringing after it is played."
+listen = "Short gives a muted, plucked thud; long rings on for many seconds, like a bell. Higher notes always die a little sooner, as on a real instrument."
+when = "Short for fast basslines and staccato parts, long for slow notes and bells."
+
+[bow]
+what = "Keeps feeding the string or bar while the note is held, as a bow or a breath would."
+listen = "At zero each note is plucked once and fades. Turning it up adds a scratchy, breathy sustain that holds until you let go. It is quiet when Brightness is low, because the bow then rubs gently."
+when = "For held, singing notes and drones. Move it with an envelope to strike a note and then bow it."
+
+[position]
+what = "Where the bar or bell is struck, from its end to its middle. It changes the bar or bell only, not the string."
+listen = "At the end every overtone rings. Towards the middle some overtones vanish and the tone gets hollower and purer."
+when = "Move it to find a softer or more hollow bell, or lock different positions on different steps."

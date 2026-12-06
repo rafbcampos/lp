@@ -1,0 +1,51 @@
+{
+  "name": "Crunch Keys",
+  "module": "lp.wavetable",
+  "version": 2,
+  "purpose": "keys",
+  "about": "Short, gritty digital keys with a stepped bite. For stabs and broken-up chords.",
+  "source": {
+    "bank": 0.6667,
+    "row": 0.7143,
+    "position": 0.3,
+    "steps": 0.8,
+    "lofi": 0.35
+  },
+  "shell": {
+    "cutoff": 0.9135,
+    "resonance": 0.0,
+    "key_track": 0.2,
+    "attack": 0.0,
+    "decay": 0.6667,
+    "sustain": 0.45,
+    "release": 0.4853,
+    "level": 0.8
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "position"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.5188,
+        "sustain": 0.0,
+        "release": 0.4475,
+        "amount": 0.675
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "width"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.268,
+        "sync": 0.0,
+        "amount": 0.6
+      }
+    }
+  ]
+}

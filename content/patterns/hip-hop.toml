@@ -1,0 +1,127 @@
+genre = "hip-hop"
+name = "Hip-hop"
+tempo_range_cbpm = [8200, 9800]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 52 }
+
+[[pattern]]
+id = "head-nod"
+name = "Head nod"
+kind = "basic"
+why = "The snare holds two and four while the kick speaks around it. The kick just after three is the nod: it falls where you were about to move."
+[[pattern.lane]]
+role = "kick"
+bars = ["9......5..8.....", "9.5....6..8....3"]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8..2"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["6.4.6.4.6.4.6.4.", "6.4.6.4.6.436.4."]
+
+[[pattern]]
+id = "two-bar-question"
+name = "Question and answer"
+kind = "basic"
+why = "Bar one leaves a gap where bar two puts a kick. The ear holds the question open, so two bars feel like one sentence."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.7.......8.....", "9.7....5.78....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8..3"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["6.5.6.5.6.5.6.5.", "6.5.6.5.6.5.6.5."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..............4.", "................"]
+
+[[pattern]]
+id = "ghosted"
+name = "Ghosted snare"
+kind = "variation"
+why = "The quiet snares are felt more than heard. They fill the space between backbeats with a hand that never quite stops moving."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.....4...8..4..", "9..5......8....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8..2.2..8..2", "....8..2.2..8.23"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["6.4.6.4.6.4.6.4.", "6.4.6.4.6.4.6.4."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "..........3....."]
+
+[[pattern]]
+id = "late-kick"
+name = "Second kick late"
+kind = "variation"
+why = "The downbeat kick is followed by one a sixteenth before three. It drags against the snare, and the whole bar sits further back."
+[[pattern.lane]]
+role = "kick"
+bars = ["9......78.......", "9......78..5...."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9.......8...", "....9.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5343534353435343", "5343534353435343"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "......3.......3."]
+
+[[pattern]]
+id = "half-empty"
+name = "Half empty"
+kind = "groove"
+why = "A couple of kicks, two snares, a lot of air. At this tempo silence is a hit too, and it is where a voice or a melody would go."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........7.....", "9..............5"]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5...4...5...4...", "5...4...5...4.3."]
+
+[[pattern]]
+id = "dusty-break"
+name = "Dusty break"
+kind = "groove"
+swing = { interval = "sixteenth", delay_ticks = 36 }
+why = "Kicks in pairs, ghost snares and an open hat that breathes out on the last offbeat: the shape of a drummer, played by a machine."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.8.......68....", "9.8....5..7....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8..3.3..8..3", "....8..3.3..8.2."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["6.5.6.5.6.5.6...", "6.5.6.5.6.5.6..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..............5.", "..............6."]
+
+[[pattern]]
+id = "drop-out"
+name = "Drop out"
+kind = "fill"
+why = "Everything but a snare falls away at the end of the second bar. The hole does the work: the return of the kick feels louder than it is."
+[[pattern.lane]]
+role = "kick"
+bars = ["9......5..8.....", "9......5........"]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8.67"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["6.4.6.4.6.4.6.4.", "6.4.6.4........."]

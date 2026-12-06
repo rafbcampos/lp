@@ -1,0 +1,49 @@
+[module]
+what = "It chops what comes in into tiny grains and scatters, stretches or freezes them into a cloud of texture."
+listen = "The sound smears and glitters. Size sets how long each grain is, Density how many play, Freeze holds the moment and plays it on and on."
+when = "Atmospheres from any part, stutters and glitches, or a frozen chord to play over."
+
+[position]
+what = "How far back in time the grains reach into the last three seconds of sound the effect has recorded."
+listen = "At the left the grains replay what was just played, so the cloud follows the music closely. Turning right, they reach further back, so the cloud lags behind and mixes in what was played a moment ago."
+when = "Low to thicken a part as it plays; high to make an echo-like smear of the bar before, or to dig around in a frozen recording."
+
+[size]
+what = "How long each grain is, from a thirtieth of a second to half a second."
+listen = "Short grains turn the sound into a buzzing, fluttering spray. Long grains keep whole notes and chords recognisable, so the cloud sounds like slow, overlapping copies of the music."
+when = "Short for glitches and textures, long for pads and smooth smears of chords."
+
+[density]
+what = "How many grains play at once and how they are timed: left of the middle in a steady stream, right of it at random moments. Further from the middle, more overlap."
+listen = "Near the middle you hear single grains with gaps, like a stutter. Towards either end they pile up into a cloud: steady and a little mechanical on the left, scattered and alive on the right."
+when = "Just right of the middle for glitchy, random stutters; either end for a dense wash; the left half when the grains should keep an even pulse."
+
+[texture]
+what = "The shape of each grain's fade in and out, and in the last quarter a blur that smears the grains together."
+listen = "At the left grains start and stop abruptly, with a clicky, chopped edge. Towards three quarters they fade in and out softly. In the last quarter the grains melt into a diffuse haze."
+when = "Low for hard, rhythmic chops; around the middle for smooth clouds; high for soft, blurred ambience."
+
+[pitch]
+what = "How far each grain is played up or down, in semitones, up to two octaves either way."
+listen = "Up makes the cloud shimmer above the music, down makes it rumble below. Twelve is one octave and seven a fifth, so those steps stay in tune with the song."
+when = "+12 or +7 for a shimmering halo, -12 for a deep shadow under a part; keep it at 0 to thicken without changing the notes. Pitched grains sound smoothest with Density right of the middle."
+
+[freeze]
+what = "Stops recording, so the grains keep playing the sound that is in the effect at that moment, however the music changes."
+listen = "Switch it on and the cloud holds on to what it heard and keeps playing it as a frozen, shimmering pad, even if the track goes quiet. When the song stops, a frozen cloud plays on for a few seconds and then fades away."
+when = "Lock it on a single step to catch one chord or hit and hold it under the following bars. While frozen, Feedback adds reverb instead of feeding the cloud back."
+
+[spread]
+what = "How far the grains are scattered between left and right."
+listen = "At zero every grain sits in the middle. Turned up, each grain lands somewhere different between the speakers, and the cloud sparkles across the stereo field."
+when = "High for wide pads and ambient washes; low when the effect belongs to one sound that must stay centred."
+
+[feedback]
+what = "How much of the cloud is fed back into the recording, so grains of grains build up."
+listen = "A little makes the cloud linger and blur into itself. A lot makes it sustain and grow on its own; with Pitch away from 0 the copies climb or fall further each time, like an endless staircase."
+when = "Low to medium for a longer, thicker cloud; high for self-sustaining drones. Turn it down if the cloud gets too busy."
+
+[reverb]
+what = "How much of the effect's own reverb surrounds the cloud."
+listen = "Low keeps the grains dry and close. High wraps them in a long, dark, shimmering hall that keeps ringing after the grains stop."
+when = "Some reverb makes the cloud sound finished on its own; turn it high for ambient washes and on a send bus."

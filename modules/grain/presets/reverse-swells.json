@@ -1,0 +1,18 @@
+{
+  "name": "Reverse Swells",
+  "module": "lp.grain",
+  "version": 1,
+  "about": "Long grains that fade in slowly and stop, a few at a time, so every note seems to swell up backwards.",
+  "wet": 0.5,
+  "source": {
+    "position": 0.5,
+    "size": 0.9,
+    "density": 0.4,
+    "texture": 0.37,
+    "pitch": 0.5,
+    "freeze": 0,
+    "spread": 0.6,
+    "feedback": 0.15,
+    "reverb": 0.5
+  }
+}

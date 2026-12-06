@@ -1,0 +1,12 @@
+{
+  "name": "Eight-Bit",
+  "module": "lp.distortion",
+  "version": 3,
+  "about": "Coarse steps in the level, like an old home computer. Leads and drums turn hard, buzzy and gritty, at the same pitch and speed.",
+  "wet": 1,
+  "source": {
+    "type": 1,
+    "amount": 0.6,
+    "tone": 0.9
+  }
+}

@@ -1,0 +1,72 @@
+genre = "amapiano"
+name = "Amapiano"
+tempo_range_cbpm = [11000, 11600]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 34 }
+
+[[pattern]]
+id = "shaker-drive"
+name = "Shaker drive"
+kind = "basic"
+why = "A soft kick on each beat, a busy swung shaker and a rim in a three-three-two cycle. The kick stays gentle on purpose: the deep log drum bass will carry the weight."
+[[pattern.lane]]
+role = "kick"
+bars = ["7...7...7...7...", "7...7...7...7..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....6.......6...", "....6.......6..."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["5..5..5.5..5..5.", "5..5..5.5..5..5."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["4353435343534353", "4353435343534353"]
+
+[[pattern]]
+id = "late-clap"
+name = "Late clap"
+kind = "groove"
+why = "The clap lands a sixteenth after the backbeat and the kick drops out on beat three, so the groove leans back and floats. That lazy pull is what makes the dance slow and smooth."
+[[pattern.lane]]
+role = "kick"
+bars = ["7...7.......7...", "7...7.......7..."]
+[[pattern.lane]]
+role = "clap"
+bars = [".....6.......6..", ".....6.......6.."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["..4...4...4...4.", "..4...4...4...4."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["...5..5....5..5.", "...5..5....5.5.."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["3242324232423242", "3242324232423242"]
+
+[[pattern]]
+id = "tom-talk"
+name = "Tom talk"
+kind = "variation"
+why = "A tom answers the rim in the gaps of the second bar, a little conversation over the steady shaker that keeps a long loop interesting."
+[[pattern.lane]]
+role = "kick"
+bars = ["7...7...7...7...", "7...7...7...7..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....6.......6...", "....6.......6..."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", ".......5.5....5."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["5..5..5.5..5..5.", "5..5..5....5...."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["4353435343534353", "4353435343534353"]

@@ -1,0 +1,58 @@
+genre = "lo-fi"
+name = "Lo-fi"
+tempo_range_cbpm = [7000, 9000]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 62 }
+
+[[pattern]]
+id = "dusty"
+name = "Dusty"
+kind = "basic"
+why = "A heavy swing drags every off-beat late, and the snare is soft rather than sharp. Nothing here is loud: the beat sits behind the music like a record playing in the next room."
+[[pattern.lane]]
+role = "kick"
+bars = ["8......6..7.....", "8......6..7...5."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....6.......6...", "....6.......6..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.3.4.3.4.3.4.3.", "4.3.4.3.4.3.4.2."]
+
+[[pattern]]
+id = "rim-and-shaker"
+name = "Rim and shaker"
+kind = "groove"
+why = "A rim click takes the place of the snare and a shaker fills the gaps, so the beat is mostly texture. It leaves all the room to keys and a lazy melody."
+[[pattern.lane]]
+role = "kick"
+bars = ["7.....5...6.....", "7.....5...6..5.."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["3...3...3...3...", "3...3...3...3..."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["....6.......6...", "....6.......6..3"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["2323232323232323", "2323232323232323"]
+
+[[pattern]]
+id = "late-snare"
+name = "Late snare"
+kind = "variation"
+why = "The snare sits a hair behind the beat, nudged late off the grid, ghost snares creep in before it and the second kick comes late, so the loop stumbles on purpose. That human wobble is the whole point of lo-fi."
+[[pattern.lane]]
+role = "kick"
+bars = ["8.....6...7.....", "8......7..6....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["...26.......6..2", "..2.6.....2.6..."]
+nudge = 30
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4343434343434343", "4343434343434343"]

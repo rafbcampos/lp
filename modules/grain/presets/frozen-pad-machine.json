@@ -1,0 +1,18 @@
+{
+  "name": "Frozen Pad Machine",
+  "module": "lp.grain",
+  "version": 1,
+  "about": "A dense, wide cloud made for freezing: lock Freeze on one step and the chord there keeps playing as a pad over the next bars.",
+  "wet": 0.6,
+  "source": {
+    "position": 0.3,
+    "size": 0.8,
+    "density": 0.9,
+    "texture": 0.7,
+    "pitch": 0.5,
+    "freeze": 0,
+    "spread": 0.8,
+    "feedback": 0.2,
+    "reverb": 0.5
+  }
+}

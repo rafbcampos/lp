@@ -1,0 +1,24 @@
+{
+  "name": "Plucky Stab",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "Pluck. The shortest decay and a big sweep turn every note into a quick, bright pluck.",
+  "source": {
+    "cutoff": 0.3505,
+    "resonance": 0.5294,
+    "env_mod": 0.8,
+    "decay": 0.0,
+    "accent": 0.6,
+    "waveform": 0.3
+  },
+  "shell": {
+    "level": 0.8083,
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.4, "amount": 0.5}},
+    {"kind": "lfo", "target": {"source": "cutoff"}, "params": {"shape": 0.0, "rate": 0.0, "sync": 0.0, "amount": 0.5}}
+  ]
+}

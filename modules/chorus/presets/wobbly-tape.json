@@ -1,0 +1,13 @@
+{
+  "name": "Wobbly Tape",
+  "module": "lp.chorus",
+  "version": 2,
+  "about": "The deep setting pushed hard and fast, so the pitch wavers like a worn tape. For lo-fi keys and dreamy, unsteady chords.",
+  "wet": 0.6,
+  "source": {
+    "mode": 0.3333,
+    "amount": 1.0,
+    "speed": 0.8,
+    "tone": 0.4
+  }
+}

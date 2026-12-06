@@ -1,0 +1,26 @@
+[parallel_mode]
+name = "Another mood on the same home"
+plain = "Keeping the home note and changing some notes of the scale, which changes the mood."
+
+[parallel_mode.reasons]
+mood_lydian = "Lydian: {note} in place of {plain}. Home on {home} stays, but the raised note makes it float, dreamy and bright."
+mood_major = "Major: {note} in place of {plain}. Home on {home} stays and everything settles, bright and open."
+mood_major_pentatonic = "Major pentatonic: leave out {plain} and keep five notes around {home}. With no semitones, any note fits any chord."
+mood_mixolydian = "Mixolydian: {note} in place of {plain}. Home on {home} stays, but the lowered seventh makes it bluesy and open."
+mood_dorian = "Dorian: {note} in place of {plain}. Home on {home} stays, minor but with one bright note: cool rather than sad."
+mood_minor_pentatonic = "Minor pentatonic: leave out {plain} and keep five notes around {home}. The blues and rock scale, where nothing clashes."
+mood_harmonic_minor = "Harmonic minor: {note} in place of {plain}. Home on {home} gets a note a semitone under it that pulls hard: dramatic."
+mood_natural_minor = "Natural minor: {note} in place of {plain}. Home on {home} stays, darker and more serious."
+mood_phrygian = "Phrygian: {note} in place of {plain}. Home on {home} gets a note just above it that rubs: dark and tense."
+
+[related_key]
+name = "A neighbouring key"
+plain = "Moving home to a key that shares most of its notes with yours."
+
+[related_key.reasons]
+key_relative = "{target} uses nearly the same notes as {home}; only where home sits moves. The shift can pass almost unnoticed."
+key_dominant = "{target} lies five steps above {home}, one sharp further. The music lifts, and the way back is short."
+key_subdominant = "{target} lies five steps below {home}, one flat further. The music relaxes, as if leaning back."
+key_parallel = "{target} keeps the home note of {home} and changes its mood. The floor stays and the light changes."
+key_relative_of_dominant = "{target} is the neighbour of the key above {home}. Close enough to share chords, with a mood of its own."
+key_relative_of_subdominant = "{target} is the neighbour of the key below {home}. It shares most notes and leans the other way."

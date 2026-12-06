@@ -1,0 +1,8 @@
+{
+  "name": "Init",
+  "module": "lp.chorus",
+  "version": 2,
+  "about": "A medium chorus to start from: a single line turns into two slightly moving copies, wider and softer.",
+  "wet": 0.5,
+  "source": {}
+}

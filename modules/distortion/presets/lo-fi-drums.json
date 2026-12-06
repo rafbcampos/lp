@@ -1,0 +1,12 @@
+{
+  "name": "Lo-Fi Drums",
+  "module": "lp.distortion",
+  "version": 3,
+  "about": "A lower sample rate for a kit: the cymbals and snare turn grainy and a little metallic, like an old sampler, while the kick keeps its weight.",
+  "wet": 1,
+  "source": {
+    "type": 0.666667,
+    "amount": 0.05,
+    "tone": 0.75
+  }
+}

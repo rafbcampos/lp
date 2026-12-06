@@ -1,0 +1,63 @@
+genre = "bossa-nova"
+name = "Bossa nova"
+tempo_range_cbpm = [12000, 14000]
+meter = { numerator = 2, denominator = 4, grouping = [1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "clave-three-two"
+name = "Clave three-two"
+kind = "basic"
+why = "Bossa nova is felt in two. A soft kick marks each beat and the sixteenth before the next, like a surdo played quietly, and the rim plays the bossa clave across two bars: three hits, then two. Gentle, and always moving."
+[[pattern.lane]]
+role = "kick"
+bars = ["6..46..4", "6..46..4"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.3.4.3.", "4.3.4.3."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........", "........"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["7..7..7.", "..7..7.."]
+
+[[pattern]]
+id = "clave-two-three"
+name = "Clave two-three"
+kind = "variation"
+why = "The same clave turned around, two hits in the first bar and three in the second. Which side comes first changes where the phrase seems to begin, so the melody can lean on it differently."
+[[pattern.lane]]
+role = "kick"
+bars = ["6..46..4", "6..46..4"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.3.4.3.", "4.3.4.3."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........", "........"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["..7.7...", "7..7..7."]
+
+[[pattern]]
+id = "brushes"
+name = "Brushes"
+kind = "groove"
+why = "Quiet snare sixteenths stand in for brushes swirling on the drum, under the clave and a shaker, two beats to the bar. The beat becomes a soft texture you feel more than hear."
+[[pattern.lane]]
+role = "kick"
+bars = ["5..45..4", "5..45..4", "5..45..4", "5..45..4"]
+[[pattern.lane]]
+role = "snare"
+bars = ["21212121", "21212121", "21212121", "21212121"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........", "........", "........", "........"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["6..6..6.", "..6..6..", "..6.6...", "6..6..6."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["3.2.3.2.", "3.2.3.2.", "3.2.3.2.", "3.2.3.2."]

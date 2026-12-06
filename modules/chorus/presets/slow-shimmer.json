@@ -1,0 +1,13 @@
+{
+  "name": "Slow Shimmer",
+  "module": "lp.chorus",
+  "version": 2,
+  "about": "Both chorus settings at once, moving slowly, with a bright top. For pads and chords that should glisten and drift.",
+  "wet": 0.5,
+  "source": {
+    "mode": 0.6667,
+    "amount": 0.8,
+    "speed": 0.15,
+    "tone": 0.75
+  }
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Init",
+  "module": "lp.grain",
+  "version": 1,
+  "about": "A medium cloud of soft grains from a moment ago, with a little reverb. Put it on any part to thicken it.",
+  "wet": 0.5,
+  "source": {}
+}

@@ -1,0 +1,51 @@
+{
+  "name": "Brass Stab",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "keys",
+  "about": "A punchy synth-brass chord that swells into brightness. For stabs and big hits.",
+  "source": {
+    "ratio": 0.1818,
+    "amount": 0.25,
+    "feedback": 0.25,
+    "width": 0.4,
+    "touch": 0.4
+  },
+  "shell": {
+    "cutoff": 0.9261,
+    "resonance": 0.0,
+    "key_track": 0.2,
+    "attack": 0.3993,
+    "decay": 0.6931,
+    "sustain": 0.7,
+    "release": 0.5387,
+    "level": 0.76
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.4807,
+        "decay": 0.6344,
+        "sustain": 0.5,
+        "release": 0.5387,
+        "amount": 0.7
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "width"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.268,
+        "sync": 0.0,
+        "amount": 0.575
+      }
+    }
+  ]
+}

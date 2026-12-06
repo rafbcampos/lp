@@ -1,0 +1,229 @@
+[progression_repeat]
+name = "Same root"
+text = "{from} to {chord} keeps the root, so the harmony stands still. Only the colour above the bass can change."
+
+[progression_ascending]
+name = "Strong progression"
+text = "The root rises a fourth or drops a third, so {chord} usually absorbs the old root as a lesser note. {from} is overruled, and the music moves ahead."
+
+[progression_descending]
+name = "Descending progression"
+text = "The root rises a fifth or a third, usually onto a note {from} already holds. {chord} promotes it, so the change feels like easing back."
+
+[progression_superstrong]
+name = "Superstrong progression"
+text = "The root moves by step. Neither chord grows out of the other, so {chord} is heard as a push away from {from}."
+
+[progression_superstrong_shared]
+name = "Softened superstrong progression"
+text = "The root moves by step from {from} to {chord}, a bold move in the bass. {shared} held in common smooths it over."
+
+[progression_tritone]
+name = "Tritone progression"
+text = "{from} and {chord} have roots a tritone apart, as far as roots can be. The ear hears a turn, so what follows has to explain it."
+
+[cadence_authentic]
+name = "Authentic cadence"
+text = "{from} holds the leading note and {chord} is where it wants to go. The tension ends, and the phrase sounds finished."
+
+[cadence_half]
+name = "Half cadence"
+text = "The phrase stops on {chord}, the dominant. It sounds like a question, because the leading note is still waiting."
+
+[cadence_plagal]
+name = "Plagal cadence"
+text = "{from} settles into {chord} without a leading note. The tonic note is already in {from}, so it arrives softly."
+
+[cadence_deceptive]
+name = "Deceptive cadence"
+text = "{from} promises the tonic and {chord} arrives instead. It shares notes with home, so it convinces without closing."
+
+[cadence_modal]
+name = "Modal cadence"
+text = "{from} returns to {chord} with no leading note. The arrival is firm but unsentimental, and it loops well."
+
+[role_chord_tone]
+name = "Chord tone"
+text = "{note} belongs to {chord}, so it sounds settled wherever it falls."
+
+[role_passing]
+name = "Passing tone"
+text = "{note} is not in {chord}. It fills the gap from {before} to {after}, so it is heard as movement."
+
+[role_neighbour]
+name = "Neighbour tone"
+text = "{note} leans away from {before} and the line comes back to {after}. It decorates {chord} without leaving it."
+
+[role_leap]
+name = "Leap"
+text = "{note} is reached by a leap from {before} and is not in {chord}. Nothing prepares it, so the ear marks it."
+
+[role_appoggiatura]
+name = "Appoggiatura"
+text = "{note} is leapt to from {before} and leans into {after} by step. The clash with {chord} is the expression, and {after} relieves it."
+
+[role_suspension]
+name = "Suspension"
+text = "{note} stays on from the chord before while the harmony changes to {chord}. It resolves late, by step, to {after}."
+
+[role_anticipation]
+name = "Anticipation"
+text = "{note} is not in {chord}. It arrives ahead of {target}, which it belongs to, so the change is heard early."
+
+[role_pedal]
+name = "Pedal"
+text = "{note} repeats from the chord before although {chord} does not hold it. The chords move and it stays put."
+
+[role_resolution]
+name = "Resolution"
+text = "{note} belongs to {chord} and takes over by step from {before}. The tension of {before} ends here."
+
+[role_colour]
+name = "Colour tone"
+text = "{note} is in the key but not in {chord}, and no step on both sides explains it. It hangs over the chord as colour."
+
+[role_outside]
+name = "Outside note"
+text = "{note} is in neither the key nor {chord}. With no step on both sides to explain it, it rubs."
+
+[region_relative]
+name = "Relative key"
+text = "{from} and {target} draw on the same scale, or nearly. Only the centre of gravity moves, so the turn can pass almost unnoticed."
+
+[region_dominant]
+name = "Dominant key"
+text = "{target} lies a fifth above {from}, one sharp further. The music sounds lifted, and the way home is short."
+
+[region_subdominant]
+name = "Subdominant key"
+text = "{target} lies a fifth below {from}, one flat further. It relaxes the music, because the old home now leans towards it."
+
+[region_parallel]
+name = "Parallel key"
+text = "{target} keeps the root of {from} and changes its third. The floor stays and the light changes."
+
+[region_relative_of_dominant]
+name = "Relative of the dominant"
+text = "{target} sits beside the key a fifth above {from}. It is close enough for shared chords and has a different mood."
+
+[region_relative_of_subdominant]
+name = "Relative of the subdominant"
+text = "{target} sits beside the key a fifth below {from}. It shares most of its notes and leans the opposite way."
+
+[secondary_dominant]
+name = "Secondary dominant"
+text = "{chord} treats {target} as home for a moment. Its {note} lies a semitone below that root and pulls up into it."
+
+[modulation_pivot]
+text = "{pivot} belongs to both keys: {before} from {from}, {after} in the new one. {dominant} then confirms {target} as home."
+
+[modulation_chain]
+text = "{from} and {target} share no useful chord, so the route goes through {through}. {pivot} is the first hinge, heard in both keys."
+
+[next_opens_at_home]
+text = "{chord} is the tonic. Starting there fixes the key, so every later chord is heard as distance from it."
+
+[next_opens_away]
+text = "{chord} starts away from the tonic. The ear has to wait to learn where home is, which gives the loop forward lean."
+
+[next_resolves_dominant]
+text = "{note} in {from} lies a semitone below the root of {chord}. Its rise, with the bass moving a fourth, closes the phrase."
+
+[next_resolves_leading_chord]
+text = "{from} is built on {note}, a semitone below the root of {chord}. The whole chord leans upwards, and {chord} lets it rest."
+
+[next_deceptive]
+text = "{from} sets up {target}, and {chord} answers instead. The leading note can still rise, but the bass denies the close."
+
+[next_resolves_secondary]
+text = "{from} was borrowed to point here. {note} rises a semitone into the root of {chord}, and the detour makes sense."
+
+[next_plagal]
+text = "{from} falls back to {chord} with the tonic note held in common. It comes home without the push of a leading note."
+
+[next_modal_return]
+text = "{from} returns to {chord} with no leading note, so it comes home without sounding final."
+
+[next_leads_back]
+text = "{chord} ends the phrase on tension: {note} wants to rise. When the loop turns, {first} gives it somewhere to land."
+
+[next_halfway]
+text = "After {from}, {chord} stops the phrase on the dominant. {note} hangs a semitone under the tonic, so more has to follow."
+
+[next_fourth_up]
+text = "The root climbs a fourth from {from} to {chord}. It is the strongest step in harmony, because the new root outranks the old one."
+
+[next_fourth_up_shared]
+text = "The root climbs a fourth from {from} to {chord}, the strongest step there is, with {shared} held in common."
+
+[next_third_down]
+text = "The root drops a third from {from} to {chord} with no note in common. The bass move is familiar and the harmony above it is new."
+
+[next_third_down_shared]
+text = "The root drops a third from {from} to {chord}. With {shared} held over a new bass, familiar notes get a new meaning."
+
+[next_fifth_up]
+text = "The root rises a fifth from {from} to {chord}. The pull slackens, which leaves room for a stronger move next."
+
+[next_fifth_up_shared]
+text = "{from} and {chord} share {shared}. The root rises a fifth, so the move opens up rather than drives."
+
+[next_third_up]
+text = "The root rises a third from {from} to {chord}. The change is in colour more than direction."
+
+[next_third_up_shared]
+text = "{from} and {chord} share {shared}, so little moves. It is a soft change that shades the harmony without pushing it."
+
+[next_second_up]
+text = "{chord} lies a step above {from}. Most voices have to move at once, so the lift is plain to hear."
+
+[next_second_down]
+text = "{chord} lies a step below {from}. Most voices have to move at once, so the drop is plain to hear."
+
+[next_second_up_shared]
+text = "The root steps up from {from} to {chord}. {shared} held in common softens what would be an abrupt move."
+
+[next_second_down_shared]
+text = "The root steps down from {from} to {chord}. {shared} held in common softens what would be an abrupt move."
+
+[next_tritone]
+text = "{chord} lies a tritone from {from}, as far as a root can go. It is a surprise, and it asks for a clear move next."
+
+[next_borrowed]
+text = "{chord} is borrowed from the parallel mode: {note} replaces {plain}. One altered note changes the light while home stays put."
+
+[next_borrowed_several]
+text = "{chord} is borrowed from the parallel mode: {note} replace {plain}. The altered notes change the light while home stays put."
+
+[next_borrowed_chromatic]
+text = "{plain} in {from} becomes {note} in {chord}. That semitone, borrowed from the parallel mode, is what the ear follows."
+
+[next_secondary_dominant]
+text = "{chord} acts as dominant of {target}. {note} is foreign to the key and pulls up a semitone, so {target} feels like an arrival."
+
+[next_secondary_dominant_seventh]
+text = "{chord} acts as dominant of {target}. {note} is the note foreign to the key, and it wants to fall by step to the third of {target}."
+
+[next_secondary_dominant_several]
+text = "{chord} acts as dominant of {target}. {foreign} lie outside the key, and {note} pulls up a semitone into {target}."
+
+[next_raised_seventh]
+text = "{chord} raises {plain} to {note}, a semitone under the tonic. It gives minor a real dominant that pulls hard to {target}."
+
+[comp_voicings]
+text = "From {first} to {last} and round again, shared notes stay put and the rest move as little as they can. You hear one part, not separate blocks."
+
+[bass_roots]
+text = "The bass states each root where the chord begins, starting with {chord}. The ear takes the lowest note as the floor."
+
+[bass_approach_scale]
+text = "{note} comes a step before {chord}. The bass is already moving when the chord changes, so the change sounds intended."
+
+[bass_approach_chromatic]
+text = "{note} lies a semitone from the bass of {chord}. It has nowhere else to go, so the change is heard coming."
+
+[melody_sketch]
+text = "Strong beats take chord tones, starting over {first}. The line climbs no higher than {peak} over {chord}, and {final} over {last} brings it home."
+
+[melody_sketch_open]
+text = "Strong beats take chord tones, starting over {first}. The line climbs no higher than {peak} over {chord}; {final} over {last} leans back to {target}."

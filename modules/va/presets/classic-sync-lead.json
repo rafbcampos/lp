@@ -1,0 +1,58 @@
+{
+  "name": "Classic Sync Lead",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "lead",
+  "about": "A tearing, vocal lead: sync sweeps down through the overtones as each note starts. For eighties leads and solos.",
+  "source": {
+    "shape": 0.3333,
+    "sync": 0.3,
+    "shape_b": 0.5,
+    "balance": 0.2,
+    "detune": 0.12,
+    "spread": 0.2,
+    "drift": 0.1
+  },
+  "shell": {
+    "filter_mode": 0.0,
+    "cutoff": 0.848,
+    "resonance": 0.1,
+    "key_track": 0.0,
+    "drive": 0.0,
+    "attack": 0.0814,
+    "decay": 0.6931,
+    "sustain": 0.85,
+    "release": 0.5387,
+    "velocity": 0.7,
+    "glide": 0.06,
+    "voice_mode": 1.0,
+    "level": 0.81
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "sync"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.6514,
+        "sustain": 0.2,
+        "release": 0.5387,
+        "amount": 0.725
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "sync"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.6555,
+        "sync": 0.0,
+        "amount": 0.52
+      }
+    }
+  ]
+}

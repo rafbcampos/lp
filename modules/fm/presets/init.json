@@ -1,0 +1,44 @@
+{
+  "name": "Init",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "keys",
+  "source": {},
+  "shell": {
+    "cutoff": 0.9484,
+    "resonance": 0.0,
+    "key_track": 0.3,
+    "attack": 0.0814,
+    "decay": 0.7934,
+    "sustain": 0.6,
+    "release": 0.6059,
+    "level": 0.7817
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.6931,
+        "sustain": 0.3,
+        "release": 0.6059,
+        "amount": 0.65
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "width"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.268,
+        "sync": 0.0,
+        "amount": 0.6
+      }
+    }
+  ]
+}

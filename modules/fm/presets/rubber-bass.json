@@ -1,0 +1,54 @@
+{
+  "name": "Rubber Bass",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "bass",
+  "about": "A round, bouncy bass whose tone snaps shut after every note. Made for off-beat lines.",
+  "source": {
+    "ratio": 0.1818,
+    "amount": 0.3,
+    "sub": 0.5,
+    "feedback": 0.15,
+    "touch": 0.3
+  },
+  "shell": {
+    "cutoff": 0.6344,
+    "resonance": 0.0,
+    "key_track": 0.4,
+    "attack": 0.0,
+    "decay": 0.6667,
+    "sustain": 0.6,
+    "release": 0.3648,
+    "level": 0.7933,
+    "voice_mode": 0.5,
+    "glide": 0.04
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.1628,
+        "decay": 0.5478,
+        "sustain": 0.0,
+        "release": 0.3941,
+        "amount": 0.69
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.1628,
+        "decay": 0.5927,
+        "sustain": 0.0,
+        "release": 0.3941,
+        "amount": 0.6
+      }
+    }
+  ]
+}

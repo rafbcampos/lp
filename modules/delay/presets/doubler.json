@@ -1,0 +1,14 @@
+{
+  "name": "Doubler",
+  "module": "lp.delay",
+  "version": 2,
+  "about": "A single, slightly wavering copy a thirty-second note behind, off to one side. Thickens a lead or a pad as if it were played twice.",
+  "wet": 0.35,
+  "source": {
+    "time": 0,
+    "feedback": 0,
+    "tone": 0.7,
+    "wobble": 0.55,
+    "ping_pong": 0.5
+  }
+}

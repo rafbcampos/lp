@@ -1,0 +1,23 @@
+{
+  "name": "Long Boom Kick",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "kick",
+  "source": {
+    "model": 0.0,
+    "tune": 0.4583,
+    "decay": 0.95,
+    "tone": 0.3,
+    "snap": 0.3,
+    "pitch_drop": 0.15,
+    "grit": 0.0,
+    "drive": 0.2
+  },
+  "shell": {
+    "level": 0.7634
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "drive"}, "params": {"attack": 0.0, "decay": 0.7, "sustain": 0.0, "release": 0.7, "amount": 0.65}},
+    {"kind": "lfo", "target": {"source": "pitch_drop"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.52}}
+  ]
+}

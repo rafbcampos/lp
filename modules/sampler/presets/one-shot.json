@@ -1,0 +1,14 @@
+{
+  "name": "One-shot",
+  "module": "lp.sampler",
+  "version": 1,
+  "purpose": "percussion",
+  "source": {},
+  "shell": {
+    "attack": 0.0,
+    "sustain": 1.0,
+    "release": 0.3,
+    "velocity": 0.6
+  },
+  "slots": []
+}

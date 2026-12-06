@@ -1,0 +1,69 @@
+genre = "disco"
+name = "Disco"
+tempo_range_cbpm = [11500, 12600]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 10 }
+
+[[pattern]]
+id = "four-and-open"
+name = "Four and open"
+kind = "basic"
+why = "A kick on every beat, a snare on two and four and the open hat sighing on every off-beat. This is the beat house music grew out of, played by a drummer instead of a machine."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5...5...5...5..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...7...7...7."]
+
+[[pattern]]
+id = "sixteenth-shimmer"
+name = "Sixteenth shimmer"
+kind = "groove"
+why = "The closed hat doubles up before each open one and a shaker runs every sixteenth underneath. That shimmer is what made strings and bass lines float on the dance floor."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["53..53..53..53..", "53..53..53..53.."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...7...7...7.", "..7...7...7...7."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "............4.4."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["3232323232323232", "3232323232323232"]
+
+[[pattern]]
+id = "tom-fill"
+name = "Tom fill"
+kind = "fill"
+why = "The second bar ends with toms walking down into the next downbeat, the way a disco drummer leads the band into a chorus."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9......."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8...8.6....."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...7...7...7.", "..7...7........."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "............7777"]

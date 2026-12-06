@@ -1,0 +1,9 @@
+[order]
+what = "The order the notes of this step's chord are played in."
+listen = "Up climbs, Down falls, Up and down turns round at each end, As played keeps the order you entered, Random never settles."
+when = "Up for lift, Down for release, Random when the chord should sparkle without a tune of its own."
+
+[rate]
+what = "How long each note of the chord gets before the next."
+listen = "Slower rates are a broken chord. Faster ones blur into a texture."
+when = "Match the hats for drive, or go twice as fast for a shimmer over a held chord."

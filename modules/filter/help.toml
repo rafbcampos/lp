@@ -1,0 +1,29 @@
+[module]
+what = "A filter as an effect: it takes away the highs, the lows or everything but a band, with a resonant peak at the edge and a warm ladder type."
+listen = "Sweeping Cutoff opens and closes the sound like a wah. Resonance adds a singing whistle at the cutoff; Drive makes it thicker and dirtier."
+when = "Build-ups and breakdowns, thinning a part so others fit, or a slow sweep that makes a loop move."
+
+[type]
+what = "Which part of the sound is kept: lows, highs, a band, all but a band, or the lows through a warm ladder."
+listen = "Low-pass darkens, high-pass thins, band-pass focuses, notch hollows. The ladder cuts the highs hard and keeps a round, heavy bottom."
+when = "High-pass to clear the low end, low-pass to push a part back, the ladder when the sound should get warmer and fatter as it darkens."
+
+[cutoff]
+what = "The frequency the filter works around."
+listen = "Sweep it slowly: the sound opens and closes."
+when = "Lock it on steps for rhythm, or turn it across a build."
+
+[resonance]
+what = "Lifts the frequencies right at the cutoff."
+listen = "From a plain edge to a whistle that follows the cutoff. The ladder rings and sings near the top but stops just short of whistling on its own."
+when = "Up for sweeps that sing. Down for plain tone shaping."
+
+[drive]
+what = "Pushes the sound into the filter harder, so it saturates like an overdriven circuit."
+listen = "A little warms and thickens; a lot growls, and the resonance turns gritty instead of shrill."
+when = "With high resonance, on basses and drum loops that should snarl, or to thicken a dark low-pass."
+
+[slope]
+what = "How steeply the filter cuts. The ladder always cuts at twenty-four."
+listen = "Twelve leaves a softer edge, twenty-four closes hard."
+when = "Twelve for gentle tone, twenty-four for big sweeps."

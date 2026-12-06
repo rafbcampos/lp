@@ -1,0 +1,16 @@
+{
+  "name": "Drum Marimba",
+  "module": "lp.resonator",
+  "version": 1,
+  "about": "A low wooden plate with a short ring. Drums come out as tuned marimba hits; set Note to the key of the song.",
+  "wet": 0.65,
+  "source": {
+    "model": 0,
+    "note": 0.25,
+    "structure": 0.25,
+    "brightness": 0.55,
+    "damping": 0.42,
+    "position": 0.6,
+    "width": 0.5
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Vocal Plate",
+  "module": "lp.reverb",
+  "version": 2,
+  "about": "Dense, bright and smooth, like a studio plate. A short gap before it starts keeps a lead or a snare in front of its own shine.",
+  "wet": 0.3,
+  "source": {
+    "size": 0.3,
+    "decay": 0.48,
+    "tone": 0.8,
+    "predelay": 0.1
+  }
+}

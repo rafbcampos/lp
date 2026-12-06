@@ -1,0 +1,14 @@
+{
+  "name": "Dotted Lead",
+  "module": "lp.delay",
+  "version": 2,
+  "about": "Dotted-eighth echoes that fall between the notes of a lead and turn a simple line into a rolling pattern.",
+  "wet": 0.3,
+  "source": {
+    "time": 0.7,
+    "feedback": 0.42,
+    "tone": 0.65,
+    "wobble": 0.15,
+    "ping_pong": 0.4
+  }
+}

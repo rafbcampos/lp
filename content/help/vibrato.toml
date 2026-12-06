@@ -1,0 +1,9 @@
+[rate]
+what = "How fast the pitch wavers."
+listen = "Slow is a singer's sway. Fast is a nervous shimmer."
+when = "Five or six a second sounds played. Slower suits long notes."
+
+[depth]
+what = "How far the pitch wavers either side of the note, up to a semitone."
+listen = "A little warms a held note. A lot sounds seasick."
+when = "On the long notes of a melody, so they do not sit still."

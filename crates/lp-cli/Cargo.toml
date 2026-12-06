@@ -1,0 +1,22 @@
+[package]
+name = "lp-cli"
+description = "Native tool: render command logs to WAV, check golden audio, generate the TypeScript protocol."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+lp-engine = { workspace = true, features = ["schema"] }
+lp-editor = { workspace = true }
+lp-module = { workspace = true }
+hound = { workspace = true }
+serde = { workspace = true }
+toml = { workspace = true }
+schemars = { workspace = true }
+serde_json = { workspace = true }
+stats_alloc = { workspace = true }
+ts-rs = { workspace = true }
+
+[lints]
+workspace = true

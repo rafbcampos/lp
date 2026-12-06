@@ -1,0 +1,216 @@
+[guide]
+root = "{note} is the root of {chord}"
+member = "{note} is the {member} of {chord}"
+bass = "{note} is the bass note of {chord}"
+scale = "{note} is in the key but not in {chord}"
+
+[guide.members]
+root = "root"
+second = "second"
+third = "third"
+fourth = "fourth"
+fifth = "fifth"
+sixth = "sixth"
+seventh = "seventh"
+ninth = "ninth"
+
+[board]
+guide = "Tap a chord you placed to shape it: add notes, take them out, choose the lowest. A kept chord colours the rows of your tracks for you to play; to have the app play them, add + Chords."
+write = "Write the notes"
+write_all = "Write all the notes"
+split = "Split"
+remove = "Remove"
+
+[part]
+tab = "Voicing"
+close = "Close"
+open = "Open"
+lower = "Lower"
+higher = "Higher"
+
+[part.register]
+word = "Register"
+about = "Where the chords sit: lower is darker and fuller, higher is lighter and brighter. Arrows, the wheel or the buttons move it a semitone."
+
+[part.spread]
+word = "Spread"
+about = "Close keeps the chord's notes together like a hand on the keys; open spreads them apart for a wider, airier sound."
+
+[functions.home]
+word = "home"
+about = "Feels settled: a place to start from and to come back to."
+
+[functions.away]
+word = "away"
+about = "Moves away from home without pulling hard to come back."
+
+[functions.tense]
+word = "tense"
+about = "Leans towards home and wants to resolve there."
+
+[borrowed]
+word = "borrowed"
+about = "Borrowed from the other key on the same home note, so it brings a colour this key alone does not have."
+
+[colours.seventh]
+word = "seventh"
+about = "Adds a fourth note a seventh above the root: richer and softer than the plain chord."
+
+[colours.ninth]
+word = "ninth"
+about = "Adds a seventh and a ninth: wide, airy and jazzy."
+
+[colours.sus2]
+word = "sus2"
+about = "Swaps the middle note for the one just above the root: open, neither happy nor sad."
+
+[colours.sus4]
+word = "sus4"
+about = "Swaps the middle note for the one a fourth above the root: it hangs and wants to settle back."
+
+[colours.third_in_bass]
+word = "third below"
+about = "Puts the chord's middle note at the bottom, so the bass line can step smoothly between chords."
+
+[colours.fifth_in_bass]
+word = "fifth below"
+about = "Puts the chord's top note at the bottom: it floats and passes on to the next chord."
+
+[lane]
+open = "Play chords"
+numeral = "Number in the key"
+
+[shaper]
+adding = "adding {note} makes {chord}"
+removing = "removing {note} makes {chord}"
+root_stays = "{note} is the root: the chord is named after it, so it stays."
+added = "added"
+outside_key = "outside the key"
+hear = "Hear it"
+
+becoming = "{kind} makes {chord}"
+
+[shaper.kind]
+word = "Kind"
+about = "What sort of chord this is. Tap another to change it: the notes you added, the ones you took out and the lowest note stay where they still fit."
+
+[shaper.kinds.major]
+word = "major"
+about = "Root, major third and fifth: bright and settled."
+
+[shaper.kinds.minor]
+word = "minor"
+about = "The middle note sits a semitone lower than in a major chord: darker and more inward."
+
+[shaper.back]
+word = "All chords"
+about = "Back to the chords of the key. The next one you choose takes this chord's place."
+
+[shaper.instead]
+word = "Try instead"
+about = "Other chords that could stand here. A tap hears one in the loop, a second tap swaps it in."
+
+[shaper.notes]
+word = "Notes"
+about = "The twelve notes, starting from the chord's root. Lit ones sound in the chord. Tap one to add it or take it out; the chord is renamed for what you made."
+
+[shaper.lowest]
+word = "Lowest note"
+about = "Which note sits at the bottom. The same notes on another bass stand differently: firm on the root, leaning or floating on the others."
+
+[shaper.below]
+root = "root below"
+second = "second below"
+fourth = "fourth below"
+sixth = "sixth below"
+seventh = "seventh below"
+ninth = "ninth below"
+other = "{note} below"
+
+[shaper.said.quality]
+major = "Root, major third and fifth: bright and settled."
+minor = "The middle note is a semitone lower than in a major chord: darker and more inward."
+diminished = "Both gaps are narrow, so the outer notes clash: tight and restless, it wants to move on."
+augmented = "Both gaps are wide, so the top note is stretched upwards: strange and floating, with nowhere obvious to land."
+sus2 = "The middle note gives way to the one just above the root: open, neither happy nor sad."
+sus4 = "The middle note gives way to the one a fourth above the root: it hangs and wants to fall back."
+major7 = "A major chord with the note a semitone under the root on top: soft, warm and a little wistful."
+minor7 = "A minor chord with a seventh on top: mellow, less sad than the plain minor."
+dominant7 = "A major chord with a lowered seventh: its third and seventh pull against each other, so it leans hard towards the chord a fifth below."
+half_diminished7 = "A diminished chord with a seventh on top: dark and uneasy, the usual step before the tense chord of a minor key."
+diminished7 = "Four notes the same distance apart: all tension and no floor, so it can resolve almost anywhere."
+major9 = "A major seventh with a ninth on top: wide, airy and glossy."
+minor9 = "A minor seventh with a ninth on top: lush and smooth."
+dominant9 = "A dominant seventh with a ninth on top: the same pull, with a fuller, funkier top."
+
+[shaper.said.added]
+flat_ninth = "{note} sits a semitone above the root and grinds against it: dark and tense, a sound that has to move."
+second = "{note} sits a whole step above the root with no third beside it: open and unsettled."
+ninth = "{note} is the ninth, a whole step above the root: it adds air on top without changing the chord's mood."
+minor_third = "{note} is a minor third: it gives the chord a dark middle."
+sharp_ninth = "{note} is a minor third over a chord that already has its major third: major and minor at once, the gritty rub of blues and funk."
+major_third = "{note} is a major third: it gives the chord a bright middle."
+fourth = "{note} is a fourth above the root, right beside the third: the two rub, like a suspended chord that has not let go."
+flat_fifth = "{note} is a lowered fifth: the chord loses its firm frame and turns unstable."
+sharp_fourth = "{note} is a raised fourth: bright and floating, the sound of dreamy pads and film scores."
+fifth = "{note} is the fifth: it adds body and firmness without changing the mood."
+sharp_fifth = "{note} is a raised fifth: stretched and restless, it wants to climb further."
+flat_sixth = "{note} is a semitone above the fifth: a dark, aching rub."
+sixth = "{note} is the sixth: sweet and settled, softer than a seventh, with no pull to move on."
+flat_seventh = "{note} is a lowered seventh: a bluesy edge and a pull to move on."
+major_seventh = "{note} is a major seventh, a semitone under the root: soft and wistful."
+
+[shaper.said.removed]
+third = "Without {note}, its third, the chord is neither major nor minor: bare and strong, and it stays clear under distortion."
+fifth = "Without {note}, its fifth, the chord keeps its character and loses some body: lighter, with room for the other parts."
+other = "Without {note} the chord is thinner: fewer notes and a plainer sound."
+
+[shaper.said.whole]
+shape = "{base} with {changes}."
+and = "and"
+bare = "A bare chord"
+
+[shaper.said.whole.base]
+major = "A bright major chord"
+minor = "A dark minor chord"
+diminished = "A tight, restless diminished chord"
+augmented = "A stretched, floating augmented chord"
+sus2 = "An open sus2 chord"
+sus4 = "A hanging sus4 chord"
+major7 = "A soft major seventh chord"
+minor7 = "A mellow minor seventh chord"
+dominant7 = "A leaning dominant seventh chord"
+half_diminished7 = "A dark, uneasy half-diminished chord"
+diminished7 = "A tense diminished seventh chord"
+major9 = "A wide, airy major ninth chord"
+minor9 = "A lush minor ninth chord"
+dominant9 = "A full, funky dominant ninth chord"
+
+[shaper.said.whole.added]
+flat_ninth = "{note} grinding a semitone above the root"
+second = "{note} sitting open beside the root"
+ninth = "{note} adding air on top"
+minor_third = "{note} darkening its middle"
+sharp_ninth = "{note} rubbing minor against major"
+major_third = "{note} brightening its middle"
+fourth = "{note} rubbing beside the third"
+flat_fifth = "{note} unsettling its frame"
+sharp_fourth = "{note} floating bright above the third"
+fifth = "{note} adding body"
+sharp_fifth = "{note} stretching it upwards"
+flat_sixth = "{note} aching a semitone above the fifth"
+sixth = "{note} sweetening it"
+flat_seventh = "{note} giving it a bluesy pull"
+major_seventh = "{note} adding a wistful softness"
+
+[shaper.said.whole.removed]
+third = "{note} left out, which makes it neither major nor minor"
+fifth = "{note} left out, which makes it lighter"
+other = "{note} left out, which makes it thinner"
+
+[shaper.said.below]
+third = "{note}, its third, is the lowest note: the chord leans forward and feels less settled, which suits a bass line that walks by step."
+fifth = "{note}, its fifth, is the lowest note: the chord floats, as if waiting to move on."
+seventh = "{note}, its seventh, is the lowest note: unstable, the bass wants to step down into the next chord."
+tone = "{note} is the lowest note: the same chord, standing less firmly than on its root."
+outside = "{note} in the bass is not one of the chord's notes: the chord sits over a foreign bass, a tension that suits a bass passing through or one held under changing chords."

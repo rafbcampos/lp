@@ -1,0 +1,23 @@
+{
+  "name": "Mid Tom",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "percussion",
+  "source": {
+    "model": 0.0,
+    "tune": 0.791667,
+    "decay": 0.66,
+    "tone": 0.08,
+    "snap": 0.45,
+    "pitch_drop": 0.2083,
+    "grit": 0.0,
+    "drive": 0.1
+  },
+  "shell": {
+    "level": 0.8233
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "tone"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.6, "amount": 0.65}},
+    {"kind": "lfo", "target": {"source": "pitch_drop"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.53}}
+  ]
+}

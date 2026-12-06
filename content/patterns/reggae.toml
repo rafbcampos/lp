@@ -1,0 +1,68 @@
+genre = "reggae"
+name = "Reggae"
+tempo_range_cbpm = [7000, 8400]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "eighth", delay_ticks = 130 }
+
+[[pattern]]
+id = "one-drop"
+name = "One drop"
+kind = "basic"
+grid = "eighth_triplet"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+why = "Nothing on the first beat: kick and rim land together on three. The empty downbeat is the heart of reggae. Written on a triplet grid, the hats play the first and last of every three, the lilt that keeps it walking, and close the second bar with a full triplet."
+[[pattern.lane]]
+role = "kick"
+bars = ["......9.....", "......9....."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.45.45.45.4", "5.45.45.454."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["............", "...........5"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["............", "............"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["......8.....", "......8....."]
+
+[[pattern]]
+id = "rockers"
+name = "Rockers"
+kind = "groove"
+why = "The kick plays one and three while the rim stays on three. It pushes harder than the one drop, a style that came up with the militant sound of the late seventies. The hats swing their eighths, halfway to a triplet."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.......9.......", "9.......9......."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.4.5.4.5.4.5.4.", "5.4.5.4.5.4.5.4."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........8.......", "........8.....5."]
+
+[[pattern]]
+id = "steppers"
+name = "Steppers"
+kind = "variation"
+why = "A kick on every beat under the rim on three: the march-like steppers rhythm. It drives, yet the swung hats keep it rolling instead of stomping."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["................", "..............4."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.5.4.5.4.5.4.5.", "4.5.4.5.4.5.4.5."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........8.......", "........8......."]

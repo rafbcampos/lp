@@ -1,0 +1,23 @@
+{
+  "name": "Talking Line",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "bass",
+  "about": "Bass. A second envelope widens the sweep while a note is held, so long notes keep talking after the short ones have closed.",
+  "source": {
+    "cutoff": 0.1772,
+    "resonance": 0.7059,
+    "env_mod": 0.45,
+    "decay": 0.243,
+    "accent": 0.6,
+    "waveform": 0.6
+  },
+  "shell": {
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.45, "decay": 0.7, "sustain": 0.6, "release": 0.4, "amount": 0.72}},
+    {"kind": "lfo", "target": {"source": "cutoff"}, "params": {"shape": 0.0, "rate": 0.0, "sync": 0.0, "amount": 0.5}}
+  ]
+}

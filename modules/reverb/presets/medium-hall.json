@@ -1,0 +1,13 @@
+{
+  "name": "Medium Hall",
+  "module": "lp.reverb",
+  "version": 2,
+  "about": "A concert hall of about three seconds. Chords and pads bloom into it; keep it light on busy drums.",
+  "wet": 0.3,
+  "source": {
+    "size": 0.6,
+    "decay": 0.55,
+    "tone": 0.55,
+    "predelay": 0.1
+  }
+}

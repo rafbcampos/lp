@@ -1,0 +1,15 @@
+{
+  "name": "Reverse swell",
+  "module": "lp.sampler",
+  "version": 1,
+  "purpose": "texture",
+  "source": {
+    "reverse": 1.0
+  },
+  "shell": {
+    "attack": 0.0,
+    "sustain": 1.0,
+    "release": 0.45
+  },
+  "slots": []
+}

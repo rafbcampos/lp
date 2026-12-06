@@ -1,0 +1,17 @@
+{
+  "name": "Smooth Bass",
+  "module": "lp.compressor",
+  "version": 2,
+  "about": "For a bass line: every note comes out at the same weight, so the low end stays solid under the whole song.",
+  "wet": 1,
+  "source": {
+    "amount": 0.5,
+    "attack": 0.4924,
+    "release": 0.5268,
+    "ratio": 0.4628,
+    "character": 1,
+    "auto_release": 1,
+    "knee": 0.5,
+    "average": 0.7
+  }
+}

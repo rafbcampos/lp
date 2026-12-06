@@ -1,0 +1,60 @@
+genre = "funk"
+name = "Funk"
+tempo_range_cbpm = [9500, 11500]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 24 }
+
+[[pattern]]
+id = "on-the-one"
+name = "On the one"
+kind = "basic"
+why = "Everything leans on the first beat of the bar: the kick hits it hard and comes back syncopated. Ghost snares fill the sixteenths so the groove never stops moving."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........7..6..", "9..6......7....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9..2.2..9..2", ".2..9..2.2..9..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5353535353535353", "5353535353535353"]
+
+[[pattern]]
+id = "drummer-break"
+name = "Drummer break"
+kind = "groove"
+why = "In the style of the drummer breaks that hip-hop later borrowed: an open hat on the 'and' of four lifts the bar, and the kick answers the snare instead of doubling it."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.9.......9.....", "9.9.......9..7.."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9......2..2.", "....9..2....9..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.5.5.5.5.5.5...", "5.5.5.5.5.5.5..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..............6.", "..............6."]
+
+[[pattern]]
+id = "sixteenth-hats"
+name = "Sixteenth hats"
+kind = "variation"
+why = "One hand on the hat plays every sixteenth with accents on the off-beats, the other places snares around the backbeat. The accents carry the swing more than the notes do."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.....7...9.....", "9.....7...9...6."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9.2.....9.2.", "...29.......9..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["3636363636363636", "3636363636363636"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "...........4...."]

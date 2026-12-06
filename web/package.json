@@ -1,0 +1,39 @@
+{
+  "name": "learn-and-play-web",
+  "private": true,
+  "type": "module",
+  "license": "GPL-3.0-only",
+  "scripts": {
+    "wasm": "cargo build -p lp-web-engine -p lp-web-core --target wasm32-unknown-unknown --release && mkdir -p wasm && cp ../target/wasm32-unknown-unknown/release/lp_web_engine.wasm wasm/ && wasm-bindgen --target web --out-dir wasm ../target/wasm32-unknown-unknown/release/lp_web_core.wasm",
+    "generate": "node scripts/generate.ts",
+    "agent": "node agent/main.ts",
+    "dev": "pnpm wasm && vite",
+    "typecheck": "pnpm wasm && tsc --noEmit",
+    "lint": "cd .. && oxlint --type-aware --deny-warnings -c web/.oxlintrc.json web modules",
+    "test": "pnpm wasm && vitest run",
+    "build": "pnpm wasm && tsc --noEmit && vite build",
+    "preview": "vite preview --port 4173 --strictPort",
+    "e2e": "playwright test",
+    "e2e:dev": "LP_E2E_SERVER=dev playwright test --project=chromium",
+    "measure": "pnpm build && systemd-run --user --scope -q -p Delegate=yes node scripts/measure.ts"
+  },
+  "dependencies": {
+    "@solidjs/web": "^2.0.3",
+    "solid-js": "^2.0.3"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/sdk": "^1.32.2",
+    "@playwright/test": "^1.65.1",
+    "@types/node": "^26.6.6",
+    "@types/ws": "^8.18.2",
+    "ajv": "^8.20.0",
+    "oxlint": "^1.95.0",
+    "oxlint-tsgolint": "^7.0.2008",
+    "typescript": "^7.0.2",
+    "vite": "^8.3.8",
+    "vite-plugin-solid": "3.0.0-next.27",
+    "vitest": "^5.1.1",
+    "ws": "^8.23.0",
+    "zod": "^4.6.7"
+  }
+}

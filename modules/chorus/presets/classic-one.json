@@ -1,0 +1,13 @@
+{
+  "name": "Classic I",
+  "module": "lp.chorus",
+  "version": 2,
+  "about": "The first setting of a classic 1980s chorus: a gentle, steady shimmer that makes a single synth line sound wider and warmer.",
+  "wet": 0.5,
+  "source": {
+    "mode": 0,
+    "amount": 0.6,
+    "speed": 0.5,
+    "tone": 0.4
+  }
+}

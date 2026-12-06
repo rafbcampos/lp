@@ -1,0 +1,76 @@
+genre = "afrobeat"
+name = "Afrobeat"
+tempo_range_cbpm = [10000, 12400]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 30 }
+
+[[pattern]]
+id = "lagos"
+name = "Lagos"
+kind = "basic"
+meter = { numerator = 12, denominator = 8, grouping = [3, 3, 3, 3] }
+swing = { interval = "sixteenth", delay_ticks = 0 }
+why = "The rim plays the West African bell, seven strokes that never line up with the beat, and the kick never sits in the same place twice in a row against it. The snare holds beats two and four; the open hat breathes before the bar comes round."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.......6.....7.........", "9.........7.........6..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["......7....2......7..2..", "...2..7........2..7....3"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.3.3.5.3.3.5.3.3.5.3...", "5.3.3.5.3.3.5.3.3.5.3..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["......................5.", "......................6."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........................", "................5...6..."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["8...6...6.8...6...6...6.", "8...6...6.8...6...6...6."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["424242424242424242424242", "424242424242424242424242"]
+
+[[pattern]]
+id = "shekere"
+name = "Shekere"
+kind = "groove"
+meter = { numerator = 12, denominator = 8, grouping = [3, 3, 3, 3] }
+swing = { interval = "sixteenth", delay_ticks = 0 }
+why = "The bell on the rim is the timeline everyone listens to. The shaker pushes the second and third pulse of every beat, the clap marks two and four and the kick stays light: the percussion section of a big band, squeezed onto a few rows."
+[[pattern.lane]]
+role = "kick"
+bars = ["8...........6...........", "8...........6.......5..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["......6...........6.....", "......6...........6....."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................4.....5.", "..........4.....4.....5."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["8...6...6.8...6...6...6.", "8...6...6.8...6...6...6."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["325253325253325253325253", "325253325253325253325253"]
+
+[[pattern]]
+id = "open-and-close"
+name = "Open and close"
+kind = "variation"
+why = "The hat opens and closes in a call and answer across two bars while snare ghosts fill in. The hats alone carry a melody of their own."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.....7...9.....", "9.....7.7...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["..2.7..2..2.7...", "..2.7..2..2.7.2."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.5...5.5.5...5.", "5.5.5...5.5.5..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["....6.......6...", "......6.......6."]

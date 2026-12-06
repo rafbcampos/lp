@@ -1,0 +1,26 @@
+{
+  "name": "Cowbell",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "percussion",
+  "source": {
+    "model": 1.0,
+    "tune": 0.736111,
+    "decay": 0.5,
+    "tone": 0.7,
+    "snap": 0.55,
+    "pitch_drop": 0.0,
+    "grit": 0.0,
+    "drive": 0.05
+  },
+  "shell": {
+    "filter_mode": 0.3333333333333333,
+    "cutoff": 0.5147,
+    "resonance": 0.2,
+    "level": 0.875
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "tone"}, "params": {"attack": 0.0, "decay": 0.8, "sustain": 0.0, "release": 0.8, "amount": 0.65}},
+    {"kind": "lfo", "target": {"source": "snap"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.54}}
+  ]
+}

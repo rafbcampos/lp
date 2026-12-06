@@ -1,0 +1,16 @@
+{
+  "name": "Send Strings",
+  "module": "lp.resonator",
+  "version": 1,
+  "about": "Fully wet strings on a minor seventh chord, for a send bus that several parts feed a little at a time.",
+  "wet": 1,
+  "source": {
+    "model": 0.5,
+    "note": 0.5,
+    "structure": 0.4,
+    "brightness": 0.6,
+    "damping": 0.75,
+    "position": 0.8,
+    "width": 1
+  }
+}

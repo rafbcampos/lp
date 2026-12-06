@@ -1,0 +1,32 @@
+# The first 0.75 s (36 000 frames) of ../loops/kick_hat_snare.wav, this
+# project's own audio, in each file format an import must read. Made with
+# ffmpeg from that loop:
+#
+#   ffmpeg -i kick_hat_snare.wav -t 0.75 -map_metadata -1 -c:a flac kick_hat.flac
+#   ffmpeg -i kick_hat_snare.wav -t 0.75 -map_metadata -1 -c:a pcm_s16be -f aiff kick_hat.aiff
+#   ffmpeg -i kick_hat_snare.wav -t 0.75 -map_metadata -1 -ar 44100 -c:a libmp3lame -b:a 96k kick_hat.mp3
+#   ffmpeg -i kick_hat_snare.wav -t 0.75 -map_metadata -1 -ar 44100 -ac 2 -c:a libvorbis -q:a 3 kick_hat.ogg
+
+[flac]
+file = "kick_hat.flac"
+rate = 48000
+channels = 1
+lossless = true
+
+[aiff]
+file = "kick_hat.aiff"
+rate = 48000
+channels = 1
+lossless = true
+
+[mp3]
+file = "kick_hat.mp3"
+rate = 44100
+channels = 1
+lossless = false
+
+[ogg]
+file = "kick_hat.ogg"
+rate = 44100
+channels = 2
+lossless = false

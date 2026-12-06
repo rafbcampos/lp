@@ -1,0 +1,15 @@
+[drums]
+name = "Drums"
+about = "A kit of drum sounds, one row each, for the beat."
+
+[bass]
+name = "Bass"
+about = "One low line under everything, on a bass sound, with keys an octave or two down."
+
+[chords]
+name = "Chords"
+about = "Plays the chords of the chord lane for you, voiced close together; you write no notes."
+
+[lead]
+name = "Lead"
+about = "A melody above the chords, on a lead sound, with keys around the middle of the keyboard."

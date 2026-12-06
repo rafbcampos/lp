@@ -1,0 +1,49 @@
+{
+  "name": "Init",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "keys",
+  "source": {},
+  "shell": {
+    "filter_mode": 1.0,
+    "cutoff": 0.699,
+    "resonance": 0.2,
+    "key_track": 0.0,
+    "drive": 0.0,
+    "attack": 0.0,
+    "decay": 0.6931,
+    "sustain": 0.8,
+    "release": 0.592,
+    "velocity": 0.7,
+    "glide": 0.0,
+    "voice_mode": 0.0,
+    "level": 0.85
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.7347,
+        "sustain": 0.3,
+        "release": 0.592,
+        "amount": 0.625
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "detune"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.268,
+        "sync": 0.0,
+        "amount": 0.55
+      }
+    }
+  ]
+}

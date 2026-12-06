@@ -1,0 +1,23 @@
+{
+  "name": "Classic Squelch",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "bass",
+  "about": "Bass. The squelching line every acid record is built on: a saw, a high resonance and a strong sweep. Give a few steps a high velocity to accent them and overlap notes to slide.",
+  "source": {
+    "cutoff": 0.2848,
+    "resonance": 0.7882,
+    "env_mod": 0.6,
+    "decay": 0.3522,
+    "accent": 0.7,
+    "waveform": 0.0
+  },
+  "shell": {
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.4, "amount": 0.5}},
+    {"kind": "lfo", "target": {"source": "cutoff"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.4286, "amount": 0.58}}
+  ]
+}

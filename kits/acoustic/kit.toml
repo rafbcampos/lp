@@ -1,0 +1,100 @@
+name = "Acoustic"
+about = "A natural jazz drum kit played with sticks, with a hand clap, tambourine and cowbell, for funk, disco and other music that wants real drums."
+
+[[row]]
+name = "Kick"
+purpose = "kick"
+file = "kick.wav"
+hash = "a9c3ced1522f60033548dc249bdce8e25728eb2f37861b43dd81cbfc68e1cbae"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Snare"
+purpose = "snare"
+file = "snare.wav"
+hash = "5fa9f46c9335bcb0341314e68ed2482c9fe6fbea9d4a424d92084024b58f14ce"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Clap"
+purpose = "clap"
+file = "clap.wav"
+hash = "fdfe049586420a19467fd158aa770c40be92b316dca29930be33e48a9a8fcadf"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Closed hat"
+purpose = "closed_hat"
+file = "closed-hat.wav"
+hash = "5c571c032ce079401b814d1043c460b8654a0502e5118bbb6a84cd697a8bc057"
+level_db = -4.0
+pan = 0.0
+choke_group = 1
+
+[[row]]
+name = "Open hat"
+purpose = "open_hat"
+file = "open-hat.wav"
+hash = "a0e04bd49f7d2caf9b8946a9bb6459366e5dcc1f32c521db10a01ed129a06ec7"
+level_db = -3.0
+pan = 0.0
+choke_group = 1
+
+[[row]]
+name = "Side stick"
+purpose = "percussion"
+file = "side-stick.wav"
+hash = "2133777b03073dcf56af4a0e8d76569ba680fb15607190a4f0e09be3b1fd6747"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Tambourine"
+purpose = "percussion"
+file = "tambourine.wav"
+hash = "8ff12acb17ec815391a8799e71465515b937cbd0b96660b03ee79dc2d2538a54"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Low tom"
+purpose = "percussion"
+file = "low-tom.wav"
+hash = "95ee65e12ba834cbf81be1185017ad5a52ce0e370a1a982e412e67f7254f77e2"
+level_db = -2.0
+pan = 0.0
+
+[[row]]
+name = "High tom"
+purpose = "percussion"
+file = "high-tom.wav"
+hash = "0e23d6611edc6c6a7f6f78b25d12c4185a8bdfa4e6cf11b891e11351d4fa8d0e"
+level_db = -2.0
+pan = 0.0
+
+[[row]]
+name = "Ride"
+purpose = "percussion"
+file = "ride.wav"
+hash = "bf83f747768515a560a6f7efe8ab2a954fbb3e255565e45800c5aba74ad704bc"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Crash"
+purpose = "percussion"
+file = "crash.wav"
+hash = "7071a2494f0207a693f0317ac1f108c8f0ec1ed067752b76b1eec983f8abfc97"
+level_db = 0.0
+pan = 0.0
+
+[[row]]
+name = "Cowbell"
+purpose = "percussion"
+file = "cowbell.wav"
+hash = "b1563bd65eacc85e6a5e05b9e39818c3f7b465d43c2b3647900fd19a517a492c"
+level_db = 0.0
+pan = 0.0

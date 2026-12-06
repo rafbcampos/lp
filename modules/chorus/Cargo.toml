@@ -1,0 +1,18 @@
+[package]
+name = "lp-mod-chorus"
+description = "Chorus: the Juno-60 chorus and a string ensemble."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+lp-module = { workspace = true }
+lp-dsp = { workspace = true }
+mi-plaits-dsp = { workspace = true }
+
+[dev-dependencies]
+assert_no_alloc = { workspace = true }
+
+[lints]
+workspace = true

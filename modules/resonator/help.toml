@@ -1,0 +1,39 @@
+[module]
+what = "Tuned strings or a metal plate that ring along with whatever goes in, turning drums and noise into notes and chords."
+listen = "Hits come out as pitched, ringing tones. Note sets the key they ring in, Structure the chord or the metal, Damping how long they sing."
+when = "Turn a drum loop into a melodic texture, add a bell-like halo to plucks, or make noise sing in the song's key."
+
+[model]
+what = "What kind of object the sound sets ringing: a struck plate or bar, a set of strings tuned to a chord, or a single string."
+listen = "Plate rings like a marimba, a bell or a metal sheet. Strings shimmer like a harp or piano left open while someone plays beside it. One string twangs and buzzes like a plucked guitar or sitar string."
+when = "Plate to turn drums into tuned percussion, Strings to put a chord behind anything, One string for a drone or a twangy, buzzing edge."
+
+[note]
+what = "The pitch the resonator rings at, as a note name."
+listen = "Every hit that passes through now sounds this note. Move it and the whole ringing moves up or down with it."
+when = "Set it to the key of your song (the first note of the scale) and the ringing fits the music. Low notes for a deep body, high ones for a bright chime."
+
+[structure]
+what = "Plate: how far the overtones stray from a pure note. Strings: which chord they are tuned to. One string: how stiff and buzzy it is."
+listen = "Plate goes from hollow wood through a clean marimba near a quarter to bells and gongs. Strings step from octaves through fifths and minor to major chords. One string buzzes like a sitar at the left and turns stiff and metallic at the right."
+when = "Keep the plate near a quarter for notes that sit in tune with the song, go further right for bells and metal. Pick a strings chord that matches the song's chord."
+
+[brightness]
+what = "How much of the high part of the sound reaches the resonator, and how long its high overtones ring."
+listen = "Low is soft and muffled, like felt hammers or a wooden box. High is sparkling and glassy, with a clear attack."
+when = "Low under busy drums so the ringing stays warm; high for bells, glass and anything that should cut through."
+
+[damping]
+what = "How long the resonator keeps ringing after each hit, from a short knock to a long, singing tail."
+listen = "Low gives a dry, woody tap that stops at once. High lets every hit ring on and pile up into a hum that sustains the note."
+when = "Low to give drums a tuned body without blurring the beat; high for drones, washes and pads. On Strings the upper strings always ring a little longer."
+
+[position]
+what = "Where the plate is struck or where the string is listened to, from the edge towards the middle."
+listen = "At the left the tone is full and bright and both sides sound alike. Turning right hollows out some overtones and spreads the sound wider between left and right."
+when = "Small changes colour the tone like moving a microphone along a guitar. Turn it right for a wider, more hollow ring."
+
+[width]
+what = "How far the two sides of the resonator spread apart."
+listen = "At zero the ringing sits in the middle. Turned up, the low and high overtones, or the two pickups of the strings, move to opposite sides and the sound opens out."
+when = "Wide on a send or under pads, narrower when the resonator belongs to one drum or a bass that must stay centred."

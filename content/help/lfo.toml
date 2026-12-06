@@ -1,0 +1,19 @@
+[shape]
+what = "The path the control travels: a smooth sine, a triangle, a falling saw, a square that jumps between two places, or a new random place each cycle."
+listen = "Sine and triangle sway. Saw falls and snaps back. Square switches. Random never repeats."
+when = "Sine for vibrato and gentle movement, square for trills and gating, random for a part that should never sound the same twice."
+
+[rate]
+what = "How fast the wave repeats when Sync is Free."
+listen = "Slow rates drift over bars. A few cycles a second wobbles. Past twenty it stops sounding like movement and becomes a buzz in the tone."
+when = "Slow for pads that evolve, medium for a wobble, fast for roughness."
+
+[sync]
+what = "Free runs at the Rate and starts again with every note. Any other setting locks one cycle to that many beats of the song."
+listen = "Synced movement lands on the beat every time and follows the tempo. Free movement belongs to the note that started it."
+when = "Sync for rhythm you can count: a filter that opens on every beat. Free for vibrato and for movement that should differ from note to note."
+
+[amount]
+what = "How far the wave pushes its target either side of where the knob stands. Left of centre it pushes the opposite way."
+listen = "At centre nothing moves. Turn it out and the target starts to swing wider."
+when = "Small amounts make a sound feel alive. Large amounts make the movement the point."

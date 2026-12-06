@@ -1,0 +1,24 @@
+[module]
+what = "Gentle saturation from a tape machine, a valve or a pushed mixing desk: it rounds the loudest peaks and adds warm overtones."
+listen = "As Drive rises the sound gets thicker and warmer and the sharpest peaks soften. Tone trims the fizz it adds."
+when = "Drums, bass, the whole mix, or anything that sounds thin and too clean. A little glues, a lot crunches."
+
+[type]
+what = "What kind of warm saturation you get: tape, a tube stage, or a small mixing desk pushed hard."
+listen = "Tape rounds off peaks and softens the top, glueing a sound together. Tube adds a full, slightly lopsided warmth with an octave of body above the note. Console gets punchy and raw, with a spongy crunch when pushed."
+when = "Tape on the whole mix, drums and anything that sounds too clean and digital. Tube on bass, keys and voices that need body. Console on drums and electronic parts that should hit harder."
+
+[drive]
+what = "How hard the sound is pushed into the saturation. The level is matched for you, so the knob changes the colour, not the loudness."
+listen = "Low is almost clean, just a little thicker. As you turn it up, peaks get rounded, quiet details come forward and the sound gets denser and dirtier."
+when = "A little on almost everything that should feel analogue. More on drums and bass to make them feel louder at the same peak. Compare with the effect bypassed: it should sound fuller, not louder."
+
+[tone]
+what = "Cuts the highs after the saturation."
+listen = "Turning it down smooths away any fizz the drive added, then makes the sound darker and further away."
+when = "Fully up for most uses. Lower it when a pushed sound gets harsh, or to tuck a part behind the others."
+
+[output]
+what = "The loudness coming out of the effect."
+listen = "With the drive already level-matched, small changes here let you match the bypassed sound exactly."
+when = "Leave it at 0 dB unless the effect sounds louder or quieter than without it. Judge the drive only when both are equally loud."

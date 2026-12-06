@@ -1,0 +1,18 @@
+[package]
+name = "lp-mod-space"
+description = "Space: an endless ambient wash."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+lp-module = { workspace = true }
+lp-dsp = { workspace = true }
+
+[dev-dependencies]
+assert_no_alloc = { workspace = true }
+lp-dsp = { workspace = true, features = ["program"] }
+
+[lints]
+workspace = true

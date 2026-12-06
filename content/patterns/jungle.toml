@@ -1,0 +1,60 @@
+genre = "jungle"
+name = "Jungle"
+tempo_range_cbpm = [16000, 17200]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "classic-break"
+name = "Classic break"
+kind = "basic"
+why = "A break in the style of the most famous funk drum solo, chopped onto the grid: two kicks, a snare on two and four, and quiet snares tumbling in between. Played fast, it becomes jungle."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.7.......9.....", "9.7.......7.9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9..3.3..9..3", ".3..9..3.3....9."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.4.4.4.4.4.4.4.", "4.4.4.4.4.4.4.4."]
+
+[[pattern]]
+id = "chopped"
+name = "Chopped"
+kind = "variation"
+why = "The same break cut up and rearranged: the snare jumps ahead in the second bar and the kick stutters. Rearranging a break like this is the core move of jungle."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.7.......9.....", "9.....7.7...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9..3.3..9..3", "..9.9....3.9.9.."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.4.4.4.4.4.4.4.", "4.4.4.4.4.....5."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["................", "............6..."]
+
+[[pattern]]
+id = "ragga-roll"
+name = "Ragga roll"
+kind = "fill"
+why = "The second bar rolls the snare in sixteenths toward the next downbeat, with the rim cracking on top. A roll like this marks the drop before the bass comes in."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.7.......9.....", "9.7............."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9..3.3..9..3", "....9...45676789"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.4.4.4.4.4.4.4.", "4.4.4.4........."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["...5......5.....", "...5..5........."]

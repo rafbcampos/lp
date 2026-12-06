@@ -1,0 +1,13 @@
+{
+  "name": "Bright Airy Hall",
+  "module": "lp.reverb",
+  "version": 2,
+  "about": "A big open hall with a shimmering top. Plucks, bells and airy leads float on it.",
+  "wet": 0.25,
+  "source": {
+    "size": 0.8,
+    "decay": 0.62,
+    "tone": 0.95,
+    "predelay": 0.12
+  }
+}

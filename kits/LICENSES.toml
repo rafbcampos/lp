@@ -1,0 +1,218 @@
+[licence]
+text_url = "https://creativecommons.org/publicdomain/zero/1.0/legalcode"
+
+[[file]]
+path = "acoustic/kick.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/kick/kickmic_kick_snoff_vl3_rr1.flac + Samples/snaremic/kick/snaremic_kick_snoff_vl3_rr1.flac + Samples/oh/kick/oh_kick_snoff_vl3_rr1.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, summed to mono, trimmed, faded out over 300 ms, normalised to -3 dBFS"
+
+[[file]]
+path = "acoustic/snare.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/snare/kickmic_snare_center_vl28.flac + Samples/snaremic/snare/snaremic_snare_center_vl28.flac + Samples/oh/snare/oh_snare_center_vl28.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, summed to mono, trimmed, faded out over 200 ms, normalised to -3 dBFS"
+
+[[file]]
+path = "acoustic/clap.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Claps/Clap_rr1.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 80 Hz, summed to mono, trimmed, faded out over 60 ms, normalised to -5 dBFS"
+
+[[file]]
+path = "acoustic/closed-hat.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/hh/kickmic_hh_closed_vl3_rr1.flac + Samples/snaremic/hh/snaremic_hh_closed_vl3_rr1.flac + Samples/oh/hh/oh_hh_closed_vl3_rr1.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, high-passed at 150 Hz, summed to mono, trimmed, faded out over 20 ms, normalised to -8 dBFS"
+
+[[file]]
+path = "acoustic/open-hat.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/hh/kickmic_hh_open_vl3_rr1.flac + Samples/snaremic/hh/snaremic_hh_open_vl3_rr1.flac + Samples/oh/hh/oh_hh_open_vl3_rr1.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, high-passed at 150 Hz, summed to mono, trimmed, faded out over 350 ms, normalised to -9 dBFS"
+
+[[file]]
+path = "acoustic/side-stick.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/snare/kickmic_snare_crossstick_vl12.flac + Samples/snaremic/snare/snaremic_snare_crossstick_vl12.flac + Samples/oh/snare/oh_snare_crossstick_vl12.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, high-passed at 80 Hz, summed to mono, trimmed, faded out over 60 ms, normalised to -7 dBFS"
+
+[[file]]
+path = "acoustic/tambourine.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Tambourine 1/Tamb1_Hit_v2_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 200 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 100 ms, normalised to -8 dBFS"
+
+[[file]]
+path = "acoustic/low-tom.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/ltom/kickmic_ltom_center_vl12.flac + Samples/snaremic/ltom/snaremic_ltom_center_vl12.flac + Samples/oh/ltom/oh_ltom_center_vl12.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, summed to mono, trimmed, faded out over 400 ms, normalised to -4 dBFS"
+
+[[file]]
+path = "acoustic/high-tom.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/htom/kickmic_htom_center_vl12.flac + Samples/snaremic/htom/snaremic_htom_center_vl12.flac + Samples/oh/htom/oh_htom_center_vl12.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, summed to mono, trimmed, faded out over 250 ms, normalised to -4 dBFS"
+
+[[file]]
+path = "acoustic/ride.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/ride/kickmic_ride_ride_vl2_rr1.flac + Samples/snaremic/ride/snaremic_ride_ride_vl2_rr1.flac + Samples/oh/ride/oh_ride_ride_vl2_rr1.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, high-passed at 150 Hz, summed to mono, trimmed, faded out over 800 ms, normalised to -9 dBFS"
+
+[[file]]
+path = "acoustic/crash.wav"
+licence = "CC0-1.0"
+source = "Virtuosity Drums"
+source_url = "https://github.com/sfzinstruments/virtuosity_drums"
+source_file = "Samples/kickmic/crash/kickmic_crash_crash_vl2_rr1.flac + Samples/snaremic/crash/snaremic_crash_crash_vl2_rr1.flac + Samples/oh/crash/oh_crash_crash_vl2_rr1.flac"
+author = "Versilian Studios and Karoryfer Samples; drums played by Austin McMahon"
+changes = "kick, snare and overhead microphones mixed at equal gain, high-passed at 150 Hz, kept stereo, trimmed, faded out over 1000 ms, normalised to -7 dBFS"
+
+[[file]]
+path = "acoustic/cowbell.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Cowbells/Cowbell1_Normal_v3_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 100 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 60 ms, normalised to -7 dBFS"
+
+[[file]]
+path = "percussion/low-tom-mallet.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Membranophones/Struck Membranophones/Tom 2/Mallet/TomL_HitM_v3_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "resampled to 48 kHz, summed to mono, trimmed, faded out over 400 ms, normalised to -3 dBFS"
+
+[[file]]
+path = "percussion/conga-low.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Membranophones/Struck Membranophones/Conga/Tumba_HitN_v3_rr1_Sum.wav"
+author = "Versilian Studios LLC"
+changes = "resampled to 48 kHz, summed to mono, trimmed, faded out over 40 ms, normalised to -4 dBFS"
+
+[[file]]
+path = "percussion/conga-high.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Membranophones/Struck Membranophones/Conga/Quinto_HitN_v2_rr1_Sum.wav"
+author = "Versilian Studios LLC"
+changes = "resampled to 48 kHz, summed to mono, trimmed, faded out over 40 ms, normalised to -4 dBFS"
+
+[[file]]
+path = "percussion/conga-muted.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Membranophones/Struck Membranophones/Conga/Conga_HitFM_v2_rr1_Sum.wav"
+author = "Versilian Studios LLC"
+changes = "resampled to 48 kHz, summed to mono, trimmed, faded out over 40 ms, normalised to -5 dBFS"
+
+[[file]]
+path = "percussion/bongo-high.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Membranophones/Struck Membranophones/Bongos/BongoH_Hit1_v2_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 60 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 60 ms, normalised to -5 dBFS"
+
+[[file]]
+path = "percussion/shaker.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Shaker, Large/LShaker_Hit_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 200 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 80 ms, normalised to -9 dBFS"
+
+[[file]]
+path = "percussion/tambourine.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Tambourine 2/Tamb2_Hit_v2_rr2_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 200 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 100 ms, normalised to -8 dBFS"
+
+[[file]]
+path = "percussion/agogo-low.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Agogo Bells/Agogo_Low_v2_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 150 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 250 ms, normalised to -7 dBFS"
+
+[[file]]
+path = "percussion/agogo-high.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Agogo Bells/Agogo_High_v2_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 150 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 100 ms, normalised to -7 dBFS"
+
+[[file]]
+path = "percussion/claves.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Claves/Claves1_Hit_v2_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 150 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 60 ms, normalised to -6 dBFS"
+
+[[file]]
+path = "percussion/triangle-open.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Triangles/Triangle6_Hit_v2_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 200 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 400 ms, normalised to -9 dBFS"
+
+[[file]]
+path = "percussion/triangle-muted.wav"
+licence = "CC0-1.0"
+source = "Versilian Community Sample Library (VCSL)"
+source_url = "https://github.com/sgossner/VCSL"
+source_file = "Idiophones/Struck Idiophones/Triangles/Triangle6_HitM_v2_rr1_Mid.wav"
+author = "Versilian Studios LLC"
+changes = "high-passed at 200 Hz, resampled to 48 kHz, summed to mono, trimmed, faded out over 60 ms, normalised to -9 dBFS"

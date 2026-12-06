@@ -1,0 +1,29 @@
+[module]
+what = "An endless, drifting wash: a huge, blurred space that keeps the sound hanging long after it stops."
+listen = "Every note dissolves into a cloud. Sustain lets it hang almost forever, Drift makes it sway and shimmer, Lo-fi grinds the tail coarser."
+when = "Ambient pads, drones, transitions and endings. Send it a little and let it fill the background."
+
+[size]
+what = "How big the space is, from a large room to something far bigger than any building."
+listen = "Small answers quickly and close; large waits before it blooms, and every echo is further apart. Turning it while the wash rings makes a crash that melts into the space."
+when = "Small for drums and short notes, large for pads, single held notes and breakdowns. Set it before you play rather than while you play."
+
+[sustain]
+what = "How long the wash keeps ringing after the sound stops, from about a second up to a minute."
+listen = "Low lets each new note wash the old one away; high piles every note into one cloud that hangs on, and new sound only gently joins it."
+when = "Low on busy parts so they stay clear, high when one note or chord should float on and on under everything."
+
+[drift]
+what = "How much the pitch of the wash slowly wavers, left and right in turn."
+listen = "None keeps the tail perfectly in tune; a little makes it shimmer and spread wide like a chorus; a lot makes it swim and go seasick."
+when = "A little on almost everything, to keep a long tail alive. Turn it down on piano and bells that must stay in tune."
+
+[tone]
+what = "How bright the wash is, both the sound going in and the tail coming out."
+listen = "Low is dark and distant, like hearing a room through a wall; high is airy and sparkling."
+when = "Darken it when the tail hisses over the hats or crowds a vocal; brighten it for glassy pads and cathedral blooms."
+
+[lofi]
+what = "Runs the space at a lower sample rate, which makes it darker, grainier and much bigger."
+listen = "Each step down the tail loses its top, gains a soft graininess and stretches out, until the space feels the size of the sky."
+when = "Off for a clean wash. Turn it up for old, dusty, enormous ambience, or under a pad that should feel far away."

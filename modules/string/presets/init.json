@@ -1,0 +1,14 @@
+{
+  "name": "Init",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pluck",
+  "source": {
+    "decay": 0.4
+  },
+  "shell": {},
+  "slots": [
+    {"kind": "envelope", "target": {"source": "brightness"}, "params": {"attack": 0.0, "decay": 0.5927, "sustain": 0.0, "release": 0.5387, "amount": 0.52}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.268, "sync": 0.0, "amount": 0.52}}
+  ]
+}

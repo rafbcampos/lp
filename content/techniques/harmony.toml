@@ -1,0 +1,284 @@
+[functional_loop]
+name = "Home, away and back"
+plain = "Chords take turns: home sounds settled, the next chords move away, and the tense chord five steps above home pulls back."
+
+[functional_loop.reasons]
+functional_whole = "It starts at home on {home} and wanders off, then {before} sets up {dominant}, the tense chord that pulls back to {home}. So the loop always wants to go round again."
+functional_away = "Your {from} sits at or near home. {chord} steps away from it: the first move of a small journey away, to tension, and back."
+functional_tension = "{chord} is the tense chord five steps above home. After your {from} it is the natural next step, and it pulls hard back to {home}."
+functional_home = "Your {from} is tense and wants to settle. {chord} is home, so the tension lets go here."
+
+[descending_fifths]
+name = "Falling fifths"
+plain = "Each chord's root (the note it is named after) drops five steps to the next: the strongest pull there is between chords."
+
+[descending_fifths.reasons]
+fifths_whole = "From {first} to {last}, every root falls five steps to the next, the strongest pull between chords. Each chord seems to cause the next, on the way to {home}."
+fifths_next = "The root of {chord} lies five steps below your {from}, the strongest pull there is. They share {shared}, so the move is smooth as well as strong."
+fifths_continue = "Keep falling by fifths from your {from}: each root drops five steps to the next until the chain lands on {home}."
+
+[axis_rotation]
+name = "The four-chord wheel"
+plain = "Four chords that loop in any order; starting the loop on a different one changes the mood."
+
+[axis_rotation.reasons]
+axis_whole = "Four chords that turn like a wheel, starting on {first}. Built around {home}, they loop in any rotation, and where you start sets the mood."
+axis_next = "Your chords up to {from} follow the four-chord wheel. {chord} is the next spoke, and after it the wheel comes round again."
+axis_continue = "Your chords up to {from} follow the four-chord wheel. These complete the turn, ending on {last}, ready to loop."
+
+[andalusian_descent]
+name = "Walking down to the tense chord"
+plain = "The bass walks down one step per chord from a minor chord to the major chord five steps above it, which pulls back to the start."
+
+[andalusian_descent.reasons]
+andalusian_whole = "In {home}, the bass walks down {bass}, one step per chord, from {first} to {last}. That last chord is tense and pulls straight back to the start."
+andalusian_start = "{chord} starts a walk down from your {from}. One step per chord, the bass heads for {target}, the tense chord that leads back."
+andalusian_next = "Your bass has walked down {bass}. One more step reaches {note}, the bass of {chord}: the tense chord that pulls back to {target}."
+andalusian_continue = "Your bass has walked down {bass}. Keep walking to {last}, the tense chord that pulls back to {target}."
+
+[plagal]
+name = "The soft return"
+plain = "Moving between home and the chord four steps above it. They share the home note, so the move is gentle."
+
+[plagal.reasons]
+plagal_whole = "{home} and {chord} share the home note, so swinging between them is gentle: no tension, just a sway."
+plagal_away = "{chord} keeps {note} from your {from} and lifts the rest. It leans away from home without any pull."
+plagal_home = "Your {from} already holds {note}, the home note. {chord} settles onto it softly, the amen ending of hymns."
+plagal_continue = "From your {from}, {chord} then {home} ends softly: {note} is held throughout, so home arrives without a push."
+
+[minor_plagal]
+name = "The darker four"
+plain = "Borrowing the minor version of the chord four steps above home: one note sinks a semitone, the smallest step, and comes home bittersweet."
+
+[minor_plagal.reasons]
+minor_plagal_whole = "Home on {home}, then {chord}: {note} replaces {plain}, one semitone lower, and sinks back onto home. A bittersweet sigh in a bright key."
+minor_plagal_next = "{chord} is the darker twin of the four chord. After your {from}, {note} replaces {plain}, one semitone lower: a bittersweet shadow."
+minor_plagal_continue = "{chord} after your {from} lets {note} sink one semitone on the way to {home}. A bittersweet way home."
+
+[deceptive_cadence]
+name = "The fake ending"
+plain = "The tense chord promises home, then another chord arrives instead."
+
+[deceptive_cadence.reasons]
+deceptive_next = "Your {from} promises {home}. {chord} arrives instead: it shares two notes with home, so it sounds right, but the story is not over."
+deceptive_continue = "After your {from}, {dominant} promises {home} and {chord} arrives instead. It almost ends, and keeps going."
+
+[secondary_dominant]
+name = "Borrowed pull"
+plain = "A chord made tense on purpose to point at a chord other than home, using a note from outside your key."
+
+[secondary_dominant.reasons]
+secondary_next = "After your {from}, {chord} points at {target} as if it were home. {note}, outside your key, sits a semitone under {target} and pulls up into it."
+secondary_resolve = "Your {from} points here: {note} rises one semitone into the root of {chord}, and the detour makes sense."
+secondary_continue = "After your {from}, {chord} treats {target} as home for a moment, then lands on it. A short trip outside the key."
+
+[leading_tone_chord]
+name = "The leaning diminished"
+plain = "A diminished chord (stacked small gaps of three semitones) a semitone below its target; every note leans into it."
+
+[leading_tone_chord.reasons]
+leading_tone_next = "After your {from}, {chord} is built on {note}, a semitone under {target}. All its notes lean towards {target}, like a door about to open."
+leading_tone_continue = "After your {from}, {chord} leans hard into {target}: every note moves by the smallest step to get there."
+
+[tritone_substitution]
+name = "Tritone swap"
+plain = "Swapping the tense chord for the one whose root is half an octave away: they share the two notes that make the tension."
+
+[tritone_substitution.reasons]
+tritone_next = "After your {from}, {chord} takes the place of {stands}. They share {shared}, the pair that makes the tension, and its root slides a semitone down to {home}."
+tritone_continue = "Swap {stands} for {chord}: they share {shared}, the tense pair. After your {from}, the bass slides a semitone down onto {home}."
+
+[backdoor]
+name = "The back door"
+plain = "Coming home from the chord a whole step below it, borrowed from minor, instead of from the usual tense chord."
+
+[backdoor.reasons]
+backdoor_four = "{chord} darkens the four chord after your {from}. It opens the back door: a way to {home} that skips the usual tense chord."
+backdoor_seven = "After your {from}, {chord} comes in by the back door: {note} climbs a whole step to {home}, softer than the usual pull."
+backdoor_continue = "From your {from}, the back door: {chord} lets {note} climb a whole step to {home}. Home arrives warm, without the usual push."
+
+[borrowed_chord]
+name = "Borrowed from the other mood"
+plain = "A chord taken from the key with the same home but the other mood, major or minor; one or two notes change colour."
+
+[borrowed_chord.reasons]
+borrowed_whole = "Home on {home}, then {chord}, borrowed from the other mood of the same home: {note} replaces {plain}. The light changes, home stays."
+borrowed_next = "After your {from}, {chord} is borrowed from the other mood of your key: {note} replaces {plain}. Home stays put while the light changes."
+
+[neapolitan]
+name = "The Neapolitan"
+plain = "A major chord on the note just above home, with its third in the bass; dramatic, it leans into the tense chord."
+
+[neapolitan.reasons]
+neapolitan_next = "After your {from}, {chord} brings a dark note a semitone above home, with {note} in the bass. It leans hard into {dominant}."
+neapolitan_continue = "From your {from}: {chord}, then {dominant}, then {home}. The note above home falls away, and the ending sounds grand."
+
+[dorian_vamp]
+name = "Dorian vamp"
+plain = "Rocking between a minor chord and the major chord four steps above it; the bright sixth note makes minor cool rather than sad."
+
+[dorian_vamp.reasons]
+dorian_whole = "{first} and {chord} rock back and forth, a Dorian mood for your song in {home}. {chord} holds {note}, the bright note that makes minor cool, not sad."
+dorian_next = "After your {from}, {chord} brings {note}, the bright note of Dorian, a minor with a raised sixth. Rock between the two and it grooves."
+
+[mixolydian_vamp]
+name = "Mixolydian vamp"
+plain = "Major with a lowered seventh note: home rocks with the major chord a step below it, bluesy and open."
+
+[mixolydian_vamp.reasons]
+mixolydian_whole = "{first} and {chord} rock back and forth, a Mixolydian mood for your song in {home}. {chord} holds {note}, the lowered seventh: bluesy and open."
+mixolydian_next = "After your {from}, {chord} brings {note}, the lowered seventh of Mixolydian. It never quite resolves, so it rocks rather than ends."
+
+[phrygian_vamp]
+name = "Phrygian vamp"
+plain = "Minor with a lowered second note: home rocks with the major chord a semitone above it, dark and tense."
+
+[phrygian_vamp.reasons]
+phrygian_whole = "{first} and {chord} sit a semitone apart, a Phrygian mood for your song in {home}. {chord} holds {note}, the lowered second: dark and tense."
+phrygian_next = "After your {from}, {chord} brings {note}, a semitone above home. That small rub is the sound of Phrygian: dark and close."
+
+[lydian_vamp]
+name = "Lydian vamp"
+plain = "Major with a raised fourth note: home rocks with the major chord a step above it, floating and dreamy."
+
+[lydian_vamp.reasons]
+lydian_whole = "{first} and {chord} rock back and forth, a Lydian mood for your song in {home}. {chord} holds {note}, the raised fourth that makes it float."
+lydian_next = "After your {from}, {chord} brings {note}, the raised fourth of Lydian. Home stops feeling heavy and starts to float."
+
+[pedal_point]
+name = "Pedal point"
+plain = "One bass note stays put while the chords above it change."
+
+[pedal_point.reasons]
+pedal_whole = "{pedal} stays in the bass while the chords change above it, {chord} first, in the key of {home}. Tension builds over a floor that never moves."
+pedal_next = "Keep {pedal}, the bass of your {from}, and change the chord above it to {chord}. The held note glues the change together."
+
+[line_cliche]
+name = "Line cliché"
+plain = "The chord stays the same while one line inside it creeps by semitones."
+
+[line_cliche.reasons]
+cliche_whole = "In {home}, {first} holds while one line creeps {line}, a semitone at a time. The chord barely changes, but it never stands still."
+cliche_next = "{chord} keeps your {from} but moves one line: {line}, a semitone at a time. Everything else holds."
+cliche_continue = "Keep holding your {from} while the line creeps {line}, ending on {last}. Slow, smooth movement inside one chord."
+
+[chromatic_bass]
+name = "Chromatic bass"
+plain = "The bass moves by semitones, the smallest step, while the chords above find a way to fit."
+
+[chromatic_bass.reasons]
+chromatic_bass_whole = "Starting on {home}, the bass slides {bass}, a semitone each chord. The chords above adjust to fit, so the line is what you follow."
+chromatic_bass_next = "The bass slides {bass}, one semitone from your {from}. {chord} fits that new bass, so the change is smooth and pulls you along."
+
+[stepwise_bass]
+name = "Stepwise bass"
+plain = "The bass walks along the scale one step at a time, using chords with another of their notes in the bass."
+
+[stepwise_bass.reasons]
+stepwise_bass_whole = "Starting on {home}, the bass walks {bass}, one scale step per chord. Some chords stand on another of their notes to keep the line smooth."
+stepwise_bass_next = "The bass walks {bass}, one scale step from your {from}. {chord} stands on that note, so the bass sings a line instead of jumping."
+
+[slash_chord]
+name = "Chord over another bass"
+plain = "A chord played over a bass note that is not its own root, written chord/bass."
+
+[slash_chord.reasons]
+slash_dominant = "After your {from}, {chord} floats an easy chord over {note}, the bass of the tense chord. It points to {home} with a softer, open sound."
+slash_continue = "From your {from}, {chord} keeps {note} in the bass with an easy chord on top, then settles on {home}. A soft way to end."
+
+[suspension]
+name = "Suspension"
+plain = "A note held where the chord's third should be, then let go: tension and release inside one chord."
+
+[suspension.reasons]
+suspension_resolve = "Your {from} holds {note} where the third should be. {chord} lets it fall to {after}, and the held breath is released."
+suspension_prepare = "After your {from}, {chord} holds {note} in place of its third. The waiting then gives way, on the road to {home}."
+suspension_continue = "From your {from}: {chord} holds {note}, then lets it go, then lands on {home}. Two small releases instead of one."
+
+[passing_diminished]
+name = "Passing diminished"
+plain = "A diminished chord (stacked gaps of three semitones) slipped between two chords so the bass moves by semitones."
+
+[passing_diminished.reasons]
+passing_dim_next = "{chord} fits between your {from} and {target}: the bass moves {bass}, a semitone, and every note leans on towards {target}."
+passing_dim_continue = "Between your {from} and {target}, slip in {chord}: the bass goes {bass}, semitone by semitone, smooth as a ramp."
+
+[chromatic_mediant]
+name = "Chromatic third"
+plain = "Jumping to a chord whose root is a third away and outside the key; one note stays, the rest shift, so the light changes at once."
+
+[chromatic_mediant.reasons]
+mediant_next = "{chord} sits a third away from your {from} and keeps only {shared}. Everything else shifts by a step, so the light changes all at once."
+
+[parallel_chords]
+name = "Parallel chords"
+plain = "The same chord shape slid up or down, every note moving together."
+
+[parallel_chords.reasons]
+parallel_whole = "The same chord shape slides along {bass}, starting from {home}. Every note moves together, so the shape becomes the sound."
+parallel_next = "{chord} is your {from} slid as one block, the root moving {bass}. Every note keeps its place in the shape: bold and modern."
+
+[common_tone]
+name = "Common tone"
+plain = "Moving to a chord that keeps some notes of the last one, so the change is gentle."
+
+[common_tone.reasons]
+common_tone_next = "{chord} keeps {shared} from your {from} and moves only what it must. It changes the mood with the smallest movement."
+common_tone_dim = "{chord} keeps {shared} from your {from} and pushes the other notes a semitone. It shimmers for a moment, then wants to fall back."
+
+[pivot_modulation]
+name = "Changing key through a shared chord"
+plain = "Using a chord that belongs to both keys as a hinge into a new home."
+
+[pivot_modulation.reasons]
+pivot_continue = "After your {from}, {pivot} belongs to your key and to the key of {target} at once. Then {dominant} claims {target} as the new home, with no jolt."
+
+[turnaround]
+name = "Turnaround"
+plain = "The last chords of a loop, chosen so they lead straight back to its start."
+
+[turnaround.reasons]
+turnaround_continue = "From your {from}, these chords end on {dominant}, which points straight back to {first}. The loop turns over by itself."
+
+[cadential_six_four]
+name = "The held-back ending"
+plain = "Home with its fifth in the bass, which sounds unsettled and delays the tense chord before home."
+
+[cadential_six_four.reasons]
+cadential_continue = "After your {from}, {chord} is home with its fifth in the bass. It does not settle yet: it slides into {dominant} and only then comes home."
+
+[two_five_one]
+name = "Two, five, one"
+plain = "The chord on the second step of the scale, then the tense chord, then home: the most used ending in jazz and pop."
+
+[two_five_one.reasons]
+two_five_one_continue = "From your {from}: {chord}, then {dominant}, then {home}. Each root falls five steps to the next, so the ending feels certain."
+
+[aeolian_cadence]
+name = "The rising finish"
+plain = "Two major chords a whole step apart climb to home without the usual tense chord: big and open."
+
+[aeolian_cadence.reasons]
+aeolian_whole = "{home}, then {chord} and the chord a step above it climb back to {home}. No tense chord, just a big, open lift."
+aeolian_continue = "After your {from}, {chord} and the next chord climb by whole steps to {home}. A big, open arrival with no pull."
+
+[picardy_third]
+name = "Major ending in minor"
+plain = "Ending a minor piece on the major home chord: a sudden light."
+
+[picardy_third.reasons]
+picardy_next = "After your {from}, {chord} ends on the major home chord: {note} replaces {plain}. A minor song finishes in sudden light."
+
+[half_step_approach]
+name = "Semitone slide"
+plain = "Reaching a chord from the same shape one semitone above it."
+
+[half_step_approach.reasons]
+half_step_continue = "After your {from}, {chord} slides down a semitone into {target}: the same shape, every note moving the smallest step."
+
+[half_cadence]
+name = "Ending on a question"
+plain = "Stopping the phrase on the tense chord, so it sounds like a question waiting for an answer."
+
+[half_cadence.reasons]
+half_cadence_continue = "From your {from}, the phrase stops on {dominant}. It hangs there like a question, and the next phrase can answer with {home}."

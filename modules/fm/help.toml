@@ -1,0 +1,39 @@
+[module]
+what = "Two sine waves, one wobbling the pitch of the other so fast that new overtones appear: bells, glass and metal tones a filter cannot make."
+listen = "At low Amount it is a pure, soft tone. Turning Amount up adds overtones until it rings like a bell or growls; Ratio decides whether that sounds tuneful or clangy."
+when = "Electric pianos, bells, plucked basses and hard digital leads. Whole-number ratios sound tuneful, the others metallic and noisy."
+
+[ratio]
+what = "How fast the hidden second wave runs compared with the note you hear. The wave you hear is pushed back and forth by this hidden one."
+listen = "Whole numbers like 1, 2 and 3 keep the tone musical, like a reed or an organ. In-between ratios like 1.41 or 3.14 ring like metal: bells, gongs, clangs."
+when = "1 or 2 for basses, keys and leads. 3 or 4 for glassy, bright keys. 1.41, 2.75 or 3.46 for bells and metal. The 'beating' ratios add a slow shimmer."
+
+[amount]
+what = "How hard the hidden wave pushes the one you hear. This is the main brightness control of FM."
+listen = "At zero you hear a pure, round sine. Turning up adds more and more overtones, from soft and woody to bright, brassy and buzzing."
+when = "Low for flutes and soft pads, the middle for electric pianos and basses, high for brass and growls. Move it with an envelope so each note starts bright and mellows."
+
+[feedback]
+what = "Feeds some of the sound back into the hidden wave, roughening its shape."
+listen = "Clean at zero. Turning up adds grit and edge, and at the top a hiss of noise on bright settings."
+when = "A little on basses and leads that need bite. Leave it at zero for bells, pianos and pads."
+
+[sub]
+what = "Adds a second tone an octave below the note, which the hidden wave also pushes."
+listen = "The note gets a heavier floor. With more Amount the low tone growls too."
+when = "On basses and on thin leads. Keep it low on bells, where it muddies the ring."
+
+[chaos]
+what = "Lets the sound you hear nudge the speed of the hidden wave, so the two stop lining up."
+listen = "Nothing at zero. As you turn it up with some Amount, the tone wobbles, then breaks into an unstable, crunchy rasp."
+when = "For noisy textures, sound effects and dirty drones. Most patches keep it at zero."
+
+[touch]
+what = "How much playing softer makes a note darker."
+listen = "Play a key softly and then hard: with Touch up, the hard note is much brighter, like a real electric piano."
+when = "Up on electric pianos, mallets and plucks you play by hand. Down on basses and pads that should stay even."
+
+[width]
+what = "Adds a slightly out-of-tune copy of the sound: added on the left, taken away on the right. The two speakers differ, while the sound in the middle stays the same."
+listen = "The sound spreads across the speakers and gently shimmers. At zero it sits in the middle."
+when = "On pads, keys and leads. Keep it at zero on basses so the low end stays solid."

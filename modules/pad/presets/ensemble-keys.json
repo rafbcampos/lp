@@ -1,0 +1,25 @@
+{
+  "name": "Ensemble Keys",
+  "module": "lp.pad",
+  "version": 1,
+  "purpose": "keys",
+  "about": "Keys: a string machine played like a piano, struck and fading, with a wide chorus.",
+  "source": {
+    "stops": 0.3,
+    "brightness": 0.65,
+    "ensemble": 0.8,
+    "motion": 0.4
+  },
+  "shell": {
+    "cutoff": 0.9261,
+    "attack": 0.129,
+    "decay": 0.7934,
+    "sustain": 0.25,
+    "release": 0.6299,
+    "level": 0.8283
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"shell": "cutoff"}, "params": {"attack": 0.0, "decay": 0.7154, "sustain": 0.2, "release": 0.6299, "amount": 0.575}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.268, "sync": 0.0, "amount": 0.515}}
+  ]
+}

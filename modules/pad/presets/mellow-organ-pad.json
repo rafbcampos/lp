@@ -1,0 +1,25 @@
+{
+  "name": "Mellow Organ Pad",
+  "module": "lp.pad",
+  "version": 1,
+  "purpose": "pad",
+  "about": "Pad: soft square stops, slowly wavering, warm and round rather than bright.",
+  "source": {
+    "stops": 0.86,
+    "brightness": 0.45,
+    "ensemble": 0.7,
+    "motion": 0.5
+  },
+  "shell": {
+    "cutoff": 0.8674,
+    "attack": 0.7511,
+    "decay": 0.8257,
+    "sustain": 0.9,
+    "release": 0.7211,
+    "level": 0.7833
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "brightness"}, "params": {"attack": 0.7848, "decay": 0.8257, "sustain": 0.7, "release": 0.7211, "amount": 0.54}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.2074, "sync": 0.0, "amount": 0.525}}
+  ]
+}

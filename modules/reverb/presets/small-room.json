@@ -1,0 +1,13 @@
+{
+  "name": "Small Room",
+  "module": "lp.reverb",
+  "version": 2,
+  "about": "A small, close room that dies in half a second. It puts a dry part in a real place without making it sound further away.",
+  "wet": 0.3,
+  "source": {
+    "size": 0.15,
+    "decay": 0.3,
+    "tone": 0.55,
+    "predelay": 0
+  }
+}

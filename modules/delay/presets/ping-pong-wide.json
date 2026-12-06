@@ -1,0 +1,14 @@
+{
+  "name": "Ping-Pong Wide",
+  "module": "lp.delay",
+  "version": 2,
+  "about": "Eighth-note echoes that jump from left to right and back. Makes stabs and short chords fill the whole width.",
+  "wet": 0.3,
+  "source": {
+    "time": 0.5,
+    "feedback": 0.55,
+    "tone": 0.6,
+    "wobble": 0.1,
+    "ping_pong": 1
+  }
+}

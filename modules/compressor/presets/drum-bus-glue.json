@@ -1,0 +1,17 @@
+{
+  "name": "Drum Bus Glue",
+  "module": "lp.compressor",
+  "version": 2,
+  "about": "For a drum group or a kit track: a slow attack lets every hit through, then the kit is pulled together into one sound.",
+  "wet": 1,
+  "source": {
+    "amount": 0.45,
+    "attack": 0.8257,
+    "release": 0.5268,
+    "ratio": 0.4628,
+    "character": 1,
+    "auto_release": 1,
+    "knee": 0.25,
+    "average": 0.2
+  }
+}

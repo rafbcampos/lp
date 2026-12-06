@@ -1,0 +1,63 @@
+genre = "techno"
+name = "Techno"
+tempo_range_cbpm = [12600, 13600]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "floor"
+name = "Floor"
+kind = "basic"
+why = "A kick on every beat and an open hat between them: the oldest engine in dance music. The clap stays quiet, because in techno the kick does the talking."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....6.......6..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["43.343.343.343.3"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...7...7...7."]
+
+[[pattern]]
+id = "three-against-four"
+name = "Three against four"
+kind = "groove"
+why = "The rim falls every three sixteenths while the kick keeps four, so the two drift apart and meet again. That pull against the grid keeps a long loop hypnotic."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["3534353435343534", "3534353435343534"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["..............3.", "..........3...4."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["..5..5..5..5..5.", ".5..5..5..5..5.."]
+
+[[pattern]]
+id = "driving"
+name = "Driving"
+kind = "variation"
+why = "Sixteenth hats lean on the off-beat and the snare doubles the clap, so the second bar pushes harder than the first. The kick never moves: everything else breathes around it."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9.5."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....5.......5...", "....5.......5.4."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....7.......7...", "....7.......7..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["3.5.3.5.3.5.3.5.", "3.5.3.5.3.5.3.55"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["...4.......4....", "...4.......4...."]

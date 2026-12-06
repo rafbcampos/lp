@@ -1,0 +1,58 @@
+{
+  "name": "Soft Square Lead",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "lead",
+  "about": "A gentle, hollow lead with a little breath of pitch drift. For melodies over chords that must not shout.",
+  "source": {
+    "shape": 0.6,
+    "shape_b": 0.0,
+    "tune_b": 0.75,
+    "balance": 0.25,
+    "detune": 0.08,
+    "spread": 0.25,
+    "drift": 0.25
+  },
+  "shell": {
+    "filter_mode": 1.0,
+    "cutoff": 0.6805,
+    "resonance": 0.2,
+    "key_track": 0.4,
+    "drive": 0.05,
+    "attack": 0.2703,
+    "decay": 0.6931,
+    "sustain": 0.85,
+    "release": 0.5387,
+    "velocity": 0.7,
+    "glide": 0.05,
+    "voice_mode": 1.0,
+    "level": 0.8017
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.3517,
+        "decay": 0.6667,
+        "sustain": 0.4,
+        "release": 0.5387,
+        "amount": 0.56
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.6889,
+        "sync": 0.0,
+        "amount": 0.515
+      }
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "name": "Techno Rumble",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "bass",
+  "about": "Bass. Dark and low with a long, slow sweep and a resonance that drifts: a rumbling bed for a techno kick.",
+  "source": {
+    "cutoff": 0.0245,
+    "resonance": 0.4706,
+    "env_mod": 0.15,
+    "decay": 0.9031,
+    "accent": 0.4,
+    "waveform": 0.2
+  },
+  "shell": {
+    "level": 0.795,
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.4, "amount": 0.5}},
+    {"kind": "lfo", "target": {"source": "resonance"}, "params": {"shape": 0.0, "rate": 0.0, "sync": 0.7143, "amount": 0.62}}
+  ]
+}

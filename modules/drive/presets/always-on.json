@@ -1,0 +1,12 @@
+{
+  "name": "Always On",
+  "module": "lp.drive",
+  "version": 2,
+  "about": "Barely-there tape warmth to leave on anything: the sound gets a little rounder and thicker without being heard as distortion.",
+  "wet": 1,
+  "source": {
+    "type": 0,
+    "drive": 0.15,
+    "tone": 1.0
+  }
+}

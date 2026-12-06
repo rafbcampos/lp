@@ -1,0 +1,18 @@
+{
+  "name": "Shimmer Cloud",
+  "module": "lp.grain",
+  "version": 1,
+  "about": "Grains an octave up, scattered at random and wrapped in reverb: a glowing halo above chords and pads.",
+  "wet": 0.4,
+  "source": {
+    "position": 0.2,
+    "size": 0.65,
+    "density": 0.85,
+    "texture": 0.7,
+    "pitch": 0.75,
+    "freeze": 0,
+    "spread": 0.9,
+    "feedback": 0.3,
+    "reverb": 0.7
+  }
+}

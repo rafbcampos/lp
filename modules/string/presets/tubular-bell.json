@@ -1,0 +1,21 @@
+{
+  "name": "Tubular Bell",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "Texture and slow melody: a heavy metal tube that rings for many seconds.",
+  "source": {
+    "model": 1.0,
+    "material": 0.64,
+    "brightness": 0.6,
+    "decay": 0.95
+  },
+  "shell": {
+    "cutoff": 0.8997,
+    "level": 0.745
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"shell": "cutoff"}, "params": {"attack": 0.0, "decay": 0.8674, "sustain": 0.0, "release": 0.7504, "amount": 0.55}},
+    {"kind": "lfo", "target": {"source": "position"}, "params": {"shape": 0.0, "rate": 0.0503, "sync": 0.0, "amount": 0.52}}
+  ]
+}

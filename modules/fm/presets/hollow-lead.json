@@ -1,0 +1,52 @@
+{
+  "name": "Hollow Lead",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "lead",
+  "about": "A woody, clarinet-like lead that slides between notes. Ratio 2 leaves out every other overtone.",
+  "source": {
+    "ratio": 0.4091,
+    "amount": 0.3,
+    "sub": 0.1,
+    "width": 0.25
+  },
+  "shell": {
+    "cutoff": 0.848,
+    "resonance": 0.0,
+    "key_track": 0.4,
+    "attack": 0.3517,
+    "decay": 0.7347,
+    "sustain": 0.85,
+    "release": 0.5147,
+    "level": 0.7333,
+    "voice_mode": 1.0,
+    "glide": 0.08
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.5145,
+        "decay": 0.6667,
+        "sustain": 0.6,
+        "release": 0.5387,
+        "amount": 0.59
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.6889,
+        "sync": 0.0,
+        "amount": 0.525
+      }
+    }
+  ]
+}

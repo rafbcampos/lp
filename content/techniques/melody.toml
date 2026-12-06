@@ -1,0 +1,41 @@
+[chord_tone_line]
+name = "Chord notes on the beat"
+plain = "Strong beats take notes of the chord; the notes between pass by step or turn around a note."
+
+[chord_tone_line.reasons]
+chord_tone_line = "Strong beats take notes of your chords, starting over {first}. The line peaks at {peak} over {chord}, and {final} over {last} rounds it off."
+
+[motif_repeated]
+name = "A motif repeated"
+plain = "One short idea played in every bar, bending only where a chord needs it."
+
+[motif_repeated.reasons]
+motif_repeated = "One figure, {line}, over {first}, then again in every bar. Notes that still fit stay; the rest bend to the new chord."
+
+[motif_sequenced]
+name = "A motif sequenced"
+plain = "One short idea moved up or down with the chords, keeping its shape."
+
+[motif_sequenced.reasons]
+motif_sequenced = "The figure over {first} moves with your chords: over {chord} it starts on {note}, the same shape shifted along the scale."
+
+[motif_answered]
+name = "Question and answer"
+plain = "A figure, then a reply in the same rhythm that moves the other way and comes to rest."
+
+[motif_answered.reasons]
+motif_answered = "The first bar over {first} asks; the next answers in the same rhythm, turned the other way, coming to rest on {final} over {last}."
+
+[arpeggio]
+name = "Broken chords"
+plain = "The chord's notes played one after another instead of together."
+
+[arpeggio.reasons]
+arpeggio = "The notes of each chord one after another, {line} over {first}. Every note belongs to the chord, so it sparkles without clashing."
+
+[rhythm_echo]
+name = "Your rhythm, sung"
+plain = "A melody that uses the rhythm you already have."
+
+[rhythm_echo.reasons]
+rhythm_echo = "The melody follows the rhythm you already have, starting on {note} over {first}. Strong beats take chord notes, so it locks in."

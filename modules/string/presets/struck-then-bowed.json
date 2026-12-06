@@ -1,0 +1,22 @@
+{
+  "name": "Struck Then Bowed",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pad",
+  "about": "Pad and texture: each note is plucked, then a bow slowly takes over and holds it until you let go.",
+  "source": {
+    "model": 0.0,
+    "material": 0.2,
+    "brightness": 0.62,
+    "decay": 0.5,
+    "bow": 0.0
+  },
+  "shell": {
+    "cutoff": 0.8674,
+    "level": 0.7667
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "bow"}, "params": {"attack": 0.7848, "decay": 0.767, "sustain": 0.85, "release": 0.6059, "amount": 0.65}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.268, "sync": 0.0, "amount": 0.53}}
+  ]
+}

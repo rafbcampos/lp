@@ -1,0 +1,23 @@
+{
+  "name": "Long Open Hat",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "open_hat",
+  "source": {
+    "model": 0.714286,
+    "tune": 0.49,
+    "decay": 0.8,
+    "tone": 0.5,
+    "snap": 0.2,
+    "pitch_drop": 0.0,
+    "grit": 0.25,
+    "drive": 0.0
+  },
+  "shell": {
+    "level": 0.7533
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "tone"}, "params": {"attack": 0.0, "decay": 0.8, "sustain": 0.0, "release": 0.8, "amount": 0.6}},
+    {"kind": "lfo", "target": {"source": "decay"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.52}}
+  ]
+}

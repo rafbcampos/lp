@@ -1,0 +1,23 @@
+{
+  "name": "Singing Bowl",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "texture",
+  "about": "Texture and drones: a glass bowl rubbed around its rim, swelling and wavering while held.",
+  "source": {
+    "model": 1.0,
+    "material": 0.74,
+    "brightness": 0.55,
+    "decay": 0.7,
+    "bow": 0.25,
+    "position": 0.3
+  },
+  "shell": {
+    "cutoff": 0.8844,
+    "level": 0.75
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "bow"}, "params": {"attack": 0.8324, "decay": 0.767, "sustain": 0.8, "release": 0.6971, "amount": 0.575}},
+    {"kind": "lfo", "target": {"source": "position"}, "params": {"shape": 0.0, "rate": 0.2074, "sync": 0.0, "amount": 0.55}}
+  ]
+}

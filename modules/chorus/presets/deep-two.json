@@ -1,0 +1,13 @@
+{
+  "name": "Deep II",
+  "module": "lp.chorus",
+  "version": 2,
+  "about": "The deeper second setting of that chorus: a faster, stronger swirl for pads and keys that should feel lush and a little seasick.",
+  "wet": 0.5,
+  "source": {
+    "mode": 0.3333,
+    "amount": 0.75,
+    "speed": 0.5,
+    "tone": 0.45
+  }
+}

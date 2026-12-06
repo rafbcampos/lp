@@ -1,0 +1,50 @@
+{
+  "name": "Glass Keys",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "keys",
+  "about": "Bright, thin and sparkling, for chords that should float above a bass.",
+  "source": {
+    "ratio": 0.7727,
+    "amount": 0.22,
+    "touch": 0.6,
+    "width": 0.7
+  },
+  "shell": {
+    "cutoff": 0.9584,
+    "resonance": 0.0,
+    "key_track": 0.2,
+    "attack": 0.0,
+    "decay": 0.8521,
+    "sustain": 0.35,
+    "release": 0.6677,
+    "level": 0.7867
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.6514,
+        "sustain": 0.0,
+        "release": 0.6059,
+        "amount": 0.65
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.3111,
+        "sync": 0.0,
+        "amount": 0.53
+      }
+    }
+  ]
+}

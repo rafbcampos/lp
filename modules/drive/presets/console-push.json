@@ -1,0 +1,12 @@
+{
+  "name": "Console Push",
+  "module": "lp.drive",
+  "version": 2,
+  "about": "A mixing desk's input pushed a little: drums and bass gain weight and the top gets a gentle edge.",
+  "wet": 1,
+  "source": {
+    "type": 1,
+    "drive": 0.35,
+    "tone": 1.0
+  }
+}

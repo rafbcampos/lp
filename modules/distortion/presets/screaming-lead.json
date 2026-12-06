@@ -1,0 +1,12 @@
+{
+  "name": "Screaming Lead",
+  "module": "lp.distortion",
+  "version": 3,
+  "about": "Full overdrive that sustains and screams like a guitar amp turned all the way up. For solo lines that must cut through everything.",
+  "wet": 1,
+  "source": {
+    "type": 0,
+    "amount": 0.8,
+    "tone": 0.75
+  }
+}

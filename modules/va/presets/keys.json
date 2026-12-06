@@ -1,0 +1,58 @@
+{
+  "name": "Soft Keys",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "keys",
+  "about": "A mellow electric-piano-like tone with a gentle tremolo. For chords that should sound played, not programmed.",
+  "source": {
+    "shape": 0.0,
+    "shape_b": 0.5,
+    "tune_b": 0.75,
+    "balance": 0.3,
+    "detune": 0.06,
+    "spread": 0.4,
+    "drift": 0.1
+  },
+  "shell": {
+    "filter_mode": 0.0,
+    "cutoff": 0.6514,
+    "resonance": 0.05,
+    "key_track": 0.5,
+    "drive": 0.0,
+    "attack": 0.0814,
+    "decay": 0.7934,
+    "sustain": 0.4,
+    "release": 0.6059,
+    "velocity": 0.8,
+    "glide": 0.0,
+    "voice_mode": 0.0,
+    "level": 0.8183
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.7347,
+        "sustain": 0.3,
+        "release": 0.6059,
+        "amount": 0.59
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "shell": "level"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.6732,
+        "sync": 0.0,
+        "amount": 0.52
+      }
+    }
+  ]
+}

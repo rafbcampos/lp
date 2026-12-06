@@ -1,0 +1,50 @@
+{
+  "name": "Tubular Bell",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "A struck bell with a clangy, out-of-tune shimmer. One note at a time, and let it ring.",
+  "source": {
+    "ratio": 0.7273,
+    "amount": 0.32,
+    "touch": 0.4,
+    "width": 0.5
+  },
+  "shell": {
+    "cutoff": 0.9847,
+    "resonance": 0.0,
+    "key_track": 0.0,
+    "attack": 0.0,
+    "decay": 0.9847,
+    "sustain": 0.0,
+    "release": 0.8794,
+    "level": 0.7833
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.8674,
+        "sustain": 0.0,
+        "release": 0.8416,
+        "amount": 0.67
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "width"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.2074,
+        "sync": 0.0,
+        "amount": 0.6
+      }
+    }
+  ]
+}

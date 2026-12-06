@@ -1,0 +1,34 @@
+[module]
+what = "An oscillator that plays one of a row of stored waveforms and can glide through them, so the tone itself changes shape as you move."
+listen = "Sweep Position slowly and the sound morphs from hollow to bright to vocal with no filter at all. Steps snaps between the waves instead of gliding."
+when = "Evolving pads, modern basses and leads that move. Put a slow LFO on Position for a sound that never sits still."
+
+[bank]
+what = "Which collection of waves you play, blending from one to the next between the numbers: 1 soft and pure, 2 rich and vocal, 3 old digital synth waves, 4 a shuffled mix."
+listen = "Bank 1 sounds clean and organ-like, 2 sings and buzzes, 3 sounds like an eighties digital keyboard, 4 jumps between surprises."
+when = "Start with 2 for leads and basses, 1 for organs and bells, 3 for pads and strings, 4 when you want something odd."
+
+[position]
+what = "Moves along a row of eight waves in the bank, blending smoothly from one to the next. Moving it while a note plays is the classic wavetable sweep."
+listen = "In most rows the sound brightens as you turn it up. Some waves sit on an overtone, so they sound higher than the note."
+when = "Set it for the tone you like, then let an envelope or a slow wave move it so the sound changes while it plays."
+
+[row]
+what = "Picks which of the eight rows of the bank Position moves along."
+listen = "A different row gives a different character, from smooth to hollow, vocal or metallic."
+when = "Try each row with Position in the middle until one fits, then shape it with Position."
+
+[steps]
+what = "How the waves join up. At zero they blend smoothly; turning up makes the sound jump from wave to wave instead."
+listen = "A sweep turns from a smooth glide into a staircase of distinct, slightly gritty tones."
+when = "Up for chiptune leads, glitchy basses and rhythmic sweeps. Down for pads and anything that should glide."
+
+[lofi]
+what = "Crushes the sound into a few coarse levels, like an old cheap sampler."
+listen = "A grainy, buzzing hiss rides on top of the note, strongest on quiet waves."
+when = "On leads and keys that should sound retro or broken. Leave it off for clean pads."
+
+[width]
+what = "Adds a slightly out-of-tune copy of the sound: added on the left, taken away on the right. The two speakers differ, while the sound in the middle stays the same."
+listen = "The sound spreads across the speakers and gently shimmers. At zero it sits in the middle."
+when = "On pads, strings and plucks. Keep it at zero on basses so the low end stays solid."

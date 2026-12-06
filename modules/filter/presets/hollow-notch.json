@@ -1,0 +1,13 @@
+{
+  "name": "Hollow Notch",
+  "module": "lp.filter",
+  "version": 2,
+  "about": "Scoops out one band so the sound turns hollow and phasey. Lock the cutoff on steps for a moving hole.",
+  "wet": 1.0,
+  "source": {
+    "type": 0.75,
+    "cutoff": 0.5511,
+    "resonance": 0.3,
+    "slope": 0.0
+  }
+}

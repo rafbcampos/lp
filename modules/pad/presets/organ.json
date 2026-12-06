@@ -1,0 +1,25 @@
+{
+  "name": "Organ",
+  "module": "lp.pad",
+  "version": 1,
+  "purpose": "keys",
+  "about": "Keys: square stops with only a breath of ensemble, sounding at once and stopping when you let go.",
+  "source": {
+    "stops": 1.0,
+    "brightness": 0.6,
+    "ensemble": 0.2,
+    "motion": 0.2
+  },
+  "shell": {
+    "cutoff": 0.9261,
+    "attack": 0.1628,
+    "decay": 0.6667,
+    "sustain": 1.0,
+    "release": 0.3648,
+    "level": 0.6733
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "brightness"}, "params": {"attack": 0.0, "decay": 0.4014, "sustain": 0.9, "release": 0.3648, "amount": 0.53}},
+    {"kind": "lfo", "target": {"shell": "level"}, "params": {"shape": 0.0, "rate": 0.7162, "sync": 0.0, "amount": 0.52}}
+  ]
+}

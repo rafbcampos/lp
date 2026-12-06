@@ -1,0 +1,57 @@
+genre = "acid"
+name = "Acid"
+tempo_range_cbpm = [12000, 13000]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 14 }
+
+[[pattern]]
+id = "squelch-bed"
+name = "Squelch bed"
+kind = "basic"
+why = "Four kicks, an open hat on every off-beat and nothing else in the way: the drums leave the middle free for a bass line that squeals and slides."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....6.......6..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...7...7...7."]
+
+[[pattern]]
+id = "jack"
+name = "Jack"
+kind = "groove"
+why = "Claps on every beat after the first and sixteenth hats with a slight swing: a jacking, body-moving beat from the warehouses where the squelchy bass was born."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....7...6...7...", "....7...6...7..5"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4646464646464646", "4646464646464646"]
+
+[[pattern]]
+id = "cowbell-acid"
+name = "Cowbell acid"
+kind = "variation"
+why = "A rim ticks in a three-step cycle over the kick while the hats stay steady. It gives the ear a second rhythm to follow when the bass line repeats for minutes."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....7.......7...", "....7.......7..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["3.5.3.5.3.5.3.5.", "3.5.3.5.3.5.3.5."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "..............4."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["5..5..5..5..5..5", "..5..5..5..5..5."]

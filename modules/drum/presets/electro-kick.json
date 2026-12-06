@@ -1,0 +1,23 @@
+{
+  "name": "Electro Kick",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "kick",
+  "source": {
+    "model": 0.142857,
+    "tune": 0.486111,
+    "decay": 0.6,
+    "tone": 0.4,
+    "snap": 0.4,
+    "pitch_drop": 0.5,
+    "grit": 0.0,
+    "drive": 0.15
+  },
+  "shell": {
+    "level": 0.8
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "drive"}, "params": {"attack": 0.0, "decay": 0.5, "sustain": 0.0, "release": 0.5, "amount": 0.6}},
+    {"kind": "lfo", "target": {"source": "decay"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.52}}
+  ]
+}

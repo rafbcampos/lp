@@ -1,0 +1,16 @@
+{
+  "name": "Sitar Drone",
+  "module": "lp.resonator",
+  "version": 1,
+  "about": "One low string that buzzes against its bridge and hums on. It turns any rhythm into a drone in one note.",
+  "wet": 0.67,
+  "source": {
+    "model": 1,
+    "note": 0.25,
+    "structure": 0.05,
+    "brightness": 0.75,
+    "damping": 0.85,
+    "position": 0.6,
+    "width": 0.7
+  }
+}

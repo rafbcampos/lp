@@ -1,0 +1,13 @@
+{
+  "name": "Drum Room",
+  "module": "lp.reverb",
+  "version": 2,
+  "about": "A lively room for a kit: hits get body and size, and the tail is gone before the next beat.",
+  "wet": 0.25,
+  "source": {
+    "size": 0.35,
+    "decay": 0.32,
+    "tone": 0.62,
+    "predelay": 0.02
+  }
+}

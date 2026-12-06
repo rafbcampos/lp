@@ -1,0 +1,8 @@
+{
+  "name": "Init",
+  "module": "lp.resonator",
+  "version": 1,
+  "about": "A plate tuned to C3 that rings for about two seconds. Put it on drums and every hit sounds the note.",
+  "wet": 0.55,
+  "source": {}
+}

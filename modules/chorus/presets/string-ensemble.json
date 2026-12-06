@@ -1,0 +1,13 @@
+{
+  "name": "String Ensemble",
+  "module": "lp.chorus",
+  "version": 2,
+  "about": "The thick, swirling ensemble of an old string machine. It turns a plain saw or organ into a wall of strings.",
+  "wet": 0.55,
+  "source": {
+    "mode": 1,
+    "amount": 0.6,
+    "speed": 0.5,
+    "tone": 0.6
+  }
+}

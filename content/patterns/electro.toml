@@ -1,0 +1,66 @@
+genre = "electro"
+name = "Electro"
+tempo_range_cbpm = [11800, 13000]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "robot-funk"
+name = "Robot funk"
+kind = "basic"
+why = "The kick skips past beat two and lands just before three, while snare and clap hit two and four together. Straight sixteenth hats make it mechanical; the kick makes it funky."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.....8...9.....", "9.....8...9..7.."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....7.......7...", "....7.......7..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5353535353535353", "5353535353535353"]
+
+[[pattern]]
+id = "breaker"
+name = "Breaker"
+kind = "groove"
+why = "Two kicks in a row on the off-beats and a rim answering them: the kind of beat people spun on their heads to. The open hat at the end of the bar throws the loop back to the start."
+[[pattern.lane]]
+role = "kick"
+bars = ["9..7......9.7...", "9..7......9....."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.4.4.4.4.4.4.4.", "4.4.4.4.4.4.4..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["................", "..............6."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "...........4.4.."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["..5....5..5..5..", "..5....5..5....."]
+
+[[pattern]]
+id = "snare-rush"
+name = "Snare rush"
+kind = "fill"
+why = "The last bar turns into a roll of snares and toms that rises in level, the way an electro track announces its next section."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.....8...9.....", "9.....8........."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8...4.5.6789"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5353535353535353", "53535353........"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", ".........5.6.7.."]

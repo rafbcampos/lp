@@ -1,0 +1,12 @@
+{
+  "name": "Metallic Fold",
+  "module": "lp.distortion",
+  "version": 3,
+  "about": "Deep wavefolding that turns plain tones into ringing, clangy metal. For plucks, bells and leads that should not sound like any instrument.",
+  "wet": 1,
+  "source": {
+    "type": 0.333333,
+    "amount": 0.8,
+    "tone": 0.85
+  }
+}

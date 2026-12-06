@@ -1,0 +1,141 @@
+genre = "uk-garage"
+name = "UK garage"
+tempo_range_cbpm = [12800, 13600]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 60 }
+
+[[pattern]]
+id = "two-step"
+name = "Two-step"
+kind = "basic"
+why = "The kick leaves beats two, three and four alone and lands late in the bar instead. With the floor pulled out, the shuffling hats have to carry the pulse."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........8.....", "9.....5...8....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8..3"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["..5..35...5..35.", "..5..35...5..354"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["......5.......5.", "......5.......5."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["...3...5.3....4.", "...3...5.3..3.4."]
+
+[[pattern]]
+id = "skippy"
+name = "Skippy"
+kind = "basic"
+why = "Hats play in broken pairs with a rest where you expect the third. The swing pushes each pair late, which is the skip in the step."
+[[pattern.lane]]
+role = "kick"
+bars = ["9......6..8.....", "9......6..8....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.35.53.5.35.53.", "5.35.53.5.35.5.5"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["..3...4...3...4.", "..3...4...3..34."]
+
+[[pattern]]
+id = "four-floor"
+name = "Four to the floor"
+kind = "groove"
+why = "The older garage beat: a kick on every beat under the same shuffled top. Steadier, warmer, and a strong contrast when the two-step comes back."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...8...9...8...", "9...8...9...8..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["3.53..533.53..53", "3.53..533.53..53"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..6...6...6...6.", "..6...6...6...6."]
+[[pattern.lane]]
+role = "percussion"
+bars = [".......4.4......", ".......4.4.3...."]
+
+[[pattern]]
+id = "ghost-steps"
+name = "Ghost steps"
+kind = "variation"
+why = "Soft snares tumble out after the backbeats. They blur the line between hit and hat, so the beat seems to trip and recover."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........8.....", "9.5.......8....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8..2.3..8...", "....8..2.3..8.24"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["..5..35...5..35.", "..5..35...5..35."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["......5.........", "......5.......5."]
+
+[[pattern]]
+id = "rim-talk"
+name = "Rim talk"
+kind = "variation"
+why = "The rim speaks in the gaps the kick leaves. Two sounds that never land together read as a conversation."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........8.....", "9......5..8....."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.3.5.3.5.3.5.3.", "5.3.5.3.5.3.5.3."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["...5..4.5....5..", "...5..4..5..4.5."]
+
+[[pattern]]
+id = "heavy-half"
+name = "Heavy half"
+kind = "groove"
+why = "The main snare falls once, on three. The bar suddenly feels twice as long and half as fast while the hats keep their speed, and the bass gets the space."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.....7.........", "9..........6..5."]
+[[pattern.lane]]
+role = "snare"
+bars = ["........9.......", "........9......3"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["..5..35...5..35.", "..5..35...5..354"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["...3........4...", "...3..4.....4..."]
+
+[[pattern]]
+id = "stutter-out"
+name = "Stutter out"
+kind = "fill"
+why = "The last beat breaks into quickening snares while the kick stays away. A fill is a promise: the next downbeat keeps it."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........8.....", "9..............."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.....4.5678"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["..5..35...5..35.", "..5..35........."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["......5.......5.", "......5........."]

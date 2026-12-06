@@ -1,0 +1,14 @@
+{
+  "name": "Frozen Drone Bed",
+  "module": "lp.space",
+  "version": 1,
+  "about": "A gritty, wandering wash that almost holds still. It turns a few notes into a continuous bed under a track.",
+  "wet": 0.78,
+  "source": {
+    "size": 0.5,
+    "sustain": 0.4,
+    "drift": 0.75,
+    "tone": 0.4,
+    "lofi": 0.5
+  }
+}

@@ -1,0 +1,77 @@
+genre = "samba"
+name = "Samba"
+tempo_range_cbpm = [9000, 10500]
+meter = { numerator = 2, denominator = 4, grouping = [1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "batucada"
+name = "Batucada"
+kind = "basic"
+why = "Samba is felt in two. The big surdo answers on the second beat of every bar, the way it does in a samba school, while the shaker runs every sixteenth with the accent on the last. The third and fourth sixteenths of each beat come a little early: that unevenness, not swing, is the samba feel."
+[[pattern.lane]]
+role = "kick"
+bars = ["6...9...", "6...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["3.3.3.33", ".3.3.3.3"]
+nudge = [0, 0, -16, -32]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........", "........"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["7.7..7.7", "..7.7..."]
+nudge = [0, 0, -16, -32]
+[[pattern.lane]]
+role = "percussion"
+bars = ["32453245", "32453245"]
+nudge = [0, 0, -16, -32]
+
+[[pattern]]
+id = "partido-alto"
+name = "Partido alto"
+kind = "groove"
+why = "The rim plays the partido alto, a phrase of four short bars full of off-beat hits, over a light surdo on the second beat. The last two sixteenths of each beat come early and pull it forward: the swing of samba in a smaller, sitting-down form."
+[[pattern.lane]]
+role = "kick"
+bars = ["5...8...", "5...8...", "5...8...", "5...8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["3.2.3.2.", "3.2.3.2.", "3.2.3.2.", "3.2.3.2."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........", "........", "........", "........"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["..7..7.7", "....7.7.", "7..7..7.", "..7..7.."]
+nudge = [0, 0, -16, -32]
+[[pattern.lane]]
+role = "percussion"
+bars = ["23242324", "23242324", "23242324", "23242324"]
+nudge = [0, 0, -16, -32]
+
+[[pattern]]
+id = "chamada"
+name = "Chamada"
+kind = "fill"
+why = "A call on the snare and toms in the last bar, the kind the leader plays to bring the whole band in together on the next downbeat."
+[[pattern.lane]]
+role = "kick"
+bars = ["6...9...", "6...9...", "6...9...", "6......."]
+[[pattern.lane]]
+role = "snare"
+bars = ["3.3.3.33", ".3.3.3.3", "3.3.3.33", "8.8.8.88"]
+nudge = [0, 0, -16, -32]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........", "........", "........", "....7.7."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["7.7..7.7", "..7.7...", "7.7..7.7", "........"]
+nudge = [0, 0, -16, -32]
+[[pattern.lane]]
+role = "percussion"
+bars = ["32453245", "32453245", "32453245", "........"]
+nudge = [0, 0, -16, -32]

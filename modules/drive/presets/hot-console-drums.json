@@ -1,0 +1,12 @@
+{
+  "name": "Hot Console Drums",
+  "module": "lp.drive",
+  "version": 2,
+  "about": "A desk input driven hard on a kit: hits flatten and crack, and the room between them comes up.",
+  "wet": 1,
+  "source": {
+    "type": 1,
+    "drive": 0.85,
+    "tone": 0.9
+  }
+}

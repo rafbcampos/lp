@@ -1,0 +1,16 @@
+{
+  "name": "Wooden Box",
+  "module": "lp.resonator",
+  "version": 1,
+  "about": "A short, muffled body that gives a dry synth or a thin drum the knock of a small wooden box.",
+  "wet": 0.4,
+  "source": {
+    "model": 0,
+    "note": 0.3958,
+    "structure": 0.1,
+    "brightness": 0.35,
+    "damping": 0.15,
+    "position": 0.4,
+    "width": 0.4
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "name": "Noise Riser",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "texture",
+  "about": "Wind and a low drone rise as a resonant band climbs over four seconds. For build-ups and transitions.",
+  "source": {
+    "shape": 0.0,
+    "balance": 0.0,
+    "detune": 0.0,
+    "noise": 1.0,
+    "spread": 0.9,
+    "drift": 0.3
+  },
+  "shell": {
+    "filter_mode": 0.6667,
+    "cutoff": 0.392,
+    "resonance": 0.5,
+    "key_track": 0.0,
+    "drive": 0.0,
+    "attack": 0.8586,
+    "decay": 0.767,
+    "sustain": 1.0,
+    "release": 0.7504,
+    "velocity": 0.7,
+    "glide": 0.0,
+    "voice_mode": 0.0,
+    "level": 1.0
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.9738,
+        "decay": 0.767,
+        "sustain": 1.0,
+        "release": 0.7504,
+        "amount": 0.725
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "shell": "resonance"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.268,
+        "sync": 0.0,
+        "amount": 0.55
+      }
+    }
+  ]
+}

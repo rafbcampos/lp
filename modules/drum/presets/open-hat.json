@@ -1,0 +1,23 @@
+{
+  "name": "Open Hat",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "open_hat",
+  "source": {
+    "model": 0.714286,
+    "tune": 0.5,
+    "decay": 0.5,
+    "tone": 0.55,
+    "snap": 0.3,
+    "pitch_drop": 0.0,
+    "grit": 0.2,
+    "drive": 0.0
+  },
+  "shell": {
+    "level": 0.765
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "tone"}, "params": {"attack": 0.0, "decay": 0.7, "sustain": 0.0, "release": 0.7, "amount": 0.6}},
+    {"kind": "lfo", "target": {"source": "decay"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.525}}
+  ]
+}

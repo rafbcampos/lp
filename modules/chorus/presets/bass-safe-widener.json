@@ -1,0 +1,13 @@
+{
+  "name": "Bass-Safe Widener",
+  "module": "lp.chorus",
+  "version": 2,
+  "about": "A light chorus that widens a part while its lows stay in the middle, so a bass or a kick-heavy loop gains space without going weak in mono.",
+  "wet": 0.3,
+  "source": {
+    "mode": 0,
+    "amount": 0.2,
+    "speed": 0.5,
+    "tone": 0.5
+  }
+}

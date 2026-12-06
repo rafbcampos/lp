@@ -1,0 +1,23 @@
+{
+  "name": "Punchy Kick",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "kick",
+  "source": {
+    "model": 0.0,
+    "tune": 0.527778,
+    "decay": 0.42,
+    "tone": 0.55,
+    "snap": 0.75,
+    "pitch_drop": 0.25,
+    "grit": 0.0,
+    "drive": 0.25
+  },
+  "shell": {
+    "level": 0.7683
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "drive"}, "params": {"attack": 0.0, "decay": 0.5, "sustain": 0.0, "release": 0.5, "amount": 0.65}},
+    {"kind": "lfo", "target": {"source": "snap"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.52}}
+  ]
+}

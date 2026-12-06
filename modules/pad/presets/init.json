@@ -1,0 +1,19 @@
+{
+  "name": "Init",
+  "module": "lp.pad",
+  "version": 1,
+  "purpose": "pad",
+  "source": {},
+  "shell": {
+    "cutoff": 0.9261,
+    "attack": 0.4593,
+    "decay": 0.6931,
+    "sustain": 0.8,
+    "release": 0.6299,
+    "level": 0.8334
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"shell": "cutoff"}, "params": {"attack": 0.4593, "decay": 0.7347, "sustain": 0.5, "release": 0.6299, "amount": 0.54}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.268, "sync": 0.0, "amount": 0.52}}
+  ]
+}

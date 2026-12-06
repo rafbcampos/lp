@@ -1,0 +1,59 @@
+{
+  "name": "Warm Slow Pad",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "pad",
+  "about": "Detuned saws behind a dark ladder that opens as the chord swells in. For slow, warm chords under everything.",
+  "source": {
+    "shape": 0.3333,
+    "shape_b": 0.5,
+    "detune": 0.4,
+    "balance": 0.5,
+    "unison": 0.5,
+    "thickness": 0.22,
+    "spread": 0.75,
+    "drift": 0.3
+  },
+  "shell": {
+    "filter_mode": 1.0,
+    "cutoff": 0.5147,
+    "resonance": 0.15,
+    "key_track": 0.3,
+    "drive": 0.1,
+    "attack": 0.8324,
+    "decay": 0.8257,
+    "sustain": 0.9,
+    "release": 0.8176,
+    "velocity": 0.7,
+    "glide": 0.0,
+    "voice_mode": 0.0,
+    "level": 0.8117
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.8586,
+        "decay": 0.8674,
+        "sustain": 0.6,
+        "release": 0.7883,
+        "amount": 0.61
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.1643,
+        "sync": 0.0,
+        "amount": 0.53
+      }
+    }
+  ]
+}

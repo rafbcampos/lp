@@ -1,0 +1,60 @@
+genre = "reggaeton"
+name = "Reggaeton"
+tempo_range_cbpm = [8800, 10000]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "dembow"
+name = "Dembow"
+kind = "basic"
+why = "A kick on every beat and a snare on the last sixteenth of beat one and the 'and' of two: boom, ch-boom, chick. That stutter, repeated, is the dembow every reggaeton song is built on."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["...8..8....8..8."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.4.4.4.4.4.4.4."]
+
+[[pattern]]
+id = "perreo"
+name = "Perreo"
+kind = "groove"
+why = "The dembow with a clap doubling the snare and a rim filling the gaps. Heavier and busier, it is the version made for the dance floor."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["...8..8....8..8.", "...8..8....8..8."]
+[[pattern.lane]]
+role = "clap"
+bars = ["...6..6....6..6.", "...6..6....6..6."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.4.4.4.4.4.4.4.", "4.4.4.4.4.4.4444"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = [".5...5...5...5..", ".5...5...5...5.."]
+
+[[pattern]]
+id = "drop-out"
+name = "Drop out"
+kind = "variation"
+why = "In the second bar the kick drops away and only the snare stutter is left, so when the kick returns the whole loop lands again. A simple way to build tension in a dembow."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9..............."]
+[[pattern.lane]]
+role = "snare"
+bars = ["...8..8....8..8.", "...8..8....8..88"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.4.4.4.4.4.4.4.", "4.4.4.4.4.4.4.4."]

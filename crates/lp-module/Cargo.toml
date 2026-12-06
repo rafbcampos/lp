@@ -1,0 +1,13 @@
+[package]
+name = "lp-module"
+description = "Module API: the traits, descriptors and ids every synth engine and audio effect is written against."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dev-dependencies]
+proptest = { workspace = true }
+
+[lints]
+workspace = true

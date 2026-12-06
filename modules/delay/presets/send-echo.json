@@ -1,0 +1,14 @@
+{
+  "name": "Send Echo",
+  "module": "lp.delay",
+  "version": 2,
+  "about": "For a send bus: fully wet dotted-eighth echoes bouncing side to side, so each part's send knob decides how much it echoes.",
+  "wet": 1,
+  "source": {
+    "time": 0.7,
+    "feedback": 0.45,
+    "tone": 0.5,
+    "wobble": 0.2,
+    "ping_pong": 1
+  }
+}

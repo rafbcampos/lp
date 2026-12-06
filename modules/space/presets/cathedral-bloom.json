@@ -1,0 +1,13 @@
+{
+  "name": "Cathedral Bloom",
+  "module": "lp.space",
+  "version": 1,
+  "about": "A vast, bright stone space that blooms slowly behind chords and single notes and rings for a long time after.",
+  "wet": 0.65,
+  "source": {
+    "size": 0.9,
+    "sustain": 0.45,
+    "drift": 0.55,
+    "tone": 0.9
+  }
+}

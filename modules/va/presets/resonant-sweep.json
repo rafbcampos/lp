@@ -1,0 +1,59 @@
+{
+  "name": "Resonant Sweep",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "texture",
+  "about": "A singing ladder filter sweeps slowly over a detuned drone. A texture for intros and breakdowns: hold one note.",
+  "source": {
+    "shape": 0.3333,
+    "shape_b": 0.8,
+    "detune": 0.3,
+    "balance": 0.5,
+    "unison": 0.25,
+    "thickness": 0.15,
+    "spread": 0.7,
+    "drift": 0.4
+  },
+  "shell": {
+    "filter_mode": 1.0,
+    "cutoff": 0.4924,
+    "resonance": 0.82,
+    "key_track": 0.0,
+    "drive": 0.3,
+    "attack": 0.7297,
+    "decay": 0.767,
+    "sustain": 1.0,
+    "release": 0.7883,
+    "velocity": 0.7,
+    "glide": 0.0,
+    "voice_mode": 0.0,
+    "level": 0.77
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.1037,
+        "sync": 0.1429,
+        "amount": 0.64
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "balance"
+      },
+      "params": {
+        "attack": 0.8924,
+        "decay": 0.9261,
+        "sustain": 0.5,
+        "release": 0.7883,
+        "amount": 0.65
+      }
+    }
+  ]
+}

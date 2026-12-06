@@ -1,0 +1,12 @@
+{
+  "name": "Folded Bass Growl",
+  "module": "lp.distortion",
+  "version": 3,
+  "about": "A gentle wavefold for a bass: the low note stays, and a bright, vocal edge comes and goes with how hard each note is played.",
+  "wet": 1,
+  "source": {
+    "type": 0.333333,
+    "amount": 0.25,
+    "tone": 0.55
+  }
+}

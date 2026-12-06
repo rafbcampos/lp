@@ -1,0 +1,25 @@
+{
+  "name": "Screaming Lead",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "lead",
+  "about": "Lead. Resonance at the top and a long sweep make the filter whistle on every note; long slides make it sing.",
+  "source": {
+    "cutoff": 0.6172,
+    "resonance": 1.0,
+    "env_mod": 0.7,
+    "decay": 0.7782,
+    "accent": 0.8,
+    "waveform": 0.0,
+    "slide": 0.5981
+  },
+  "shell": {
+    "level": 0.7633,
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.4, "amount": 0.5}},
+    {"kind": "lfo", "target": {"source": "cutoff"}, "params": {"shape": 0.0, "rate": 0.35, "sync": 0.0, "amount": 0.56}}
+  ]
+}

@@ -1,0 +1,700 @@
+{
+  "schema_version": 7,
+  "project": {
+    "meta": {
+      "name": "Fixture"
+    },
+    "tempo_cbpm": 12400,
+    "key": {
+      "tonic": "a",
+      "scale": "natural_minor"
+    },
+    "seed": 7,
+    "tracks": [
+      {
+        "name": "Drums",
+        "kind": {
+          "type": "kit",
+          "rows": [
+            {
+              "name": "Kick",
+              "instrument": 0,
+              "level": 0.9,
+              "pan": 0.5,
+              "sends": [
+                0.0,
+                0.1
+              ],
+              "choke_group": null
+            },
+            {
+              "name": "Hat",
+              "instrument": 0,
+              "level": 0.8,
+              "pan": 0.55,
+              "sends": [
+                0.2,
+                0.0
+              ],
+              "choke_group": 1
+            }
+          ]
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "Bass",
+        "kind": {
+          "type": "melodic",
+          "instrument": 1,
+          "line": "bass"
+        },
+        "arp": {
+          "mode": "up_down",
+          "rate": "sixteenth"
+        },
+        "inserts": [
+          {
+            "module": {
+              "module": "future.effect",
+              "version": 9,
+              "params": {
+                "40": 0.25
+              }
+            },
+            "bypass": true,
+            "wet": 0.35,
+            "sidechain": 0
+          }
+        ],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "Chords",
+        "kind": {
+          "type": "chords",
+          "instrument": 1,
+          "part": {
+            "rhythm": "held",
+            "spread": "close",
+            "low": 53,
+            "high": 77
+          }
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.9,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      }
+    ],
+    "instruments": [
+      {
+        "name": "lp.drum",
+        "source": {
+          "module": "lp.drum",
+          "version": 1,
+          "params": {
+            "0": 0.3,
+            "12": 1.0
+          }
+        },
+        "shell": {
+          "1": 0.7
+        },
+        "slots": [
+          {
+            "kind": "envelope",
+            "target": {
+              "type": "shell",
+              "param": 1
+            },
+            "params": {
+              "1": 0.4,
+              "4": 0.9
+            }
+          },
+          null,
+          {
+            "kind": "lfo",
+            "target": {
+              "type": "slot",
+              "slot": 0,
+              "param": 4
+            },
+            "params": {}
+          },
+          null
+        ],
+        "sample": null
+      },
+      {
+        "name": "future.synth",
+        "source": {
+          "module": "future.synth",
+          "version": 1,
+          "params": {
+            "0": 0.3,
+            "12": 1.0
+          }
+        },
+        "shell": {
+          "1": 0.7
+        },
+        "slots": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sample": null
+      },
+      {
+        "name": "lp.sampler",
+        "source": {
+          "module": "lp.sampler",
+          "version": 1,
+          "params": {
+            "0": 0.3,
+            "12": 1.0
+          }
+        },
+        "shell": {
+          "1": 0.7
+        },
+        "slots": [
+          null,
+          null,
+          null,
+          null
+        ],
+        "sample": {
+          "sample": 1,
+          "mode": {
+            "type": "sliced"
+          },
+          "slices": [
+            0,
+            12000,
+            30000
+          ]
+        }
+      }
+    ],
+    "clips": [
+      {
+        "step": "sixteenth",
+        "length": null,
+        "lanes": [
+          {
+            "0": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 100,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "8": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 100,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          },
+          {
+            "4": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 100,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          }
+        ]
+      },
+      {
+        "step": "eighth_triplet",
+        "length": 5,
+        "lanes": [
+          {
+            "3": {
+              "notes": [
+                {
+                  "pitch": 33,
+                  "velocity": 100,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 45,
+                  "velocity": 100,
+                  "gate_ticks": 240,
+                  "offset_ticks": -100
+                }
+              ],
+              "instrument": 0,
+              "probability": 75,
+              "condition": {
+                "type": "nth",
+                "play": 1,
+                "of": 4
+              },
+              "locks": [
+                {
+                  "target": {
+                    "type": "shell"
+                  },
+                  "param": 1,
+                  "value": 0.4,
+                  "mode": "absolute",
+                  "ramp": true,
+                  "random": 0.1
+                },
+                {
+                  "target": {
+                    "type": "bus_insert",
+                    "bus": 1,
+                    "slot": 0
+                  },
+                  "param": 2,
+                  "value": -0.2,
+                  "mode": "relative",
+                  "ramp": false,
+                  "random": 0.0
+                }
+              ],
+              "commands": [
+                {
+                  "type": "glide",
+                  "time": 0.5
+                },
+                {
+                  "type": "retrig",
+                  "count": 3,
+                  "velocity_ramp": -0.5
+                },
+                {
+                  "type": "arp",
+                  "mode": "up",
+                  "rate": "sixteenth_triplet"
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "name": "A",
+        "meter": {
+          "numerator": 4,
+          "denominator": 4,
+          "grouping": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "bars": 2,
+        "swing": {
+          "interval": "sixteenth",
+          "delay_ticks": 30
+        },
+        "key": {
+          "tonic": "fs",
+          "scale": "dorian"
+        },
+        "chords": [
+          {
+            "step": 0,
+            "root": "a",
+            "quality": "minor9",
+            "bass": "e"
+          }
+        ],
+        "clips": [
+          0,
+          1,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "song": [
+      {
+        "pattern": 0,
+        "repeats": 4,
+        "muted_tracks": 2,
+        "transpose": -2,
+        "fill": true
+      }
+    ],
+    "buses": [
+      {
+        "inserts": [],
+        "eq": {
+          "params": {
+            "1": 0.6
+          }
+        }
+      },
+      {
+        "inserts": [],
+        "eq": {
+          "params": {}
+        }
+      }
+    ],
+    "master": {
+      "inserts": [],
+      "eq": {
+        "params": {
+          "1": 0.6
+        }
+      }
+    },
+    "samples": [
+      null,
+      {
+        "name": "Break",
+        "hash": "1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e1e",
+        "frames": 48000,
+        "channels": 2,
+        "peaks": [
+          -3,
+          4,
+          -100,
+          90
+        ],
+        "onsets": [
+          {
+            "frame": 12000,
+            "strength": 0.5
+          }
+        ]
+      }
+    ]
+  }
+}

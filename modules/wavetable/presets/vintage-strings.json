@@ -1,0 +1,50 @@
+{
+  "name": "Vintage Strings",
+  "module": "lp.wavetable",
+  "version": 2,
+  "purpose": "pad",
+  "about": "A warm string section taken from an old digital synth, slowly breathing.",
+  "source": {
+    "bank": 0.6667,
+    "row": 0.4286,
+    "position": 0.4,
+    "width": 1.0
+  },
+  "shell": {
+    "cutoff": 0.8674,
+    "resonance": 0.0,
+    "key_track": 0.2,
+    "attack": 0.7035,
+    "decay": 0.8674,
+    "sustain": 0.85,
+    "release": 0.7504,
+    "level": 0.7408
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "position"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.2074,
+        "sync": 0.0,
+        "amount": 0.56
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.7035,
+        "decay": 0.8257,
+        "sustain": 0.7,
+        "release": 0.7504,
+        "amount": 0.55
+      }
+    }
+  ]
+}

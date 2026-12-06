@@ -1,0 +1,53 @@
+{
+  "name": "Lo-fi Step Lead",
+  "module": "lp.wavetable",
+  "version": 2,
+  "purpose": "lead",
+  "about": "A crunchy, chiptune-like lead that hops between waves in time with the beat.",
+  "source": {
+    "bank": 1.0,
+    "row": 0.5714,
+    "position": 0.4,
+    "steps": 1.0,
+    "lofi": 0.7
+  },
+  "shell": {
+    "cutoff": 0.848,
+    "resonance": 0.0,
+    "key_track": 0.3,
+    "attack": 0.0814,
+    "decay": 0.6931,
+    "sustain": 0.8,
+    "release": 0.4853,
+    "level": 0.7608,
+    "voice_mode": 1.0,
+    "glide": 0.05
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "position"
+      },
+      "params": {
+        "shape": 0.75,
+        "rate": 0.4482,
+        "sync": 0.7143,
+        "amount": 0.625
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.5927,
+        "sustain": 0.6,
+        "release": 0.4853,
+        "amount": 0.55
+      }
+    }
+  ]
+}

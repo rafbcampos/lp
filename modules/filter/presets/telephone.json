@@ -1,0 +1,14 @@
+{
+  "name": "Telephone",
+  "module": "lp.filter",
+  "version": 2,
+  "about": "A narrow band in the middle, like a voice down a phone line. For intros, breakdowns and a vocal-like lead.",
+  "wet": 1.0,
+  "source": {
+    "type": 0.5,
+    "cutoff": 0.615,
+    "resonance": 0.35,
+    "drive": 0.25,
+    "slope": 1.0
+  }
+}

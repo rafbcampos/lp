@@ -1,0 +1,41 @@
+[root_and_fifth]
+name = "Root and fifth"
+plain = "The bass plays each chord's root, the note it is named after, then its fifth, the note that supports it best."
+
+[root_and_fifth.reasons]
+bass_root_fifth = "Each chord gets its root on the downbeat and its fifth later, starting with {first}, where the fifth is {note}. Solid and simple."
+
+[octaves]
+name = "Octaves"
+plain = "The bass jumps between a note and the same note an octave up: a bouncing disco and house sound."
+
+[octaves.reasons]
+bass_octaves = "The bass bounces between a low and a high {note} under {first}, and does the same on each chord. It drives without crowding the harmony."
+
+[walking_bass]
+name = "Walking bass"
+plain = "A note on every beat, moving through the chord and stepping into the next one."
+
+[walking_bass.reasons]
+bass_walking = "A note on every beat, starting on {first}. On the last beat before a change, {note} steps into {chord}, so the bass walks from chord to chord."
+
+[off_beat_bass]
+name = "Off-beat bass"
+plain = "The bass plays between the beats and leaves the beat to the kick."
+
+[off_beat_bass.reasons]
+bass_off_beat = "{note} on the off-beats under {first}: the bass answers the kick instead of doubling it, so the groove bounces."
+
+[kick_lock]
+name = "Locked to your rhythm"
+plain = "The bass plays exactly when your drums hit."
+
+[kick_lock.reasons]
+bass_kick_lock = "The bass plays {note} under {first} exactly where your rhythm hits, so bass and drums punch as one."
+
+[approach_notes]
+name = "Approach notes"
+plain = "The bass holds the root, then slips in a note just before each change that leads into the next chord."
+
+[approach_notes.reasons]
+bass_approach = "The bass holds each root from {first} on, then {note} leans into {chord} just before it arrives, so you hear the change coming."

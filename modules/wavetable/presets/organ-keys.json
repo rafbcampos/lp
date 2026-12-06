@@ -1,0 +1,49 @@
+{
+  "name": "Organ Keys",
+  "module": "lp.wavetable",
+  "version": 2,
+  "purpose": "keys",
+  "about": "A drawbar organ with a gentle spin. Chords that hold steady and fill the middle.",
+  "source": {
+    "bank": 0.0,
+    "row": 0.8572,
+    "position": 0.4,
+    "width": 0.4
+  },
+  "shell": {
+    "cutoff": 0.9261,
+    "resonance": 0.0,
+    "key_track": 0.2,
+    "attack": 0.189,
+    "decay": 0.534,
+    "sustain": 1.0,
+    "release": 0.4181,
+    "level": 0.74
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "position"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.7162,
+        "sync": 0.0,
+        "amount": 0.515
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "width"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.4148,
+        "sync": 0.0,
+        "amount": 0.65
+      }
+    }
+  ]
+}

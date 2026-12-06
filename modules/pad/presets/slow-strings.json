@@ -1,0 +1,25 @@
+{
+  "name": "Slow Strings",
+  "module": "lp.pad",
+  "version": 1,
+  "purpose": "pad",
+  "about": "Pad: strings that swell in over a second and a half and linger after you let go.",
+  "source": {
+    "stops": 0.12,
+    "brightness": 0.55,
+    "ensemble": 0.9,
+    "motion": 0.5
+  },
+  "shell": {
+    "cutoff": 0.9261,
+    "attack": 0.8586,
+    "decay": 0.8674,
+    "sustain": 0.9,
+    "release": 0.8416,
+    "level": 0.8233
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "brightness"}, "params": {"attack": 0.88, "decay": 0.8674, "sustain": 0.8, "release": 0.8416, "amount": 0.55}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.131, "sync": 0.0, "amount": 0.525}}
+  ]
+}

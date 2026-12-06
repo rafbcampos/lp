@@ -1,0 +1,51 @@
+{
+  "name": "Growl Bass",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "bass",
+  "about": "A snarling bass that opens and closes on the beat. For dubstep wobbles and dark techno.",
+  "source": {
+    "ratio": 0.1818,
+    "amount": 0.45,
+    "sub": 0.6,
+    "feedback": 0.45
+  },
+  "shell": {
+    "cutoff": 0.6667,
+    "resonance": 0.1,
+    "key_track": 0.3,
+    "attack": 0.0814,
+    "decay": 0.6931,
+    "sustain": 0.8,
+    "release": 0.3941,
+    "level": 0.7584,
+    "voice_mode": 0.5
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.5518,
+        "sync": 0.8571,
+        "amount": 0.65
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.5663,
+        "sustain": 0.3,
+        "release": 0.3941,
+        "amount": 0.575
+      }
+    }
+  ]
+}

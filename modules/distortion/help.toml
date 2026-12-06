@@ -1,0 +1,24 @@
+[module]
+what = "Rough distortion: an overdrive that clips, a folder that bends the wave back on itself, or a crusher that lowers the sample rate or the steps of loudness."
+listen = "More Amount means more grit and new overtones. Fold turns metallic and vocal, Rate adds a digital whine, Bits a grainy, stepped edge."
+when = "Bass growl, dirty drums and lo-fi textures. Use Tone to tame harsh highs and Output to keep the level in check."
+
+[type]
+what = "How the sound is broken: an overdriven amplifier, a folder that bends loud peaks back, a lower sample rate, or fewer steps of loudness."
+listen = "Overdrive growls, then screams like a guitar amp. Fold turns a plain tone bright, metallic and vocal. Rate adds whistling tones that do not belong to the note. Bits makes it grainy and buzzy without touching its pitch."
+when = "Overdrive for leads, bass and drums that need aggression. Fold for basses and plucks that should come alive. Rate for lo-fi drums and textures. Bits for video-game leads and gritty drums."
+
+[amount]
+what = "How strongly the sound is broken. The level is matched for you, so the knob changes the character more than the loudness."
+listen = "Overdrive goes from warmth to a scream, Fold from a richer tone to metal or a voice, Rate from a faint shimmer to a muffled whistle, Bits from a fine grain to coarse, buzzing steps."
+when = "Start low and turn up until the part cuts through; much more than that and the note gets lost in the noise."
+
+[tone]
+what = "Cuts the highs after the distortion, to tame fizz."
+listen = "Turning it down removes the hiss and sizzle first, then the bite, until only a dark growl is left."
+when = "Lower it until the distortion sits with the other parts instead of on top of them. Keep it higher for a sound that must cut."
+
+[output]
+what = "The loudness coming out of the effect."
+listen = "With the amount already level-matched, small changes here match the bypassed sound or push the part forward."
+when = "Set it last, so the distorted part is as loud as it should be in the mix. For parallel use, keep it at 0 dB and blend with the wet control instead."

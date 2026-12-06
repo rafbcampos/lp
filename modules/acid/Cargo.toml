@@ -1,0 +1,17 @@
+[package]
+name = "lp-mod-acid"
+description = "Acid bass synthesis engine: one oscillator, one filter, accent and slide."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[dependencies]
+lp-module = { workspace = true }
+lp-dsp = { workspace = true }
+
+[dev-dependencies]
+assert_no_alloc = { workspace = true }
+
+[lints]
+workspace = true

@@ -1,0 +1,14 @@
+[eq_frequency]
+what = "Where in the spectrum this band acts."
+listen = "Boost the band, sweep the frequency, and stop where the sound is ugliest or most itself."
+when = "To find the spot before deciding to cut or boost it."
+
+[eq_gain]
+what = "How much this band adds or takes away."
+listen = "Around 200 Hz is mud, around 3 kHz is presence, above 10 kHz is air."
+when = "Cut to make room for another part, boost gently to bring one out."
+
+[eq_width]
+what = "How wide a range of frequencies the band touches."
+listen = "Low values change the whole character. High values pick out a single tone."
+when = "Wide for boosts, narrow for removing one ringing note."

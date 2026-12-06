@@ -1,0 +1,21 @@
+{
+  "name": "Marimba",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "Melody and basslines: a wooden bar under a soft mallet, quick and hollow.",
+  "source": {
+    "model": 1.0,
+    "material": 0.18,
+    "brightness": 0.45,
+    "decay": 0.38
+  },
+  "shell": {
+    "cutoff": 0.848,
+    "level": 0.6917
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "brightness"}, "params": {"attack": 0.0, "decay": 0.4337, "sustain": 0.0, "release": 0.3941, "amount": 0.575}},
+    {"kind": "lfo", "target": {"source": "position"}, "params": {"shape": 0.25, "rate": 0.0703, "sync": 0.0, "amount": 0.52}}
+  ]
+}

@@ -1,0 +1,8 @@
+{
+  "name": "Init",
+  "module": "lp.delay",
+  "version": 2,
+  "about": "A dotted-eighth tape echo that bounces between the sides and softens with every repeat.",
+  "wet": 0.3,
+  "source": {}
+}

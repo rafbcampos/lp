@@ -1,0 +1,49 @@
+{
+  "name": "Wooden Mallet",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "A marimba-like knock: a bright click that dies into a soft wooden tone.",
+  "source": {
+    "ratio": 0.7727,
+    "amount": 0.18,
+    "touch": 0.7
+  },
+  "shell": {
+    "cutoff": 0.9484,
+    "resonance": 0.0,
+    "key_track": 0.0,
+    "attack": 0.0,
+    "decay": 0.7154,
+    "sustain": 0.0,
+    "release": 0.6059,
+    "level": 0.8267
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.382,
+        "sustain": 0.0,
+        "release": 0.3029,
+        "amount": 0.725
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "width"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.3445,
+        "sync": 0.0,
+        "amount": 0.6
+      }
+    }
+  ]
+}

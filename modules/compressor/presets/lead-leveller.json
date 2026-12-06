@@ -1,0 +1,17 @@
+{
+  "name": "Lead Leveller",
+  "module": "lp.compressor",
+  "version": 2,
+  "about": "For a vocal or a lead line: quiet notes come forward and loud ones are held back, so the melody stays in front.",
+  "wet": 1,
+  "source": {
+    "amount": 0.45,
+    "attack": 0.5659,
+    "release": 0.4076,
+    "ratio": 0.3667,
+    "character": 0,
+    "auto_release": 1,
+    "knee": 0.5,
+    "average": 0.6
+  }
+}

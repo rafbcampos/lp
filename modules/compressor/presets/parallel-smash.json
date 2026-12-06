@@ -1,0 +1,18 @@
+{
+  "name": "Parallel Smash",
+  "module": "lp.compressor",
+  "version": 2,
+  "about": "For drums, mixed in low: a crushed copy that adds weight and room under the clean hits. Keep the mix knob low.",
+  "wet": 0.3,
+  "source": {
+    "amount": 0.85,
+    "attack": 0.159,
+    "release": 0.323,
+    "ratio": 0.7686,
+    "character": 1,
+    "auto_release": 1,
+    "knee": 0,
+    "average": 0,
+    "makeup": 0.625
+  }
+}

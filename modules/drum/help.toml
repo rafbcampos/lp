@@ -1,0 +1,44 @@
+[module]
+what = "Drum sounds built by synthesis: kicks, snares, hats, claps and percussion, each from its own small model."
+listen = "Tune moves the pitch of the hit, Decay how long it rings, Tone and Snap how bright and sharp it starts. Small turns change the whole feel of a kit."
+when = "Electronic kits of any style. Shape each row of the kit editor, and keep the kick short when the bass is busy."
+
+[model]
+what = "Chooses what is being hit, and how it is built."
+listen = "Analog models ring like a struck circuit; synth models are tones and noise shaped by envelopes. Hats buzz, the clap is bursts of noise, percussion is a struck bar or bell."
+when = "Pick the role first, then the analog or synth flavour, then shape it with the four main knobs."
+
+[tune]
+what = "Raises or lowers the pitch of the drum in semitones."
+listen = "Kicks become toms as they rise; hats and claps get smaller or larger; percussion moves like a tuned bell."
+when = "Tune the kick to the key of the bass, and move hats until they clear the snare."
+
+[decay]
+what = "How long the hit takes to die away."
+listen = "Short hits leave room; long ones fill the bar and blur into the next hit. A long analog kick turns into a booming bass note."
+when = "Shorten it when a groove sounds crowded. Lengthen kicks at slow tempos."
+
+[tone]
+what = "Brightness of the body."
+listen = "Kicks gain a beater, the analog snare more ringing overtones, the synth snare a metallic edge, hats more sizzle, the clap more bite, percussion turns from wood to metal."
+when = "Raise it when the drum gets lost in the mix, lower it when it pokes out."
+
+[snap]
+what = "How hard the attack hits."
+listen = "Kicks punch harder and, near the top, start to distort; snares trade drum for wires; hats and the clap sharpen; percussion is struck with a harder stick."
+when = "More for a groove that must cut through, less for one that sits behind the music."
+
+[pitch_drop]
+what = "Starts the hit higher and lets it fall to its tuned pitch."
+listen = "A small drop is punch, a large one is a laser."
+when = "A few semitones on kicks and toms; a full octave for electro."
+
+[grit]
+what = "Adds the rough part of the hit on top of its tone. Each model has its own."
+listen = "The analog kick growls as its own swing pushes its pitch up; the synth kick's wave turns dirty; snares get more wires that rattle on longer; hats turn from metal to hiss; the clap turns to raw noise; percussion lets you hear the stick strike."
+when = "To roughen a clean drum or push it forward in a busy mix. Keep it low on deep kicks that must stay round, and on hats that should ring like metal."
+
+[drive]
+what = "Pushes the hit into soft distortion."
+listen = "Louder and denser, with the attack rounded off and the tail pulled up."
+when = "On kicks that need to be heard on small speakers. Go easy on hats."

@@ -1,0 +1,50 @@
+{
+  "name": "Digital Bell",
+  "module": "lp.wavetable",
+  "version": 2,
+  "purpose": "pluck",
+  "about": "A crisp, chiming bell: each strike starts on a high overtone and falls back to a pure tone.",
+  "source": {
+    "bank": 0.0,
+    "row": 0.0,
+    "position": 0.1,
+    "width": 0.5
+  },
+  "shell": {
+    "cutoff": 0.9677,
+    "resonance": 0.0,
+    "key_track": 0.0,
+    "attack": 0.0,
+    "decay": 0.9261,
+    "sustain": 0.0,
+    "release": 0.8176,
+    "level": 0.7625
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "position"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.6931,
+        "sustain": 0.0,
+        "release": 0.6059,
+        "amount": 0.8
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "width"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.268,
+        "sync": 0.0,
+        "amount": 0.6
+      }
+    }
+  ]
+}

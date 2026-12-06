@@ -1,0 +1,6 @@
+turn = "Drag or scroll to turn; Shift or a second finger for fine; double-click resets; Enter or a click on the value types one (1.2k, -6, 1/8)."
+tempo = "Drag or scroll to change; Shift for fine; tap in time to tap the tempo; Enter types one (128, 92.5)."
+follow = "Turns the page with the playhead while the music plays. Turning a page or touching a step holds your place; press Follow, turn to the lit page or press play to follow again."
+bar = "{count} bar"
+bars = "{count} bars"
+pattern = "{name} · {length} · {meter}"

@@ -1,0 +1,12 @@
+{
+  "name": "Init",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "kick",
+  "source": {},
+  "shell": {},
+  "slots": [
+    {"kind": "envelope", "target": {"source": "drive"}, "params": {"attack": 0.0, "decay": 0.5, "sustain": 0.0, "release": 0.5, "amount": 0.575}},
+    {"kind": "lfo", "target": {"source": "decay"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.53}}
+  ]
+}

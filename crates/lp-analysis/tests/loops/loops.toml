@@ -1,0 +1,36 @@
+# Drum loops for the onset tests. Every sound is this project's own: the drum
+# presets of modules/drum/presets were rendered with `lp-cli presets <dir>` at
+# commit 87f5aae, which plays each preset six times at velocities 127, 45, 90,
+# 20, 110 and 127. A hit was cut from such a render at its first sounding frame
+# (whatever came before it was below -100 dB), kept for at most half a second,
+# faded out over its last 5 ms and mixed into the loop so that its first frame
+# lands on the frame listed here. Hits played softer than velocity 100 are the
+# ghost notes: the snare ghosts were mixed at 0.35 of their level and the hat
+# ghosts at 0.6. The loud snares of ghost_notes were cut after 10 000 frames so
+# that the ghost notes after them are heard. Each loop was then scaled to a peak
+# of 0.9 and written as 48 kHz 16-bit mono.
+#
+# `frames` is the length of the loop, `hits` the frames where the loud hits
+# start and `ghosts` the frames where the ghost notes start. `sounds` names the
+# preset and velocity of every hit and ghost in frame order.
+
+[kick_hat_snare]
+file = "kick_hat_snare.wav"
+frames = 96000
+hits = [0, 12000, 24000, 36000, 48000, 60000, 72000, 84000]
+ghosts = []
+sounds = ["punchy-kick 127", "closed-hat 127", "tight-snare 127", "closed-hat 110", "punchy-kick 110", "closed-hat 127", "tight-snare 110", "closed-hat 110"]
+
+[kick_clap_rim]
+file = "kick_clap_rim.wav"
+frames = 117600
+hits = [2400, 24000, 31200, 52800, 74400, 88800, 103200]
+ghosts = []
+sounds = ["deep-house-kick 127", "rim 127", "hand-clap 127", "deep-house-kick 110", "deep-house-kick 127", "hand-clap 110", "rim 110"]
+
+[ghost_notes]
+file = "ghost_notes.wav"
+frames = 144000
+hits = [0, 24000, 60000, 72000, 96000, 120000]
+ghosts = [12000, 18000, 36000, 42000, 54000, 84000, 108000, 114000, 132000, 138000]
+sounds = ["punchy-kick 127", "closed-hat 45", "tight-snare 90", "backbeat-snare 127", "closed-hat 45", "tight-snare 90", "tight-snare 90", "punchy-kick 110", "backbeat-snare 127", "closed-hat 45", "punchy-kick 127", "closed-hat 45", "tight-snare 90", "backbeat-snare 110", "closed-hat 45", "tight-snare 90"]

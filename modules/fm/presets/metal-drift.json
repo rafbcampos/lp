@@ -1,0 +1,51 @@
+{
+  "name": "Metal Drift",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "texture",
+  "about": "A slow-moving cloud of metallic overtones. A texture to sit behind everything else.",
+  "source": {
+    "ratio": 0.5455,
+    "amount": 0.4,
+    "feedback": 0.2,
+    "chaos": 0.15,
+    "width": 1.0
+  },
+  "shell": {
+    "cutoff": 0.8844,
+    "resonance": 0.0,
+    "key_track": 0.0,
+    "attack": 0.811,
+    "decay": 0.9261,
+    "sustain": 0.85,
+    "release": 0.8176,
+    "level": 0.74
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.1643,
+        "sync": 0.0,
+        "amount": 0.61
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.8586,
+        "decay": 0.9261,
+        "sustain": 0.4,
+        "release": 0.8176,
+        "amount": 0.6
+      }
+    }
+  ]
+}

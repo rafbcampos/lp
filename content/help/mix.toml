@@ -1,0 +1,19 @@
+[mix_level]
+what = "The fader: how loud this is in the song."
+listen = "Turn it down until you miss it, then up a touch."
+when = "Always, and before any other fix. Most mixes are only levels."
+
+[mix_pan]
+what = "Moves the sound between the left and right speaker."
+listen = "Parts that fought in the middle become separate."
+when = "Keep kick and bass in the centre. Spread hats, percussion and chords around them."
+
+[mix_send_a]
+what = "How much of this goes to bus A."
+listen = "The part stays where it is and a copy appears in the bus's effect, at first a reverb."
+when = "Send several parts a little so they share one room. Leave the kick and bass dry."
+
+[mix_send_b]
+what = "How much of this goes to bus B."
+listen = "Echoes of the part, in time with the beat if the bus holds a delay."
+when = "On short sounds with gaps after them, where an echo has room to answer."

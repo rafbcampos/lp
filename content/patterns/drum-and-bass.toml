@@ -1,0 +1,63 @@
+genre = "drum-and-bass"
+name = "Drum and bass"
+tempo_range_cbpm = [17000, 17600]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "two-step"
+name = "Two-step"
+kind = "basic"
+why = "Kick on one and just after three, snare on two and four: the two-step that runs under most drum and bass. At this speed it rolls, and a bass line can sit at half the pace."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........8.....", "9.........8....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9.......9...", "....9.......9..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.4.5.4.5.4.5.4.", "5.4.5.4.5.4.5.4."]
+
+[[pattern]]
+id = "rolling"
+name = "Rolling"
+kind = "groove"
+why = "Ghost snares between the backbeats and a shuffling hat keep the beat rolling forward like a wheel. The second kick moves in the second bar, so the loop never feels stuck."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........8.....", "9.......8.....7."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....9..2..2.9..2", "....9..2....9.2."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5345534553455345", "5345534553455345"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..............5.", "......5........."]
+
+[[pattern]]
+id = "step-and-ride"
+name = "Step and ride"
+kind = "variation"
+why = "The kick drops to just the downbeat and the shaker takes over the motion. It is the lighter, liquid side of the style, made to sit under pads and soft vocals."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...............", "9.........7....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.4.4.4.4.4.4.4.", "4.4.4.4.4.4.4.4."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "...............5"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["3434343434343434", "3434343434343434"]

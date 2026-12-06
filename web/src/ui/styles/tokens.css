@@ -1,0 +1,130 @@
+
+@property --ground {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #f3ecdc;
+}
+@property --panel {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #f8f2e4;
+}
+@property --ink {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #4f4534;
+}
+@property --ink-soft {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #85785f;
+}
+@property --hair {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #b9ad93;
+}
+@property --on-ink {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #3b3326;
+}
+@property --sage {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #879a7c;
+}
+@property --terracotta {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #c8694d;
+}
+@property --ochre {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #e2a24a;
+}
+@property --slate {
+  syntax: '<color>';
+  inherits: true;
+  initial-value: #6f8f98;
+}
+
+:root {
+  color-scheme: light dark;
+
+  --ground: light-dark(#f3ecdc, #0b1315);
+  --panel: light-dark(#f8f2e4, #0f191b);
+  --ink: light-dark(#43392a, #dfe3d8);
+  --ink-soft: light-dark(#655a43, #a3b1ad);
+  --hair: light-dark(#b9ad93, #3d4d50);
+  --on-ink: light-dark(#1c160d, #0b1315);
+
+  --sage: light-dark(#879a7c, #9cc98b);
+  --terracotta: light-dark(#c8694d, #ea6a4c);
+  --ochre: light-dark(#e2a24a, #f2a53a);
+  --slate: light-dark(#6f8f98, #6db7d8);
+
+  --tile-tint: 24%;
+  --tile-edge: 62%;
+  --step-off-tint: 8%;
+  --step-off-edge: 34%;
+  --step-on-floor: 56%;
+  --step-on-edge: 48%;
+
+  --needle: light-dark(#3b3326, var(--hue, #d6dacf));
+  --line: 1px;
+  --radius-panel: 10px;
+  --radius-tile: 8px;
+  --radius-chip: 5px;
+
+  --space-1: 4px;
+  --space-2: 8px;
+  --space-3: 14px;
+  --space-4: 20px;
+  --touch: 44px;
+
+  --font: 'IBM Plex Mono', 'BlexMono Nerd Font', 'JetBrains Mono', ui-monospace, 'SF Mono', 'Cascadia Mono',
+    'Adwaita Mono', 'Noto Sans Mono', 'DejaVu Sans Mono', 'Liberation Mono', monospace;
+  --weight: 300;
+  --text-small: 11px;
+  --text: 13px;
+  --text-large: 15px;
+  --tracking: 0.07em;
+
+  --font-prose: system-ui, -apple-system, 'Segoe UI', 'Inter', 'Cantarell', 'Noto Sans', 'Helvetica Neue', Arial, sans-serif;
+  --weight-prose: 400;
+  --text-prose: 14px;
+  --text-prose-small: 13px;
+  --line-prose: 1.45;
+  --measure: 68ch;
+}
+
+:root[data-theme='light'] {
+  color-scheme: light;
+}
+
+:root[data-theme='dark'] {
+  color-scheme: dark;
+}
+
+[data-hue] {
+  --hue-ink: light-dark(
+    color-mix(in srgb, var(--hue) 40%, var(--ink)),
+    color-mix(in srgb, var(--hue) 82%, var(--ink))
+  );
+  --needle: light-dark(#3b3326, var(--hue));
+}
+
+[data-hue='sage'] {
+  --hue: var(--sage);
+}
+[data-hue='terracotta'] {
+  --hue: var(--terracotta);
+}
+[data-hue='ochre'] {
+  --hue: var(--ochre);
+}
+[data-hue='slate'] {
+  --hue: var(--slate);
+}

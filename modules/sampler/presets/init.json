@@ -1,0 +1,12 @@
+{
+  "name": "Init",
+  "module": "lp.sampler",
+  "version": 1,
+  "purpose": "keys",
+  "source": {},
+  "shell": {
+    "attack": 0.0,
+    "sustain": 1.0
+  },
+  "slots": []
+}

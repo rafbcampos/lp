@@ -1,0 +1,26 @@
+{
+  "name": "Shaker",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "percussion",
+  "source": {
+    "model": 0.428571,
+    "tune": 0.680556,
+    "decay": 0.15,
+    "tone": 0.0,
+    "snap": 1.0,
+    "pitch_drop": 0.0,
+    "grit": 0.0,
+    "drive": 0.0
+  },
+  "shell": {
+    "filter_mode": 0.3333333333333333,
+    "cutoff": 0.74,
+    "resonance": 0.1,
+    "level": 0.71
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "tune"}, "params": {"attack": 0.0, "decay": 0.5, "sustain": 0.0, "release": 0.5, "amount": 0.53}},
+    {"kind": "lfo", "target": {"source": "decay"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.54}}
+  ]
+}

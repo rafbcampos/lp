@@ -1,0 +1,8 @@
+{
+  "name": "Init",
+  "module": "lp.reverb",
+  "version": 2,
+  "about": "A medium room with a soft two-second tail, for drums and synths alike.",
+  "wet": 0.3,
+  "source": {}
+}

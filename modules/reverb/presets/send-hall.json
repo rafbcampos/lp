@@ -1,0 +1,13 @@
+{
+  "name": "Send Hall",
+  "module": "lp.reverb",
+  "version": 2,
+  "about": "For a send bus: fully wet, so each part's send knob decides how much space it gets. A shared room glues the parts of a song together.",
+  "wet": 1,
+  "source": {
+    "size": 0.55,
+    "decay": 0.5,
+    "tone": 0.5,
+    "predelay": 0.08
+  }
+}

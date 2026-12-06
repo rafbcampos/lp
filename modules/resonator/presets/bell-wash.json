@@ -1,0 +1,16 @@
+{
+  "name": "Bell Wash",
+  "module": "lp.resonator",
+  "version": 1,
+  "about": "A bright, inharmonic metal plate that rings long, so hits turn into a wash of bells.",
+  "wet": 0.4,
+  "source": {
+    "model": 0,
+    "note": 0.5,
+    "structure": 0.7,
+    "brightness": 0.6,
+    "damping": 0.85,
+    "position": 0.5,
+    "width": 1
+  }
+}

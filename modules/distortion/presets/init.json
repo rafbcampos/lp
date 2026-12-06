@@ -1,0 +1,8 @@
+{
+  "name": "Init",
+  "module": "lp.distortion",
+  "version": 3,
+  "about": "A warm overdrive at its starting setting: enough grit to hear on anything, and a place to start turning from.",
+  "wet": 1,
+  "source": {}
+}

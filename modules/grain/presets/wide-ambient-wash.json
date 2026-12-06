@@ -1,0 +1,18 @@
+{
+  "name": "Wide Ambient Wash",
+  "module": "lp.grain",
+  "version": 1,
+  "about": "Dense, blurred grains spread wide and drowned in reverb: an ambient wash that turns any part into atmosphere.",
+  "wet": 0.5,
+  "source": {
+    "position": 0.4,
+    "size": 0.85,
+    "density": 0.95,
+    "texture": 0.95,
+    "pitch": 0.5,
+    "freeze": 0,
+    "spread": 1.0,
+    "feedback": 0.4,
+    "reverb": 0.85
+  }
+}

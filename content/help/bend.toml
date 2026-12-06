@@ -1,0 +1,9 @@
+[distance]
+what = "How far the pitch travels while the note sounds, in semitones, up or down."
+listen = "The note starts where it is written and ends that far away."
+when = "A drop at the end of a bass note, a rise into the next bar, a tom that falls."
+
+[curve]
+what = "Where in the note the movement happens: at once, evenly, or held back until the end."
+listen = "Low, and the note leaps then settles. High, and it holds its pitch and dives at the last moment."
+when = "Early for a pluck that lands off its pitch. Late for a fall that waits for the next beat."

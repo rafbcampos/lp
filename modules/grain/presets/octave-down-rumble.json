@@ -1,0 +1,18 @@
+{
+  "name": "Octave-Down Rumble",
+  "module": "lp.grain",
+  "version": 1,
+  "about": "Grains an octave down that put a dark, rumbling shadow under a part. Good under leads and chords.",
+  "wet": 0.4,
+  "source": {
+    "position": 0.1,
+    "size": 0.7,
+    "density": 0.85,
+    "texture": 0.6,
+    "pitch": 0.25,
+    "freeze": 0,
+    "spread": 0.3,
+    "feedback": 0.1,
+    "reverb": 0.3
+  }
+}

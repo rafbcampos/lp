@@ -1,0 +1,24 @@
+[module]
+what = "The old string machine: bright, buzzy tones stacked in octaves and thickened by a shimmering ensemble into one wide, lush chord."
+listen = "Hold a chord and hear it swirl and spread. Stops chooses which octaves sound; Ensemble adds the slow, rich chorus that makes it feel like a whole section."
+when = "Warm chord beds, retro strings and big sustained backgrounds. Play long chords and let them breathe under the rest."
+
+[stops]
+what = "Mixes the sawtooth and square tones of the string machine and their higher octaves, like pulling the stops of an organ."
+listen = "To the left a bright, buzzy sawtooth that sounds like bowed strings. Through the middle higher octaves join in and the sound gets thinner and shinier. To the right a hollow square tone, like an organ or a clarinet."
+when = "Left for strings, the middle for glassy, high strings, right for organs and reedy pads."
+
+[brightness]
+what = "Opens the filter each note passes through. The filter follows the note, so high and low notes keep the same colour."
+listen = "Low is muffled and soft, like strings in the next room. High lets every buzzing overtone through."
+when = "Lower it for a pad that sits behind everything, raise it for a pad that leads."
+
+[ensemble]
+what = "How much of the ensemble effect is mixed in: three slowly wavering copies of the sound that turn one keyboard into a section of players."
+listen = "At zero the sound is plain, still and in the middle. Turned up, it swims, thickens and spreads from left to right. This is what makes a string machine lush."
+when = "Most of the way up for classic string pads, down for a plain organ or a tight part."
+
+[motion]
+what = "How far the ensemble's copies waver in pitch."
+listen = "Low is a gentle shimmer. High is a deep, seasick swirl. You only hear it when Ensemble is up."
+when = "Keep it low for a clean, wide pad; raise it for a dreamy, old-tape kind of movement."

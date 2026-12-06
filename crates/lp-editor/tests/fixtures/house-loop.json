@@ -1,0 +1,2753 @@
+{
+  "schema_version": 1,
+  "project": {
+    "meta": {
+      "name": "House 1"
+    },
+    "tempo_cbpm": 12400,
+    "key": {
+      "tonic": "a",
+      "scale": "natural_minor"
+    },
+    "seed": 1,
+    "tracks": [
+      {
+        "name": "Drums",
+        "kind": {
+          "type": "kit",
+          "rows": [
+            {
+              "name": "Kick",
+              "instrument": 0,
+              "level": 0.9318182,
+              "pan": 0.5,
+              "sends": [
+                0.0,
+                0.0
+              ],
+              "choke_group": null
+            },
+            {
+              "name": "Clap",
+              "instrument": 1,
+              "level": 0.95454544,
+              "pan": 0.5,
+              "sends": [
+                0.4,
+                0.06
+              ],
+              "choke_group": null
+            },
+            {
+              "name": "Closed hat",
+              "instrument": 2,
+              "level": 0.95454544,
+              "pan": 0.61,
+              "sends": [
+                0.06,
+                0.0
+              ],
+              "choke_group": 1
+            },
+            {
+              "name": "Open hat",
+              "instrument": 3,
+              "level": 0.93939394,
+              "pan": 0.43,
+              "sends": [
+                0.16,
+                0.0
+              ],
+              "choke_group": 1
+            },
+            {
+              "name": "Shaker",
+              "instrument": 4,
+              "level": 0.8484849,
+              "pan": 0.275,
+              "sends": [
+                0.05,
+                0.0
+              ],
+              "choke_group": null
+            },
+            {
+              "name": "Rim",
+              "instrument": 5,
+              "level": 0.8181818,
+              "pan": 0.39,
+              "sends": [
+                0.2,
+                0.18
+              ],
+              "choke_group": null
+            }
+          ]
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.92424244,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "Bass",
+        "kind": {
+          "type": "melodic",
+          "instrument": 6
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {
+            "0": 0.17,
+            "1": 0.3888889,
+            "3": 0.3,
+            "4": 0.5694444
+          }
+        },
+        "level": 1.0,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "Chords",
+        "kind": {
+          "type": "melodic",
+          "instrument": 7
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {
+            "0": 0.36,
+            "1": 0.33333334
+          }
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.6,
+          0.25
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "Pluck",
+        "kind": {
+          "type": "melodic",
+          "instrument": 8
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {
+            "0": 0.36,
+            "1": 0.2777778
+          }
+        },
+        "level": 1.0,
+        "pan": 0.59,
+        "sends": [
+          0.4,
+          0.75
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      },
+      {
+        "name": "",
+        "kind": {
+          "type": "empty"
+        },
+        "arp": null,
+        "inserts": [],
+        "eq": {
+          "params": {}
+        },
+        "level": 0.90909094,
+        "pan": 0.5,
+        "sends": [
+          0.0,
+          0.0
+        ],
+        "mute": false,
+        "solo": false
+      }
+    ],
+    "instruments": [
+      {
+        "name": "Deep House Kick",
+        "source": {
+          "module": "lp.drum",
+          "version": 1,
+          "params": {
+            "0": 0.0,
+            "1": 0.5139,
+            "2": 0.5,
+            "3": 0.35,
+            "4": 0.45,
+            "5": 0.5,
+            "6": 0.04,
+            "7": 0.3
+          }
+        },
+        "shell": {
+          "11": 0.8167
+        }
+      },
+      {
+        "name": "Hand Clap",
+        "source": {
+          "module": "lp.drum",
+          "version": 1,
+          "params": {
+            "0": 0.8,
+            "1": 0.5,
+            "2": 0.5,
+            "3": 0.45,
+            "4": 0.6,
+            "5": 0.0,
+            "6": 0.0,
+            "7": 0.0
+          }
+        },
+        "shell": {
+          "11": 0.8
+        }
+      },
+      {
+        "name": "Crisp Closed Hat",
+        "source": {
+          "module": "lp.drum",
+          "version": 1,
+          "params": {
+            "0": 0.4,
+            "1": 0.5,
+            "2": 0.3,
+            "3": 0.6,
+            "4": 0.5,
+            "5": 0.0,
+            "6": 0.3,
+            "7": 0.0
+          }
+        },
+        "shell": {
+          "11": 0.7667
+        }
+      },
+      {
+        "name": "Open Hat",
+        "source": {
+          "module": "lp.drum",
+          "version": 1,
+          "params": {
+            "0": 0.6,
+            "1": 0.5,
+            "2": 0.5,
+            "3": 0.6,
+            "4": 0.3,
+            "5": 0.0,
+            "6": 0.2,
+            "7": 0.0
+          }
+        },
+        "shell": {
+          "11": 0.75
+        }
+      },
+      {
+        "name": "Shaker",
+        "source": {
+          "module": "lp.drum",
+          "version": 1,
+          "params": {
+            "0": 1.0,
+            "1": 0.6,
+            "2": 0.34,
+            "3": 0.3,
+            "4": 0.25,
+            "5": 0.0,
+            "6": 1.0,
+            "7": 0.0
+          }
+        },
+        "shell": {
+          "0": 0.5,
+          "1": 0.74,
+          "2": 0.1,
+          "11": 0.7333
+        }
+      },
+      {
+        "name": "Rim",
+        "source": {
+          "module": "lp.drum",
+          "version": 1,
+          "params": {
+            "0": 1.0,
+            "1": 0.944444,
+            "2": 0.18,
+            "3": 0.45,
+            "4": 0.8,
+            "5": 0.0,
+            "6": 0.1,
+            "7": 0.1
+          }
+        },
+        "shell": {
+          "11": 0.8
+        }
+      },
+      {
+        "name": "House Organ Bass",
+        "source": {
+          "module": "lp.va",
+          "version": 1,
+          "params": {
+            "0": 1.0,
+            "1": 1.0,
+            "3": 0.75,
+            "4": 0.02,
+            "5": 0.3,
+            "6": 0.5,
+            "7": 0.15,
+            "12": 0.05,
+            "13": 0.1
+          }
+        },
+        "shell": {
+          "1": 0.66,
+          "2": 0.05,
+          "4": 0.0814,
+          "5": 0.6344,
+          "6": 0.35,
+          "7": 0.3941,
+          "10": 0.5
+        }
+      },
+      {
+        "name": "Deep Chord",
+        "source": {
+          "module": "lp.va",
+          "version": 1,
+          "params": {
+            "0": 0.15,
+            "1": 0.35,
+            "4": 0.22,
+            "5": 0.5,
+            "6": 0.15,
+            "9": 0.03,
+            "10": 0.25,
+            "11": 0.22,
+            "12": 0.8,
+            "13": 0.25
+          }
+        },
+        "shell": {
+          "1": 0.64,
+          "2": 0.22,
+          "3": 0.3,
+          "4": 0.1628,
+          "5": 0.7518,
+          "6": 0.35,
+          "7": 0.6299,
+          "11": 0.82
+        }
+      },
+      {
+        "name": "Glass Pluck",
+        "source": {
+          "module": "lp.va",
+          "version": 1,
+          "params": {
+            "0": 0.9,
+            "1": 0.1,
+            "2": 0.3,
+            "3": 0.75,
+            "4": 0.12,
+            "5": 0.4,
+            "10": 0.25,
+            "11": 0.15,
+            "12": 0.6
+          }
+        },
+        "shell": {
+          "1": 0.7596,
+          "2": 0.25,
+          "3": 0.5,
+          "4": 0.0,
+          "5": 0.7518,
+          "6": 0.0,
+          "7": 0.6677,
+          "11": 0.8
+        }
+      }
+    ],
+    "clips": [
+      {
+        "step": "sixteenth",
+        "length": null,
+        "lanes": [
+          {
+            "0": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 118,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "4": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 112,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "8": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 118,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "12": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 112,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "16": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 118,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "20": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 112,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "24": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 118,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "28": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 112,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          },
+          {
+            "4": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 104,
+                  "gate_ticks": 240,
+                  "offset_ticks": 6
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "12": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 108,
+                  "gate_ticks": 240,
+                  "offset_ticks": 6
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "20": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 103,
+                  "gate_ticks": 240,
+                  "offset_ticks": 6
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "28": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 110,
+                  "gate_ticks": 240,
+                  "offset_ticks": 6
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          },
+          {
+            "0": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 66,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "1": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 36,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "3": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 60,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "4": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 66,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "5": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 40,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "7": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 54,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "8": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 66,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "9": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 36,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "11": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 54,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "12": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 66,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "13": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 40,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "15": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 54,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "16": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 66,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "17": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 36,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "19": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 60,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "20": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 66,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "21": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 40,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "23": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 54,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "24": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 66,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "25": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 36,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "27": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 54,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "28": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 66,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "29": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 40,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "31": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 54,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          },
+          {
+            "2": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 94,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "6": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 88,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "10": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 96,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "14": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 86,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "18": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 94,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "22": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 88,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "26": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 96,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "30": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 86,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          },
+          {
+            "0": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 34,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "1": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 26,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "2": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 50,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "3": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 30,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "4": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 34,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "5": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 26,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "6": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 55,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "7": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 30,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "8": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 34,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "9": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 26,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "10": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 50,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "11": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 30,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "12": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 34,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "13": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 26,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "14": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 55,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "15": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 30,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "16": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 34,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "17": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 26,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "18": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 50,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "19": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 30,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "20": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 34,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "21": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 26,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "22": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 55,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "23": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 30,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "24": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 34,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "25": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 26,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "26": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 50,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "27": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 30,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "28": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 34,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "29": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 26,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "30": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 55,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "31": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 30,
+                  "gate_ticks": 240,
+                  "offset_ticks": 4
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          },
+          {
+            "3": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 58,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "6": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 78,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "11": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 46,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "14": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 72,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "19": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 56,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "22": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 80,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "25": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 40,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "27": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 62,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "30": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 74,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          }
+        ]
+      },
+      {
+        "step": "sixteenth",
+        "length": null,
+        "lanes": [
+          {
+            "0": {
+              "notes": [
+                {
+                  "pitch": 33,
+                  "velocity": 102,
+                  "gate_ticks": 220,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "3": {
+              "notes": [
+                {
+                  "pitch": 33,
+                  "velocity": 82,
+                  "gate_ticks": 180,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "6": {
+              "notes": [
+                {
+                  "pitch": 40,
+                  "velocity": 92,
+                  "gate_ticks": 200,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "10": {
+              "notes": [
+                {
+                  "pitch": 33,
+                  "velocity": 98,
+                  "gate_ticks": 210,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "13": {
+              "notes": [
+                {
+                  "pitch": 31,
+                  "velocity": 74,
+                  "gate_ticks": 150,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "14": {
+              "notes": [
+                {
+                  "pitch": 36,
+                  "velocity": 90,
+                  "gate_ticks": 220,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "16": {
+              "notes": [
+                {
+                  "pitch": 38,
+                  "velocity": 102,
+                  "gate_ticks": 220,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "19": {
+              "notes": [
+                {
+                  "pitch": 38,
+                  "velocity": 82,
+                  "gate_ticks": 180,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "22": {
+              "notes": [
+                {
+                  "pitch": 33,
+                  "velocity": 92,
+                  "gate_ticks": 200,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "26": {
+              "notes": [
+                {
+                  "pitch": 38,
+                  "velocity": 98,
+                  "gate_ticks": 210,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "28": {
+              "notes": [
+                {
+                  "pitch": 40,
+                  "velocity": 94,
+                  "gate_ticks": 200,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "30": {
+              "notes": [
+                {
+                  "pitch": 31,
+                  "velocity": 88,
+                  "gate_ticks": 230,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          }
+        ]
+      },
+      {
+        "step": "sixteenth",
+        "length": null,
+        "lanes": [
+          {
+            "3": {
+              "notes": [
+                {
+                  "pitch": 60,
+                  "velocity": 94,
+                  "gate_ticks": 320,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 64,
+                  "velocity": 94,
+                  "gate_ticks": 320,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 67,
+                  "velocity": 94,
+                  "gate_ticks": 320,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 71,
+                  "velocity": 94,
+                  "gate_ticks": 320,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "6": {
+              "notes": [
+                {
+                  "pitch": 60,
+                  "velocity": 80,
+                  "gate_ticks": 260,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 64,
+                  "velocity": 80,
+                  "gate_ticks": 260,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 67,
+                  "velocity": 80,
+                  "gate_ticks": 260,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 71,
+                  "velocity": 80,
+                  "gate_ticks": 260,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "11": {
+              "notes": [
+                {
+                  "pitch": 60,
+                  "velocity": 60,
+                  "gate_ticks": 140,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 64,
+                  "velocity": 60,
+                  "gate_ticks": 140,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 67,
+                  "velocity": 60,
+                  "gate_ticks": 140,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 71,
+                  "velocity": 60,
+                  "gate_ticks": 140,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "19": {
+              "notes": [
+                {
+                  "pitch": 60,
+                  "velocity": 92,
+                  "gate_ticks": 320,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 64,
+                  "velocity": 92,
+                  "gate_ticks": 320,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 65,
+                  "velocity": 92,
+                  "gate_ticks": 320,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 69,
+                  "velocity": 92,
+                  "gate_ticks": 320,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "22": {
+              "notes": [
+                {
+                  "pitch": 60,
+                  "velocity": 82,
+                  "gate_ticks": 260,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 64,
+                  "velocity": 82,
+                  "gate_ticks": 260,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 65,
+                  "velocity": 82,
+                  "gate_ticks": 260,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 69,
+                  "velocity": 82,
+                  "gate_ticks": 260,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "27": {
+              "notes": [
+                {
+                  "pitch": 60,
+                  "velocity": 62,
+                  "gate_ticks": 140,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 64,
+                  "velocity": 62,
+                  "gate_ticks": 140,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 65,
+                  "velocity": 62,
+                  "gate_ticks": 140,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 69,
+                  "velocity": 62,
+                  "gate_ticks": 140,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "30": {
+              "notes": [
+                {
+                  "pitch": 59,
+                  "velocity": 88,
+                  "gate_ticks": 300,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 62,
+                  "velocity": 88,
+                  "gate_ticks": 300,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 64,
+                  "velocity": 88,
+                  "gate_ticks": 300,
+                  "offset_ticks": 0
+                },
+                {
+                  "pitch": 67,
+                  "velocity": 88,
+                  "gate_ticks": 300,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          }
+        ]
+      },
+      {
+        "step": "sixteenth",
+        "length": null,
+        "lanes": [
+          {
+            "8": {
+              "notes": [
+                {
+                  "pitch": 76,
+                  "velocity": 88,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "11": {
+              "notes": [
+                {
+                  "pitch": 74,
+                  "velocity": 70,
+                  "gate_ticks": 180,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "13": {
+              "notes": [
+                {
+                  "pitch": 72,
+                  "velocity": 78,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "24": {
+              "notes": [
+                {
+                  "pitch": 69,
+                  "velocity": 84,
+                  "gate_ticks": 240,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            },
+            "27": {
+              "notes": [
+                {
+                  "pitch": 72,
+                  "velocity": 72,
+                  "gate_ticks": 220,
+                  "offset_ticks": 0
+                }
+              ],
+              "instrument": null,
+              "probability": 100,
+              "condition": {
+                "type": "always"
+              },
+              "locks": [],
+              "commands": []
+            }
+          }
+        ]
+      }
+    ],
+    "patterns": [
+      {
+        "name": "A",
+        "meter": {
+          "numerator": 4,
+          "denominator": 4,
+          "grouping": [
+            1,
+            1,
+            1,
+            1
+          ]
+        },
+        "bars": 2,
+        "swing": {
+          "interval": "sixteenth",
+          "delay_ticks": 24
+        },
+        "key": null,
+        "chords": [],
+        "clips": [
+          0,
+          1,
+          2,
+          3,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null,
+          null
+        ]
+      }
+    ],
+    "song": [
+      {
+        "pattern": 0,
+        "repeats": 1,
+        "muted_tracks": 0,
+        "transpose": 0,
+        "fill": false
+      }
+    ],
+    "buses": [
+      {
+        "inserts": [
+          {
+            "module": {
+              "module": "lp.reverb",
+              "version": 1,
+              "params": {
+                "0": 0.08,
+                "1": 0.65,
+                "2": 0.9,
+                "3": 0.55,
+                "4": 0.42,
+                "5": 0.5,
+                "7": 0.45
+              }
+            },
+            "bypass": false,
+            "wet": 1.0
+          }
+        ],
+        "eq": {
+          "params": {
+            "0": 0.33,
+            "1": 0.3611111
+          }
+        }
+      },
+      {
+        "inserts": [
+          {
+            "module": {
+              "module": "lp.delay",
+              "version": 1,
+              "params": {
+                "0": 0.7,
+                "1": 0.42,
+                "2": 1.0,
+                "3": 0.6,
+                "4": 0.66,
+                "5": 0.2,
+                "6": 0.1
+              }
+            },
+            "bypass": false,
+            "wet": 1.0
+          }
+        ],
+        "eq": {
+          "params": {
+            "0": 0.36,
+            "1": 0.33333334,
+            "10": 0.44444445
+          }
+        }
+      }
+    ],
+    "master": {
+      "inserts": [],
+      "eq": {
+        "params": {
+          "0": 0.12,
+          "1": 0.45833334,
+          "3": 0.37,
+          "4": 0.4722222,
+          "10": 0.5833333
+        }
+      }
+    },
+    "samples": []
+  }
+}

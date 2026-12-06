@@ -1,0 +1,8 @@
+# Seeds for failure cases proptest has generated in the past. It is
+# automatically read and these particular cases re-run before any
+# novel cases are generated.
+#
+# It is recommended to check this file in to source control so that
+# everyone who runs the test benefits from these saved cases.
+cc 80222168147ea6e5f1101f5f842bf5fabcc75fa332b7d77f67d64f3b9650cd43 # shrinks to first = 4000, second = 4000, a = 1, b = 74
+cc 2b2eb8d854fb5756c6cc8741bdf1cfefa1c3f4f64e39d9beaa825f1ccd717f58 # shrinks to swing = Swing { interval: 2, delay: 1 }, pair = 0

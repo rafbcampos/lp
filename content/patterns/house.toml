@@ -1,0 +1,184 @@
+genre = "house"
+name = "House"
+tempo_range_cbpm = [11800, 12800]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 24 }
+
+[[pattern]]
+id = "four-and-open"
+name = "Four and open"
+kind = "basic"
+why = "The kick marks every beat and the open hat answers halfway between, so the ear always knows where it is and always has somewhere to lean."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...8...9...8...", "9...8...9...8..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["53.453.453.453.4", "53.453.453.453.4"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...6...7...6.", "..7...6...7...6."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["...4..6....3..5.", "...4..6..3.4..5."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["3242324232423242", "3242324232423242"]
+
+[[pattern]]
+id = "bare-bones"
+name = "Bare bones"
+kind = "basic"
+why = "Kick, clap and one hat. With this little playing, each sound is heard as a decision, and there is room for a busy bass line."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8.......8..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...7...7...7."]
+
+[[pattern]]
+id = "rolling-hats"
+name = "Rolling hats"
+kind = "variation"
+why = "Sixteenth hats with the accent off the beat. The quiet hits carry the motion, the loud ones say where it is going."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...8...9...8...", "9...8...9...8..3"]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8.......8...", "....8.......8..2"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["3475347534753475", "3475347534753475"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["......6.......6.", "......6.......6."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["......5...4.....", "......5...4..3.."]
+
+[[pattern]]
+id = "late-clap"
+name = "Skipping clap"
+kind = "variation"
+why = "A second, quieter clap lands just before the bar turns over. It tips the loop forward, so the next downbeat arrives like an answer."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...8...9...8...", "9...8...9...8..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8..3....8...", "....8..3....8.4."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4.34..344.34..34", "4.34..344.34..34"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...7...7...7.", "..7...7...7...7."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["2.422.422.422.42", "2.422.422.422.42"]
+
+[[pattern]]
+id = "jacking"
+name = "Jacking toms"
+kind = "groove"
+why = "The toms come round every three steps, with one skipped at the bar line. Sliding past the kick, they make a plain beat restless."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...8...9...8...", "9...8...9...8..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....7.......7...", "....7.......7..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["4...4...4...4...", "4...4...4...4..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...6...7...6.", "..7...6...7...6."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["6..5..6..5..6...", "..5..6..5..6..5."]
+
+[[pattern]]
+id = "deep-shuffle"
+name = "Deep shuffle"
+kind = "groove"
+swing = { interval = "sixteenth", delay_ticks = 50 }
+why = "More swing, softer hits. Every second sixteenth comes late, and the ghost kick before the beat makes the loud one feel heavier without turning it up."
+[[pattern.lane]]
+role = "kick"
+bars = ["9..28...9..28...", "9..28...9..28..2"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["..53..53..53..53", "..53..53..53..53"]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..........5.....", "......4...5....."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["....6..3....6...", "....6..3....6.3."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["4253425342534253", "4253425342534253"]
+
+[[pattern]]
+id = "half-a-bar-out"
+name = "Half a bar out"
+kind = "fill"
+why = "The kick leaves for the last two beats. Nothing signals a new section like taking the floor away just before giving it back."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...8...9...8...", "9...8..........."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8.......8...", "....8...4.4.5678"]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["53.453.453.453.4", "53.453.453.3...."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...6...7...6.", "..7...6........8"]
+
+[[pattern]]
+id = "tom-turnaround"
+name = "Tom turnaround"
+kind = "fill"
+why = "A short run of toms grows through the last beat and points at the next downbeat. The kick keeps going, so dancers do not lose their footing."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...8...9...8...", "9...8...9...8..."]
+[[pattern.lane]]
+role = "clap"
+bars = ["....8.......8...", "....8.......8..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["53.453.453.453.4", "53.453.453.4...."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..7...6...7...6.", "..7...6...7....."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "...........5..67"]

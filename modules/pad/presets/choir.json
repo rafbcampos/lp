@@ -1,0 +1,28 @@
+{
+  "name": "Choir",
+  "module": "lp.pad",
+  "version": 1,
+  "purpose": "pad",
+  "about": "Pad: hollow square stops through a band-pass filter that slowly shifts, like voices singing ooh and aah.",
+  "source": {
+    "stops": 0.72,
+    "brightness": 0.5,
+    "ensemble": 0.9,
+    "motion": 0.55
+  },
+  "shell": {
+    "cutoff": 0.5801,
+    "attack": 0.7297,
+    "decay": 0.767,
+    "sustain": 0.9,
+    "release": 0.7504,
+    "level": 0.8383,
+    "filter_mode": 1.0,
+    "resonance": 0.25,
+    "key_track": 0.4
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"shell": "cutoff"}, "params": {"attack": 0.7511, "decay": 0.8257, "sustain": 0.6, "release": 0.7504, "amount": 0.53}},
+    {"kind": "lfo", "target": {"shell": "cutoff"}, "params": {"shape": 0.0, "rate": 0.1916, "sync": 0.0, "amount": 0.54}}
+  ]
+}

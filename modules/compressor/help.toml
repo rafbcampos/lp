@@ -1,0 +1,54 @@
+[module]
+what = "Automatic volume control: it turns loud moments down so loud and quiet sit closer together, then lifts the whole part back up."
+listen = "Drums punch and hold together, held notes stay steady. A fast attack flattens the snap of a hit; a slow one lets it through before squeezing."
+when = "Drums, bass and the whole mix, for weight and glue. Let the kick drive its sidechain to make other parts duck under it."
+
+[amount]
+what = "How much of the sound gets squeezed. Turning it up lowers the level at which the compressor starts to work, from the loudest peaks only down to almost everything."
+listen = "The level stays about the same while the sound gets thicker and steadier: quiet details come up, loud hits stop jumping out, and the whole part sits still in the mix."
+when = "A little to hold a drum bus or a whole mix together, more to flatten a bass or a vocal line, a lot for a squashed, exciting room-mic sound."
+
+[attack]
+what = "How quickly it grabs a sound that gets loud. Fast clamps the hit; slow lets the punch through before it squeezes."
+listen = "Turned to fast, the front of each drum hit is flattened and the sound goes soft and close. Turned to slow, the click of the kick and the crack of the snare jump out, and only what follows is held down."
+when = "Slow on drums and plucks to make them punchy, fast on a bass, a vocal or a pad to keep it perfectly even."
+
+[release]
+what = "How quickly it lets go once the sound gets quieter again."
+listen = "Short lets the level spring back between hits, which pumps and breathes with the beat. Long holds it down smoothly, which glues things together but can flatten the groove."
+when = "Set it so the level is back just before the next hit: shorter for fast beats, longer for slow songs and whole mixes."
+
+[ratio]
+what = "How firmly it holds back what is too loud. Low leans gently on the sound; high hardly lets anything past."
+listen = "At 2 it is a gentle hand that you hear as glue more than squeezing. At 4 the part is clearly held in place. At 10 and above loud hits are stopped dead and the sound starts to pump."
+when = "Low for a whole mix or a drum bus, middle for a bass or a vocal, high for pumping, ducking and smashed drums."
+
+[character]
+what = "Clean only changes the level. Glue adds a gentle warmth after the compressor that rounds off the loudest peaks."
+listen = "On quiet parts you hear no difference. On loud hits Glue softens the sharp edge and makes the sound a little thicker and warmer, like gear that is being pushed."
+when = "Glue on drums, buses and the whole mix; Clean when the compressor must be invisible, as when ducking a pad under the kick."
+
+[low_cut]
+what = "Below this pitch the compressor stops listening. It still squeezes the whole sound, but deep bass no longer makes it react."
+listen = "With it up, the kick and the bass stop pulling the rest of the mix down with every hit, so cymbals and voices stay steady."
+when = "On a whole mix or a drum bus where the low end makes everything pump. Leave it down when you want the kick to drive the squeeze."
+
+[auto_release]
+what = "Lets the compressor choose its own release: short hits are let go quickly, long loud passages are let go slowly."
+listen = "Single drum hits bounce back at once, while a loud chorus is eased out of the squeeze without a jump in level. The pumping goes and the movement feels natural."
+when = "On for drum buses and whole mixes. Off when the release must keep exact time, as for pumping in time with the beat."
+
+[knee]
+what = "How gradually the compressor starts to work as the sound gets close to the point where it squeezes."
+listen = "A hard knee grabs suddenly and you hear it switch on. A soft knee eases in, so the squeeze is almost impossible to notice."
+when = "Soft for mixes, buses and voices. Hard for drums and ducking, where you want to hear it bite."
+
+[average]
+what = "Whether the compressor reacts to every sharp peak or to how loud the sound is on average."
+listen = "Low catches every spike and holds drums tightly. High ignores the sharp clicks and follows the body of the sound, which feels smoother and more natural."
+when = "Low for drums and anything spiky, higher for a bass, a vocal, a pad or a whole mix."
+
+[makeup]
+what = "Turns the level up or down after the squeeze. The compressor already keeps its level about the same by itself; this is for fine matching."
+listen = "Raising it makes the compressed part louder than before; lowering it tucks it back. Toggle the compressor off and on and set this so the level does not jump."
+when = "To match the bypassed level, or to make a smashed parallel copy sit right when mixed in quietly."

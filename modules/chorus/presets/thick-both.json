@@ -1,0 +1,13 @@
+{
+  "name": "Thick I+II",
+  "module": "lp.chorus",
+  "version": 2,
+  "about": "Both chorus settings at once at an even pace: a dense, wide sound for chords and leads that must fill the stereo field.",
+  "wet": 0.5,
+  "source": {
+    "mode": 0.6667,
+    "amount": 0.6,
+    "speed": 0.5,
+    "tone": 0.55
+  }
+}

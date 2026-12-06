@@ -1,0 +1,29 @@
+[module]
+what = "Echoes in time with the beat, like an old tape machine: each repeat comes back darker and a little wobbly, and they fade instead of piling up."
+listen = "Notes answer themselves on the beat. More Repeats gives a longer trail, Ping-pong throws the echoes from side to side, Wobble makes the tape drift."
+when = "Leads, chords, vocals and single hits that need space and movement. Pick a Time that fits the groove, such as an eighth or a dotted eighth."
+
+[time]
+what = "The gap between echoes, as a note length at the song's tempo, so the echoes always fall on the beat."
+listen = "Eighths double the groove, dotted eighths fall between the notes and roll, quarters answer the phrase. Changing it while echoes ring bends their pitch like a tape speeding up or slowing down."
+when = "Dotted eighth for melodies, sixteenths and triplets for tight rhythm, quarters and halves for dub throws."
+
+[feedback]
+what = "How many times each sound comes back. Every echo is fed onto the tape again to make the next one."
+listen = "From one echo to a cloud that rings for bars. Near the top the echoes pile up into a roar, but the tape rounds them off so they never get loud, and they always fade away in the end."
+when = "Low for rhythm, high when the echo is the part. Push it up for a moment on one note for a dub throw."
+
+[tone]
+what = "How fresh the tape is: high is new, bright tape, low is old, worn tape."
+listen = "Bright tape gives clear echoes that each lose a little sparkle; worn tape gives muffled, narrow echoes that get duller and thinner with every repeat until they sound far away."
+when = "Darker when the echoes compete with the part that made them, brighter when the echo should be heard clearly."
+
+[wobble]
+what = "How much the tape speed wavers, so the pitch of the echoes drifts in and out of tune."
+listen = "A little gives a gentle shimmer like a chorus; a lot makes the echoes sway and warble like a worn cassette. Louder playing makes it waver faster."
+when = "A touch on almost everything for tape character. None when the echoes must stay perfectly in tune, such as with piano or bells."
+
+[ping_pong]
+what = "Makes the echoes jump from one side to the other."
+listen = "Left, right, left. At zero each side keeps its own echoes and they stay where the sound is."
+when = "Up for wide leads and stabs. Down on sounds that should stay in one place."

@@ -1,0 +1,50 @@
+{
+  "name": "Deep Gong",
+  "module": "lp.fm",
+  "version": 1,
+  "purpose": "texture",
+  "about": "A dark gong with a long, wavering tail. One low note for a drop or an intro.",
+  "source": {
+    "ratio": 0.2727,
+    "amount": 0.35,
+    "sub": 0.3,
+    "width": 0.8
+  },
+  "shell": {
+    "cutoff": 0.8674,
+    "resonance": 0.0,
+    "key_track": 0.0,
+    "attack": 0.0814,
+    "decay": 1.0,
+    "sustain": 0.0,
+    "release": 0.9088,
+    "level": 0.775
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.9261,
+        "sustain": 0.0,
+        "release": 0.8794,
+        "amount": 0.65
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "amount"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.3717,
+        "sync": 0.0,
+        "amount": 0.525
+      }
+    }
+  ]
+}

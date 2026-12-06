@@ -1,0 +1,13 @@
+{
+  "name": "Shimmer Cloud",
+  "module": "lp.space",
+  "version": 1,
+  "about": "A bright, restless cloud whose tail moves and sparkles. For plucks, bells and pads that should float.",
+  "wet": 0.7,
+  "source": {
+    "size": 0.8,
+    "sustain": 0.45,
+    "drift": 0.95,
+    "tone": 0.75
+  }
+}

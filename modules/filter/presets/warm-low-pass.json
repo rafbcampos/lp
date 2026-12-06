@@ -1,0 +1,13 @@
+{
+  "name": "Warm Low-Pass",
+  "module": "lp.filter",
+  "version": 2,
+  "about": "The ladder rounds off the top and adds a little weight. Put it on harsh synths or bright drum loops to push them back.",
+  "wet": 1.0,
+  "source": {
+    "type": 1.0,
+    "cutoff": 0.625,
+    "resonance": 0.2,
+    "drive": 0.15
+  }
+}

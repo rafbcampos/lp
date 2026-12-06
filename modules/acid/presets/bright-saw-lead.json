@@ -1,0 +1,25 @@
+{
+  "name": "Bright Saw Lead",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "lead",
+  "about": "Lead. The filter wide open on a saw: bright, buzzy and cutting, with long slides between overlapping notes.",
+  "source": {
+    "cutoff": 1.0,
+    "resonance": 0.2353,
+    "env_mod": 0.4,
+    "decay": 0.8751,
+    "accent": 0.5,
+    "waveform": 0.0,
+    "slide": 0.6726
+  },
+  "shell": {
+    "level": 0.7883,
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.4, "amount": 0.5}},
+    {"kind": "lfo", "target": {"source": "cutoff"}, "params": {"shape": 0.0, "rate": 0.3, "sync": 0.0, "amount": 0.55}}
+  ]
+}

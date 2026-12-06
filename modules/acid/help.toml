@@ -1,0 +1,44 @@
+[module]
+what = "One oscillator into a squelchy, resonant filter that sweeps on every note, with accents that bite harder and slides that glide between notes."
+listen = "Raise Resonance and Sweep and each note says wow. Accented steps snap brighter and louder; slid steps bend into the next pitch without a new attack."
+when = "Rubbery, hypnotic bass lines. Write a busy line of sixteenths with a few accents and slides, then ride Cutoff while it loops."
+
+[cutoff]
+what = "Where the filter starts to close. Every note opens it from here and falls back here."
+listen = "Low: a dark, round bass. High: a bright, buzzy one. The squelch of each note starts from this point."
+when = "Set it first, then turn it slowly while the line plays: that slow turn is the sound of acid house."
+
+[resonance]
+what = "How hard the filter rings at its edge."
+listen = "Low: smooth and round. High: a whistling, vowel-like squelch that follows every note, and the bass gets a little thinner."
+when = "Halfway or more for the classic squelch; keep it lower when the line has to carry the low end on its own."
+
+[env_mod]
+what = "How far each note sweeps the filter open before it closes again."
+listen = "None: every note has the same colour. A lot: each note starts with a bright 'yow' that falls back down."
+when = "Raise it for lines that talk; lower it for a steady, solid bass under busy drums."
+
+[decay]
+what = "How long the filter sweep of each ordinary note takes to close. Accented notes keep their own short sweep."
+listen = "Short: plucky, tight notes. Long: notes that stay open and growl."
+when = "Short for fast sixteenth lines, long for slow notes that should bloom."
+
+[accent]
+what = "How much harder accented notes hit. A note is accented when its velocity is above the ordinary 100."
+listen = "Accented notes jump out louder with a sharper 'wow' in the filter. Accents in a row push the filter higher each time."
+when = "Raise a few steps' velocity and turn this up to make the line bounce; at zero, accents do nothing."
+
+[waveform]
+what = "Blends the oscillator from a saw to a square."
+listen = "Saw: bright, buzzy and full. Square: hollow, rubbery and a little quieter."
+when = "Saw for the classic screaming line, square for a rounder, woodier bass."
+
+[slide]
+what = "How long a slide takes to glide from one note to the next. A note slides when it starts before the previous one ends, with the voices set to Legato."
+listen = "Short: a quick scoop into the next note. Long: a slow, singing bend."
+when = "Leave it short for the classic slide; lengthen it for lazy, sliding leads."
+
+[tuning]
+what = "The pitch the whole synth is tuned to, given as the frequency of the note A."
+listen = "Turning it bends every note slightly up or down; 440 Hz is standard."
+when = "Leave it at 440 unless you are playing along with a recording that is slightly off."

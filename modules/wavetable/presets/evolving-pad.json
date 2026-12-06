@@ -1,0 +1,50 @@
+{
+  "name": "Evolving Pad",
+  "module": "lp.wavetable",
+  "version": 2,
+  "purpose": "pad",
+  "about": "A slow pad that never sits still: a slow wave sweeps the position through the table.",
+  "source": {
+    "bank": 0.6667,
+    "row": 0.8572,
+    "position": 0.25,
+    "width": 1.0
+  },
+  "shell": {
+    "cutoff": 0.8844,
+    "resonance": 0.0,
+    "key_track": 0.1,
+    "attack": 0.8324,
+    "decay": 0.9261,
+    "sustain": 0.9,
+    "release": 0.8176,
+    "level": 0.6792
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "position"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.131,
+        "sync": 0.0,
+        "amount": 0.675
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.8586,
+        "decay": 0.9261,
+        "sustain": 0.6,
+        "release": 0.8176,
+        "amount": 0.56
+      }
+    }
+  ]
+}

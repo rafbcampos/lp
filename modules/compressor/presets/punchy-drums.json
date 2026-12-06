@@ -1,0 +1,17 @@
+{
+  "name": "Punchy Drums",
+  "module": "lp.compressor",
+  "version": 2,
+  "about": "For a kick or a snare: the front of each hit jumps out and the ring after it is pulled down, so drums hit harder.",
+  "wet": 1,
+  "source": {
+    "amount": 0.55,
+    "attack": 0.767,
+    "release": 0.2038,
+    "ratio": 0.5981,
+    "character": 1,
+    "auto_release": 0,
+    "knee": 0,
+    "average": 0
+  }
+}

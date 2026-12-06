@@ -1,0 +1,23 @@
+{
+  "name": "Deep Sub",
+  "module": "lp.acid",
+  "version": 1,
+  "purpose": "bass",
+  "about": "Bass. Filter almost closed, little sweep: a soft, deep bass felt more than heard. Play it low.",
+  "source": {
+    "cutoff": 0.0,
+    "resonance": 0.0,
+    "env_mod": 0.05,
+    "decay": 0.6021,
+    "accent": 0.3,
+    "waveform": 1.0
+  },
+  "shell": {
+    "velocity": 0,
+    "voice_mode": 1
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "env_mod"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.4, "amount": 0.5}},
+    {"kind": "lfo", "target": {"source": "cutoff"}, "params": {"shape": 0.0, "rate": 0.0, "sync": 0.0, "amount": 0.5}}
+  ]
+}

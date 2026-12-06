@@ -1,0 +1,14 @@
+{
+  "name": "Dark Cave",
+  "module": "lp.space",
+  "version": 1,
+  "about": "A dark, rumbling space with a little grit, for basses, drones and anything that should sound underground.",
+  "wet": 0.65,
+  "source": {
+    "size": 0.6,
+    "sustain": 0.35,
+    "drift": 0.4,
+    "tone": 0.05,
+    "lofi": 0.25
+  }
+}

@@ -1,0 +1,79 @@
+[module]
+what = "A classic synth: bright waveforms from one or two oscillators, a filter that carves away the top, and an envelope that shapes the loudness."
+listen = "Start bright and buzzy, then close the filter and hear the sound turn round and dark. Detune the oscillators or add copies and it thickens into a wide, moving wall."
+when = "Basses, leads, pads and stabs. The all-rounder to reach for first, and the best place to learn what each knob of a synth does."
+
+[oscillators]
+what = "Chooses what makes the raw sound: two oscillators you can shape and tune against each other, or a supersaw of seven saws."
+listen = "Two oscillators sound focused and can beat slowly against each other. The supersaw is a shimmering wall of sound."
+when = "Two oscillators for basses, leads, keys and most things. The supersaw for huge trance leads, anthem chords and bright pads."
+
+[shape]
+what = "Morphs the first oscillator from a soft triangle through a buzzy saw to a hollow square, then narrows the square into a thin pulse."
+listen = "The triangle is round like a flute, the saw bright and even, the square hollow like a clarinet, and the narrow pulse reedy and nasal."
+when = "Saw for basses, strings and big leads. Square for hollow leads and organ tones. Triangle for soft, gentle parts. Move it slowly with an LFO near the top for a classic shimmering pulse pad."
+
+[sync]
+what = "Locks the first oscillator to restart in time with the note while it runs faster inside, which adds a tearing, vocal edge."
+listen = "As you turn it up the tone sweeps through screaming, talking overtones, while the note's pitch stays the same."
+when = "The classic sync lead: turn it up and sweep it with an envelope or an LFO. Leave it at zero for ordinary tones. In supersaw mode it does nothing."
+
+[shape_b]
+what = "Morphs the second oscillator from a triangle to a saw, then cuts a widening notch into the saw."
+listen = "The triangle is soft, the saw bright, and the notched saw turns hollow and slightly metallic."
+when = "Pair a different second shape with the first to get a richer tone than two of the same. In supersaw mode it does nothing."
+
+[tune_b]
+what = "Moves the second oscillator up or down in semitones against the first."
+listen = "An octave adds weight or sparkle; a fifth, 7 semitones, gives a fixed power chord."
+when = "Minus 12 to thicken a bass, plus 12 to brighten keys, plus 7 for a rave stab. In supersaw mode it does nothing."
+
+[detune]
+what = "Pulls the oscillators apart in pitch. With two oscillators it is a small offset between them; in the supersaw it spreads all seven saws."
+listen = "A slow beating at small amounts, a thick chorus in the middle, and a wide swarm at the top."
+when = "A little on almost everything. Keep it near zero on sub basses so the low end stays steady. Turn the supersaw's detune up for trance leads."
+
+[balance]
+what = "Balances the two oscillators. In the supersaw it balances the middle saw against the six around it."
+listen = "With two oscillators you hear which shape and pitch leads. In the supersaw, low is one clean saw and high is the full, wide swarm."
+when = "Halfway for a full two-oscillator sound, one end when you want a single clean oscillator. Around three quarters for a classic supersaw."
+
+[sub]
+what = "Adds a low tone one or two octaves under the note."
+listen = "The note feels heavier without getting brighter."
+when = "On basses, and on thin leads that need a floor. Take it off chords that already sit low."
+
+[sub_tone]
+what = "Morphs the sub from a pure sine to a square."
+listen = "A sine is felt more than heard; a square growls and survives small speakers."
+when = "Sine under a busy bass, square when the bass disappears on a phone."
+
+[sub_octave]
+what = "Puts the sub one or two octaves below the note."
+listen = "Two octaves down is weight rather than pitch."
+when = "One octave for most basses. Two for leads played high up."
+
+[noise]
+what = "Adds white noise to the mix."
+listen = "Breath and air at low amounts, wind at high ones."
+when = "A trace makes pads and plucks less sterile. More, with the filter sweeping, for risers and wind."
+
+[unison]
+what = "Plays several copies of both oscillators at once, each starting at its own point in the wave."
+listen = "One copy is focused. Each extra copy makes a wider, denser crowd."
+when = "Three to five for pads and big leads. One for basses that must stay tight. The supersaw already has its own seven saws, so it ignores this."
+
+[thickness]
+what = "How far the copies are detuned from each other. Needs at least two copies."
+listen = "From a gentle shimmer to a swarm."
+when = "Raise it until the chord glows, then back off before it sounds out of tune."
+
+[spread]
+what = "Places the oscillators, their copies and the supersaw's saws across the stereo field."
+listen = "The sound moves from a point in the middle to both edges of the room."
+when = "Wide for pads, stabs and leads. Near zero for basses, which belong in the middle."
+
+[drift]
+what = "Lets the pitch wander slowly, differently for every note, and lets the second oscillator wander on its own a little."
+listen = "Notes stop sounding identical, like hardware that has not quite warmed up."
+when = "A little for warmth. A lot for worn tape and seasick pads."

@@ -1,0 +1,21 @@
+{
+  "name": "Steel String",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "Keys and strummed chords: brighter and longer than nylon, with a metallic shimmer.",
+  "source": {
+    "model": 0.0,
+    "material": 0.38,
+    "brightness": 0.68,
+    "decay": 0.62
+  },
+  "shell": {
+    "cutoff": 0.9261,
+    "level": 0.76
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"shell": "cutoff"}, "params": {"attack": 0.0, "decay": 0.7347, "sustain": 0.0, "release": 0.6299, "amount": 0.56}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.2074, "sync": 0.0, "amount": 0.525}}
+  ]
+}

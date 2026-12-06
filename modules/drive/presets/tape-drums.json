@@ -1,0 +1,12 @@
+{
+  "name": "Tape Drums",
+  "module": "lp.drive",
+  "version": 2,
+  "about": "Drums through hot tape: transients soften, the body thickens and the kit sounds older and more solid.",
+  "wet": 1,
+  "source": {
+    "type": 0,
+    "drive": 0.75,
+    "tone": 0.95
+  }
+}

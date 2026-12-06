@@ -1,0 +1,24 @@
+[module]
+what = "The sound of a room: many soft echoes that blur into a tail behind every sound, from a small space to a big hall."
+listen = "Sounds move further away and gain a glowing tail. A longer decay lets notes hang and overlap; a bright tone adds sparkle, a dark one warmth."
+when = "On a send for most parts, to put them in one shared space. Keep drums and bass drier, give pads, keys and leads more."
+
+[size]
+what = "How big the room is, from a small booth to a big concert hall."
+listen = "Small answers at once and sounds close; large takes a moment to bloom and every echo is further apart, so the sound seems to stand further back."
+when = "Small or medium for drums and quick parts, large for pads, slow chords and breakdowns. Set it before you play: turning it while the tail rings makes the room bend in pitch for a moment."
+
+[decay]
+what = "How long the reverb keeps ringing after the sound stops, from a quick room to a tail of many seconds."
+listen = "Low gives each hit a short glow of space; high lets one chord hang under the next and the next, until everything melts together."
+when = "Let the tail end before the next important hit, or the mix turns to mud. Go long on slow parts and in breakdowns."
+
+[tone]
+what = "How bright the room is. Low is a warm room of wood and curtains, high is a hard, shining room of glass and tile."
+listen = "Turning it down takes the hiss and fizz out of the tail and also thins the deepest boom; turning it up brings out the sparkle on cymbals and plucks."
+when = "Darker when the reverb hisses over the hats or crowds a vocal, brighter for airy leads and bells. Most parts sit well just above the middle."
+
+[predelay]
+what = "A short wait between the sound and the start of its reverb, up to a quarter of a second."
+listen = "At zero the sound melts straight into the room; a little wait lets each hit stay crisp and clear in front, with the room opening up just behind it."
+when = "Around 20 to 40 milliseconds keeps snares, leads and vocals up front. Leave it at zero when the sound should seem far away."

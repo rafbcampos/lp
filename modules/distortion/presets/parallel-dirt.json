@@ -1,0 +1,12 @@
+{
+  "name": "Parallel Dirt",
+  "module": "lp.distortion",
+  "version": 3,
+  "about": "Heavy overdrive mixed in under the clean sound, so drums and bass gain weight and edge without losing their punch.",
+  "wet": 0.25,
+  "source": {
+    "type": 0,
+    "amount": 0.6,
+    "tone": 0.6
+  }
+}

@@ -1,0 +1,58 @@
+{
+  "name": "PWM Pad",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "pad",
+  "about": "Pulse waves whose width swims slowly, spread wide. The classic shimmering string-machine pad for chords.",
+  "source": {
+    "shape": 0.86,
+    "balance": 0.0,
+    "detune": 0.1,
+    "unison": 0.5,
+    "thickness": 0.18,
+    "spread": 0.85,
+    "drift": 0.2
+  },
+  "shell": {
+    "filter_mode": 1.0,
+    "cutoff": 0.6931,
+    "resonance": 0.1,
+    "key_track": 0.3,
+    "drive": 0.0,
+    "attack": 0.7511,
+    "decay": 0.767,
+    "sustain": 0.85,
+    "release": 0.7589,
+    "velocity": 0.7,
+    "glide": 0.0,
+    "voice_mode": 0.0,
+    "level": 0.7516
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "shape"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.3287,
+        "sync": 0.0,
+        "amount": 0.6
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.7848,
+        "decay": 0.8257,
+        "sustain": 0.6,
+        "release": 0.7504,
+        "amount": 0.55
+      }
+    }
+  ]
+}

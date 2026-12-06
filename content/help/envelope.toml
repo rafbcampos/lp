@@ -1,0 +1,24 @@
+[attack]
+what = "The time the envelope takes to push its target all the way, from the moment a note starts."
+listen = "At zero the note begins already pushed. Longer, and the change swells in."
+when = "Zero for plucks and stabs. Longer for a filter that opens slowly on a pad."
+
+[decay]
+what = "The time the push takes to fall back to the sustain level."
+listen = "Short is a blip at the front of the note. Long is a slow close you can follow."
+when = "With the cutoff as target this is the length of the pluck. Short for basses, longer for bells and keys."
+
+[sustain]
+what = "How much of the push remains while the note is held."
+listen = "At zero the target returns to its knob. At full it stays pushed until you let go."
+when = "Zero for plucked sounds. Higher when held notes should stay bright."
+
+[release]
+what = "The time the push takes to disappear after the note is let go."
+listen = "Short, and the tone snaps back at once. Long, and it settles while the note fades."
+when = "Match it to the note's own release so tone and loudness leave together."
+
+[amount]
+what = "How far the envelope pushes its target, and in which direction. Left of centre it pulls the target down instead."
+listen = "At centre nothing happens. Turn it up and every note opens and closes; turn it down and every note starts closed."
+when = "This is why a plucked bass snaps. Start around a third and raise it until each note speaks."

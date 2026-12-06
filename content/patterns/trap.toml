@@ -1,0 +1,75 @@
+genre = "trap"
+name = "Trap"
+tempo_range_cbpm = [13000, 15000]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 0 }
+
+[[pattern]]
+id = "half-time"
+name = "Half time"
+kind = "basic"
+why = "At this tempo the clap waits for beat three, so the beat feels half as fast while the hats run at full speed. The hats break into rolls: one step struck twice before the bar line, then three and four times at the end. Kicks are few and placed, because the long bass notes will follow them."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........8.....", "9......8..8....."]
+[[pattern.lane]]
+role = "clap"
+bars = ["........8.......", "........8......."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.4.5.4.5.4.5.4.", "5.4.5.4.5.4.5.4."]
+retrig = [
+  { bar = 1, step = 15, count = 2, ramp = 0.3 },
+  { bar = 2, step = 13, count = 3, ramp = 0.4 },
+  { bar = 2, step = 15, count = 4, ramp = 0.6 },
+]
+
+[[pattern]]
+id = "rolling-hats"
+name = "Rolling hats"
+kind = "groove"
+why = "The hats stay on eighths and burst into rolls around the clap: three quick hits into it, two after, then a roll that falls away and a six-hit roll that rises into the next bar. A roll is one step struck again and again, and those bursts are what makes trap hats sound like they are talking."
+[[pattern.lane]]
+role = "kick"
+bars = ["9.........8.....", "9..8......8....."]
+[[pattern.lane]]
+role = "snare"
+bars = ["........8.......", "........8......."]
+[[pattern.lane]]
+role = "clap"
+bars = ["........7.......", "........7......."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.4.5.4.5.4.5.4.", "5.4.5.4.5.4.5.4."]
+retrig = [
+  { bar = 1, step = 7, count = 3, ramp = 0.4 },
+  { bar = 1, step = 11, count = 2, ramp = 0.0 },
+  { bar = 2, step = 7, count = 4, ramp = -0.5 },
+  { bar = 2, step = 15, count = 6, ramp = 0.7 },
+]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["..............5.", "................"]
+
+[[pattern]]
+id = "triplet-feel"
+name = "Triplet feel"
+kind = "variation"
+grid = "sixteenth_triplet"
+why = "Written on a triplet grid, six steps to a beat. The hats switch from eighths to triplets for the second half of the first bar and ripple through a beat of quick triplets in the second, against the half-time clap: the triplet flow of trap hats."
+[[pattern.lane]]
+role = "kick"
+bars = ["9..............8........", "9........8.............."]
+[[pattern.lane]]
+role = "clap"
+bars = ["............8...........", "............8..........."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5..4..5..4..5.4.4.5.4.4.", "5..4..3344565..4..5..4.."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["........................", "........................"]
+[[pattern.lane]]
+role = "percussion"
+bars = [".........4...........4..", ".........4.............."]

@@ -1,0 +1,32 @@
+more = "More"
+keep = "Tap again to keep it"
+taken = "Taken"
+fills = "Plays when the fill is on"
+crowded = "Your notes on this track already sit where these lines would go. Add a track and write the line there."
+
+[spice]
+safe = "Safe"
+warm = "Warm"
+bold = "Bold"
+surprising = "Surprising"
+
+[open]
+chords = "Ideas"
+scale = "Ideas"
+bass = "Ideas"
+melody = "Ideas"
+drums = "Breaks & fills"
+
+[titles]
+chords = "Ideas for your chords"
+scale = "Other scales and keys"
+bass = "Bass lines for your chords"
+melody = "Melodies for your chords"
+drums = "Breaks and fills"
+
+[waiting]
+chords = "Every idea has been shown; your chords are all yours."
+scale = "No other scale fits here."
+bass = "Write a chord in the chord lane and bass lines for it appear here."
+melody = "Write a chord in the chord lane and melodies for it appear here."
+drums = "Write a beat, or take a loop, and ideas for breaks and fills appear here."

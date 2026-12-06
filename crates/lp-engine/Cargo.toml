@@ -1,0 +1,50 @@
+[package]
+name = "lp-engine"
+description = "Real-time engine: Control and Audio halves, voices, commands and replies."
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+publish.workspace = true
+
+[features]
+# Derives the TypeScript type and JSON Schema of the messages the UI reads.
+# Needs std; the engine itself stays no_std without it.
+schema = ["dep:schemars", "dep:ts-rs"]
+
+[dependencies]
+lp-module = { workspace = true }
+lp-dsp = { workspace = true }
+lp-mod-va = { workspace = true }
+lp-mod-drum = { workspace = true }
+lp-mod-reverb = { workspace = true }
+lp-mod-delay = { workspace = true }
+lp-mod-chorus = { workspace = true }
+lp-mod-drive = { workspace = true }
+lp-mod-distortion = { workspace = true }
+lp-mod-filter = { workspace = true }
+lp-mod-compressor = { workspace = true }
+lp-mod-space = { workspace = true }
+lp-mod-fm = { workspace = true }
+lp-mod-wavetable = { workspace = true }
+lp-mod-acid = { workspace = true }
+lp-mod-string = { workspace = true }
+lp-mod-pad = { workspace = true }
+lp-mod-resonator = { workspace = true }
+lp-mod-grain = { workspace = true }
+lp-mod-sampler = { workspace = true }
+bytemuck = { workspace = true }
+rtrb = { workspace = true }
+schemars = { workspace = true, optional = true }
+ts-rs = { workspace = true, optional = true }
+
+[dev-dependencies]
+proptest = { workspace = true }
+assert_no_alloc = { workspace = true }
+criterion = { workspace = true }
+
+[[bench]]
+name = "stress"
+harness = false
+
+[lints]
+workspace = true

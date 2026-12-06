@@ -1,0 +1,12 @@
+{
+  "name": "Tube Keys",
+  "module": "lp.drive",
+  "version": 2,
+  "about": "A tube stage warming up electric pianos and organs: richer, rounder notes with a little growl when played hard.",
+  "wet": 1,
+  "source": {
+    "type": 0.5,
+    "drive": 0.35,
+    "tone": 0.9
+  }
+}

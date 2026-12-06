@@ -1,0 +1,22 @@
+{
+  "name": "Kalimba",
+  "module": "lp.string",
+  "version": 1,
+  "purpose": "pluck",
+  "about": "Melody: a thumb piano, a short metal tine with a slightly out-of-tune ring.",
+  "source": {
+    "model": 1.0,
+    "material": 0.42,
+    "brightness": 0.35,
+    "decay": 0.56,
+    "position": 0.25
+  },
+  "shell": {
+    "cutoff": 0.8674,
+    "level": 0.7833
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "brightness"}, "params": {"attack": 0.0, "decay": 0.4924, "sustain": 0.0, "release": 0.4475, "amount": 0.6}},
+    {"kind": "lfo", "target": {"source": "position"}, "params": {"shape": 0.25, "rate": 0.1037, "sync": 0.0, "amount": 0.525}}
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "name": "Round Analog Bass",
+  "module": "lp.va",
+  "version": 2,
+  "purpose": "bass",
+  "about": "Two saws through a warm ladder filter that opens a little on every note. The all-purpose synth bass.",
+  "source": {
+    "shape": 0.3333,
+    "shape_b": 0.5,
+    "detune": 0.14,
+    "balance": 0.45,
+    "sub": 0.45,
+    "sub_tone": 0.3,
+    "spread": 0.0,
+    "drift": 0.1
+  },
+  "shell": {
+    "filter_mode": 1.0,
+    "cutoff": 0.4058,
+    "resonance": 0.25,
+    "key_track": 0.0,
+    "drive": 0.3,
+    "attack": 0.0814,
+    "decay": 0.6667,
+    "sustain": 0.75,
+    "release": 0.4475,
+    "velocity": 0.7,
+    "glide": 0.02,
+    "voice_mode": 0.5,
+    "level": 0.8333
+  },
+  "slots": [
+    {
+      "kind": "envelope",
+      "target": {
+        "shell": "cutoff"
+      },
+      "params": {
+        "attack": 0.0,
+        "decay": 0.615,
+        "sustain": 0.2,
+        "release": 0.4853,
+        "amount": 0.66
+      }
+    },
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "detune"
+      },
+      "params": {
+        "shape": 0.0,
+        "rate": 0.2408,
+        "sync": 0.0,
+        "amount": 0.53
+      }
+    }
+  ]
+}

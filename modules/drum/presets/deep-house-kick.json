@@ -1,0 +1,23 @@
+{
+  "name": "Deep House Kick",
+  "module": "lp.drum",
+  "version": 3,
+  "purpose": "kick",
+  "source": {
+    "model": 0.0,
+    "tune": 0.5139,
+    "decay": 0.5,
+    "tone": 0.35,
+    "snap": 0.35,
+    "pitch_drop": 0.2,
+    "grit": 0.0,
+    "drive": 0.2
+  },
+  "shell": {
+    "level": 0.765
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "drive"}, "params": {"attack": 0.0, "decay": 0.6, "sustain": 0.0, "release": 0.6, "amount": 0.65}},
+    {"kind": "lfo", "target": {"source": "decay"}, "params": {"shape": 1.0, "rate": 0.0, "sync": 0.0, "amount": 0.52}}
+  ]
+}

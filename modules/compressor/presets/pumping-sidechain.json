@@ -1,0 +1,17 @@
+{
+  "name": "Pumping Sidechain",
+  "module": "lp.compressor",
+  "version": 2,
+  "about": "For a pad, chords or a bass: set it to listen to the kick, and the part dips hard on every beat and swells back in between.",
+  "wet": 1,
+  "source": {
+    "amount": 0.7,
+    "attack": 0.3333,
+    "release": 0.4076,
+    "ratio": 1,
+    "character": 0,
+    "auto_release": 0,
+    "knee": 0,
+    "average": 0
+  }
+}

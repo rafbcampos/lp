@@ -1,0 +1,17 @@
+{
+  "name": "Pad Duck",
+  "module": "lp.compressor",
+  "version": 2,
+  "about": "For pads and long chords: set it to listen to the kick or the bass, and the pad steps politely aside so the beat stays clear.",
+  "wet": 1,
+  "source": {
+    "amount": 0.5,
+    "attack": 0.5659,
+    "release": 0.5268,
+    "ratio": 0.3667,
+    "character": 0,
+    "auto_release": 0,
+    "knee": 0.25,
+    "average": 0.2
+  }
+}

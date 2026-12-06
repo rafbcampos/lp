@@ -1,0 +1,18 @@
+{
+  "name": "Glitchy Stutter",
+  "module": "lp.grain",
+  "version": 1,
+  "about": "Short, hard-edged grains fired at random with gaps between them, so drums and loops break into a scattered stutter.",
+  "wet": 0.5,
+  "source": {
+    "position": 0.15,
+    "size": 0.1,
+    "density": 0.53,
+    "texture": 0.1,
+    "pitch": 0.5,
+    "freeze": 0,
+    "spread": 0.7,
+    "feedback": 0,
+    "reverb": 0.1
+  }
+}

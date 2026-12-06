@@ -1,0 +1,25 @@
+{
+  "name": "Dark Pad",
+  "module": "lp.pad",
+  "version": 1,
+  "purpose": "pad",
+  "about": "Pad: a muffled, deep swirl that sits underneath everything.",
+  "source": {
+    "stops": 0.15,
+    "brightness": 0.28,
+    "ensemble": 0.9,
+    "motion": 0.7
+  },
+  "shell": {
+    "cutoff": 0.7993,
+    "attack": 0.8324,
+    "decay": 0.8674,
+    "sustain": 0.9,
+    "release": 0.8176,
+    "level": 0.8333
+  },
+  "slots": [
+    {"kind": "envelope", "target": {"source": "brightness"}, "params": {"attack": 0.8586, "decay": 0.8674, "sustain": 0.6, "release": 0.8176, "amount": 0.56}},
+    {"kind": "lfo", "target": {"source": "brightness"}, "params": {"shape": 0.0, "rate": 0.1037, "sync": 0.0, "amount": 0.53}}
+  ]
+}

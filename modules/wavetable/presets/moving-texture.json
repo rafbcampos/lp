@@ -1,0 +1,51 @@
+{
+  "name": "Moving Texture",
+  "module": "lp.wavetable",
+  "version": 2,
+  "purpose": "texture",
+  "about": "A restless, shifting bed of digital colours, for behind a beat or under a break.",
+  "source": {
+    "bank": 1.0,
+    "row": 0.2857,
+    "position": 0.3,
+    "steps": 0.3,
+    "width": 1.0
+  },
+  "shell": {
+    "cutoff": 0.8997,
+    "resonance": 0.0,
+    "key_track": 0.0,
+    "attack": 0.8586,
+    "decay": 0.9261,
+    "sustain": 0.85,
+    "release": 0.8416,
+    "level": 0.7825
+  },
+  "slots": [
+    {
+      "kind": "lfo",
+      "target": {
+        "source": "row"
+      },
+      "params": {
+        "shape": 0.25,
+        "rate": 0.0503,
+        "sync": 0.0,
+        "amount": 0.7
+      }
+    },
+    {
+      "kind": "envelope",
+      "target": {
+        "source": "position"
+      },
+      "params": {
+        "attack": 0.8924,
+        "decay": 0.9261,
+        "sustain": 0.5,
+        "release": 0.8416,
+        "amount": 0.65
+      }
+    }
+  ]
+}

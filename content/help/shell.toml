@@ -1,0 +1,64 @@
+[filter_mode]
+what = "Chooses which side of the sound the filter keeps: the lows, the highs, or a band in between. The ladder is a steeper, warmer low-pass."
+listen = "Low-pass darkens, high-pass thins, band-pass sounds like a telephone. The ladder cuts the highs twice as hard, keeps a round bottom and whistles on its own when resonance is near the top."
+when = "Low-pass for clean, even tones. High-pass to clear room for the bass. Band-pass when a part should sit in one narrow place. The ladder for fat basses, squelchy leads and sweeps that sing."
+
+[cutoff]
+what = "Sets the frequency where the filter starts taking sound away."
+listen = "Turn it down and the edge goes first, then the body, until only a thud is left."
+when = "Reach for it first. Bright parts come forward, dark parts step back."
+
+[resonance]
+what = "Boosts the sound right at the cutoff."
+listen = "A whistle that follows the cutoff as you move it, and a thinner low end."
+when = "A little adds definition. A lot, with a moving cutoff, is the acid sound."
+
+[key_track]
+what = "Opens the filter for higher notes and closes it for lower ones."
+listen = "At zero, high notes sound duller than low ones. At full, every note has the same colour."
+when = "Raise it when the top of a melody disappears."
+
+[attack]
+what = "The time a note takes to reach full loudness."
+listen = "Short attacks click into place. Long ones swell in after the beat."
+when = "Short for anything rhythmic, long for pads that should not announce themselves."
+
+[decay]
+what = "The time a note takes to fall from its peak to the sustain level."
+listen = "With low sustain, a short decay is a pluck and a long one is a fading bell."
+when = "Use it with low sustain to decide how long a stab lasts, however long the step is."
+
+[sustain]
+what = "The loudness a note settles at while it is held."
+listen = "At zero a held note dies away by itself. At full it stays until you let go."
+when = "Low for plucks and stabs, high for bass lines and pads."
+
+[release]
+what = "The time a note takes to fade after it ends."
+listen = "Short stops dead. Long lets notes overlap into each other."
+when = "Lengthen it to smooth chord changes, shorten it when the groove gets muddy."
+
+[velocity]
+what = "How much playing harder makes the note louder."
+listen = "At zero every step is equally loud. Higher, and the accents start to breathe."
+when = "Keep it up for anything played by a person, or meant to sound like it."
+
+[glide]
+what = "The time the pitch takes to slide from one note to the next."
+listen = "A slur between notes instead of a step."
+when = "Short for a hint of movement in a bass, long for a lead that swoops."
+
+[voice_mode]
+what = "Whether notes sound together, replace each other, or replace each other without starting again."
+listen = "Poly lets chords ring. Mono cuts each note off. Legato joins overlapping notes into one."
+when = "Poly for chords, mono for bass, legato for leads that glide."
+
+[level]
+what = "The instrument's own loudness, before the track's fader."
+listen = "Only the loudness changes, unless an effect on the track reacts to it."
+when = "Use it to match a preset to the others, then mix with the fader."
+
+[drive]
+what = "Pushes the sound into the filter harder, so it saturates like an overdriven circuit."
+listen = "A little adds warmth and weight; a lot growls and thickens, and the resonance turns gritty instead of shrill."
+when = "On basses and leads that should snarl, especially with the ladder. Leave it at zero for clean pads and keys."

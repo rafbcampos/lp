@@ -1,0 +1,63 @@
+genre = "dub"
+name = "Dub"
+tempo_range_cbpm = [6600, 7800]
+meter = { numerator = 4, denominator = 4, grouping = [1, 1, 1, 1] }
+grid = "sixteenth"
+swing = { interval = "sixteenth", delay_ticks = 60 }
+
+[[pattern]]
+id = "space-drop"
+name = "Space drop"
+kind = "basic"
+why = "A one drop stripped to its bones: kick and snare on three, a lonely hat, and long gaps for the echo and reverb to fill. In dub the space is part of the beat."
+[[pattern.lane]]
+role = "kick"
+bars = ["........9.......", "........9......."]
+[[pattern.lane]]
+role = "snare"
+bars = ["........8.......", "........8......."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["....4.......4...", "....4.......4..."]
+[[pattern.lane]]
+role = "open_hat"
+bars = ["......5.........", "......5........."]
+
+[[pattern]]
+id = "steppers-dub"
+name = "Steppers dub"
+kind = "groove"
+why = "Four kicks and a snare only on three, with a rim answering off the beat. Slow and heavy, this is the beat a dub mixer pulls apart with echoes."
+[[pattern.lane]]
+role = "kick"
+bars = ["9...9...9...9...", "9...9...9...9..."]
+[[pattern.lane]]
+role = "snare"
+bars = ["........8.......", "........8......."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["..4...4...4...4.", "..4...4...4...4."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", "................"]
+[[pattern.lane]]
+role = "percussion"
+bars = ["...5.......5....", "...5.......5..5."]
+
+[[pattern]]
+id = "tom-roll"
+name = "Tom roll"
+kind = "fill"
+why = "Toms roll down at the end of the second bar into the next drop, the kind of fill that dub echoes repeat until it dissolves."
+[[pattern.lane]]
+role = "kick"
+bars = ["........9.......", "........9......."]
+[[pattern.lane]]
+role = "snare"
+bars = ["........8.......", "........8...5..."]
+[[pattern.lane]]
+role = "closed_hat"
+bars = ["5.4.5.4.5.4.5.4.", "5.4.5.4.5......."]
+[[pattern.lane]]
+role = "percussion"
+bars = ["................", ".............777"]

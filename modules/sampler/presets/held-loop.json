@@ -1,0 +1,17 @@
+{
+  "name": "Held loop",
+  "module": "lp.sampler",
+  "version": 1,
+  "purpose": "texture",
+  "source": {
+    "start": 0.1,
+    "end": 0.6,
+    "loop": 1.0
+  },
+  "shell": {
+    "attack": 0.25,
+    "sustain": 1.0,
+    "release": 0.55
+  },
+  "slots": []
+}
