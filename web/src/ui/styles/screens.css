@@ -1835,6 +1835,20 @@
     display: none;
   }
 
+  .topbar .icon-cell {
+    min-width: 46px;
+  }
+
+  .topbar .pattern-cell {
+    flex: 0 1 auto;
+    min-width: 0;
+  }
+
+  .topbar .pattern-cell .value {
+    overflow: hidden;
+    text-overflow: ellipsis;
+  }
+
   .page-tab {
     min-width: 46px;
     padding: 0 6px;

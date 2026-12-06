@@ -60,6 +60,13 @@ jobs:
       - run: pnpm build
       - name: Install the reference browsers
         run: pnpm exec playwright install --with-deps chromium firefox
+      - name: A sound device, so that both browsers render audio
+        run: |
+          sudo apt-get update
+          sudo apt-get install --yes pulseaudio
+          pulseaudio --start --exit-idle-time=-1
+          pactl load-module module-null-sink sink_name=silent
+          pactl set-default-sink silent
       - run: pnpm e2e
       - name: End-to-end against the development build
         run: pnpm e2e:dev

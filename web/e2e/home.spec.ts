@@ -110,7 +110,7 @@ test('an edit survives a reload straight after it', async ({ page }) => {
 
 test.describe(() => {
   test.use({
-    provokedErrors: { allowed: [{ provokedBy: 'refusing the core to the worker', message: /Failed to fetch/ }] },
+    provokedErrors: { allowed: [{ provokedBy: 'refusing the core to the worker', message: /Failed to fetch|NetworkError when attempting to fetch resource/ }] },
   });
 
   test('a page whose core cannot load says so', async ({ page }) => {
